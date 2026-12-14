@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Vidinė skiltis · Aiketra</title>
+  <link rel="icon" type="image/png" href="/brand_assets/favicon-new.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #1C3575;
+      --navy-dark: #0D1E45;
+      --blue: #1e6fcf;
+      --light: #F3F6FB;
+      --line: rgba(28,53,117,0.10);
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Barlow', sans-serif;
+      color: var(--navy);
+      background: var(--light);
+      min-height: 100vh;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      background: #fff;
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 1px 24px rgba(28,53,117,0.06);
+    }
+    .bar {
+      max-width: 960px; margin: 0 auto; padding: 0 24px;
+      height: 64px; display: flex; align-items: center; justify-content: space-between;
+    }
+    .bar img { height: 30px; width: auto; display: block; }
+    .bar a { color: var(--navy); font-size: 0.9rem; font-weight: 500; text-decoration: none; }
+    .bar a:hover { color: var(--blue); }
+    a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 2px; }
+    main { max-width: 960px; margin: 0 auto; padding: 56px 24px 80px; }
+    h1 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800; font-size: clamp(2.2rem, 6vw, 3.2rem);
+      line-height: 1.05; letter-spacing: -0.02em; color: var(--navy-dark);
+    }
+    .lead { margin-top: 12px; max-width: 60ch; color: rgba(28,53,117,0.72); }
+    .menu { list-style: none; margin-top: 40px; border-top: 1px solid var(--line); }
+    .menu li { border-bottom: 1px solid var(--line); }
+    .menu a {
+      display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
+      padding: 20px 4px; text-decoration: none; color: var(--navy-dark);
+      font-weight: 600; font-size: 1.1rem;
+      transition: color 0.15s ease, transform 0.2s cubic-bezier(.2,.8,.2,1);
+    }
+    .menu a span { font-weight: 400; font-size: 0.92rem; color: rgba(28,53,117,0.6); }
+    .menu a:hover { color: var(--blue); transform: translateX(4px); }
+    .menu a:active { transform: translateX(2px); }
+    .empty {
+      margin-top: 40px; padding: 28px; background: #fff;
+      border: 1px dashed rgba(28,53,117,0.25); border-radius: 4px;
+      color: rgba(28,53,117,0.75); max-width: 60ch;
+    }
+    @media (max-width: 600px) { .menu a { flex-direction: column; align-items: flex-start; gap: 2px; } }
+    .menu:empty { display: none; }
+    .menu:not(:empty) + .empty { display: none; }
+    @media (prefers-reduced-motion: reduce) { .menu a { transition: none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a href="/"><img src="/brand_assets/user_2276_0480bec8_1756820524.png" alt="AIKETRA – į pagrindinį puslapį"></a>
+      <a href="/">Į aiketra.lt</a>
+    </div>
+  </header>
+  <main>
+    <h1>Vidinė skiltis</h1>
+    <p class="lead">Tik Aiketra komandai. Šis puslapis nerodomas viešame meniu ir neindeksuojamas paieškos sistemose.</p>
+
+    <!-- Naujas punktas: nukopijuokite <li> eilutę ir pakeiskite nuorodą bei tekstą. Puslapius dėkite į vidinis/ aplanką. -->
+    <ul class="menu">
+      <li><a href="/vairuotoju-vadovas/">Vairuotojų vadovas <span>85 skyriai: darbo ir poilsio režimas, tachografas, CMR, kelių mokesčiai, šalių taisyklės</span></a></li>
+    </ul>
+
+    <p class="empty">Kol kas čia nieko nėra. Nauji vidiniai puslapiai dedami į aplanką <strong>vidinis/</strong> ir pridedami prie šio sąrašo.</p>
+  </main>
+</body>
+</html>

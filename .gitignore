@@ -17,6 +17,7 @@ temporary screenshots/
 *.MOV
 *.mp4
 *.MP4
+!vairuotoju-vadovas/a/*.mp4
 
 # Node
 node_modules/

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 473" width="880" height="473">
+<style>text{font-family:'Roboto','Helvetica Neue','Noto Sans','Noto Sans Georgian','Noto Sans Armenian',Arial,sans-serif;}</style>
+<defs><marker id="arr" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#94a3b8"/></marker><marker id="arrd" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#0f172a"/></marker></defs>
+<rect width="880" height="473" rx="8" fill="#f1f5f9"/>
+<text x="20" y="34.0" font-size="20" font-weight="700" fill="#0f172a" text-anchor="start">What a Shift on the Line Usually Looks Like</text><text x="20" y="61.0" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Guidelines from drivers&#x27; experience; depend on container readiness and queue</text>
+<rect x="401.0" y="131.25" width="351.0" height="96" fill="#e0e7ff" opacity="0.6"/>
+<defs><linearGradient id="endfade" x1="0" x2="1"><stop offset="0" stop-color="#16a34a"/><stop offset="1" stop-color="#16a34a" stop-opacity="0"/></linearGradient></defs>
+<rect x="167.0" y="177.25" width="468.0" height="20" rx="4" fill="#16a34a"/>
+<rect x="635.0" y="177.25" width="78.0" height="20" fill="url(#endfade)"/>
+<line x1="50" y1="201.25" x2="830" y2="201.25" stroke="#0f172a" stroke-width="2"/>
+<line x1="50.0" y1="197.25" x2="50.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<text x="50.0" y="223.25" text-anchor="middle" font-size="12" fill="#475569" font-family="monospace">12:00</text>
+<line x1="89.0" y1="197.25" x2="89.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="128.0" y1="197.25" x2="128.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="167.0" y1="197.25" x2="167.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<text x="167.0" y="223.25" text-anchor="middle" font-size="12" fill="#475569" font-family="monospace">15:00</text>
+<line x1="206.0" y1="197.25" x2="206.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="245.0" y1="197.25" x2="245.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="284.0" y1="197.25" x2="284.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<text x="284.0" y="223.25" text-anchor="middle" font-size="12" fill="#475569" font-family="monospace">18:00</text>
+<line x1="323.0" y1="197.25" x2="323.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="362.0" y1="197.25" x2="362.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="401.0" y1="197.25" x2="401.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<text x="401.0" y="223.25" text-anchor="middle" font-size="12" fill="#475569" font-family="monospace">21:00</text>
+<line x1="440.0" y1="197.25" x2="440.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="479.0" y1="197.25" x2="479.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="518.0" y1="197.25" x2="518.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<text x="518.0" y="223.25" text-anchor="middle" font-size="12" fill="#475569" font-family="monospace">00:00</text>
+<line x1="557.0" y1="197.25" x2="557.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="596.0" y1="197.25" x2="596.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="635.0" y1="197.25" x2="635.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<text x="635.0" y="223.25" text-anchor="middle" font-size="12" fill="#475569" font-family="monospace">03:00</text>
+<line x1="674.0" y1="197.25" x2="674.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="713.0" y1="197.25" x2="713.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="752.0" y1="197.25" x2="752.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<text x="752.0" y="223.25" text-anchor="middle" font-size="12" fill="#475569" font-family="monospace">06:00</text>
+<line x1="791.0" y1="197.25" x2="791.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="830.0" y1="197.25" x2="830.0" y2="205.25" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="167.0" y1="171.25" x2="167.0" y2="117.25" stroke="#16a34a" stroke-width="2"/>
+<text x="173.0" y="129.2" font-size="13" font-weight="700" fill="#16a34a" text-anchor="start">Start: usually after 15:00</text>
+<line x1="674.0" y1="171.25" x2="674.0" y2="145.25" stroke="#15803d" stroke-width="2"/>
+<text x="668.0" y="157.2" font-size="13" font-weight="700" fill="#15803d" text-anchor="end">End: often 03:00–05:00</text>
+<rect x="24.0" y="251.25" width="409.0" height="92" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+<circle cx="70.0" cy="297.25" r="26" fill="#f1f5f9" stroke="#0f172a" stroke-width="2"/>
+<path d="M70.0 297.25 L70.0 271.25 A26 26 0 0 1 70.0 323.2 Z" fill="#2563eb" opacity="0.85"/>
+<text x="112.0" y="289.2" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">Loading</text>
+<text x="112.0" y="310.8" font-size="20" font-weight="800" fill="#2563eb" text-anchor="start">≈ 20–30 min</text>
+<rect x="447.0" y="251.25" width="409.0" height="92" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+<circle cx="493.0" cy="297.25" r="26" fill="#f1f5f9" stroke="#0f172a" stroke-width="2"/>
+<path d="M493.0 297.25 L493.0 271.25 A26 26 0 0 1 515.5 284.2 Z" fill="#16a34a" opacity="0.85"/>
+<text x="535.0" y="289.2" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">Unloading</text>
+<text x="535.0" y="310.8" font-size="20" font-weight="800" fill="#16a34a" text-anchor="start">≈ 10 min</text>
+<circle cx="36" cy="369.25" r="10" fill="#16a34a"/><polyline points="31,369.25 34.5,373.25 41,365.25" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="374.2" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start">For unloading you can sometimes arrive early</text>
+<circle cx="36" cy="401.25" r="10" fill="#D40511"/><path d="M32 397.25L40 405.25M40 397.25L32 405.25" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="56" y="406.2" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start">Arriving early for loading rarely helps — container not ready yet</text>
+<rect x="24" y="423.25" width="832" height="36.25" rx="8" fill="#dbeafe"/>
+<text x="40" y="447.2" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="start">Combination weight: usually 29–30 t, per drivers&#x27; experience — max 33 t</text>
+</svg>

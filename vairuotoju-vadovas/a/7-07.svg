@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <pattern id="rubberMat" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#374151"/>
+      <path d="M0 3 L6 3 M3 0 L3 6" stroke="#1f2937" stroke-width="1"/>
+    </pattern>
+    <pattern id="palletWood" width="10" height="6" patternUnits="userSpaceOnUse">
+      <rect width="10" height="6" fill="#d4a574"/>
+      <line x1="0" y1="3" x2="10" y2="3" stroke="#a87545" stroke-width="0.6"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <text x="440" y="28" text-anchor="middle" font-size="17" font-weight="800" fill="#0f172a">
+    Антискользящие коврики — куда подкладывать
+  </text>
+  <text x="440" y="50" text-anchor="middle" font-size="12" fill="#475569">
+    Вид сверху на пол полуприцепа. Коврики (тёмные) — под углами паллет и под точками опоры тяжёлых грузов.
+  </text>
+
+  <!-- ================ LEFT panel: pallets correctly placed on mats ================ -->
+  <g transform="translate(40,80)">
+    <text x="190" y="0" text-anchor="middle" font-size="13" font-weight="800" fill="#15803d">✓ Правильно</text>
+
+    <!-- trailer outline (top-down view, 13.6m × 2.45m simplified) -->
+    <rect x="0" y="20" width="380" height="320" fill="#f3f4f6" stroke="#374151" stroke-width="2"/>
+
+    <!-- pallets (4 rows of 2 = 8 EUR pallets) with mats under each corner -->
+    <g>
+      <!-- pallet group 1 (top-left & top-right) -->
+      <g transform="translate(20,40)">
+        <!-- mat under each corner of pallet -->
+        <rect x="-4" y="-4" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="58" y="-4" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="-4" y="86" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="58" y="86" width="20" height="14" fill="url(#rubberMat)"/>
+        <!-- pallet 80x120 -->
+        <rect x="0" y="0" width="74" height="96" fill="url(#palletWood)" stroke="#7c3a17" stroke-width="1.5"/>
+        <text x="37" y="52" text-anchor="middle" font-size="10" font-weight="700" fill="#7c3a17">паллета</text>
+      </g>
+      <g transform="translate(120,40)">
+        <rect x="-4" y="-4" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="58" y="-4" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="-4" y="86" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="58" y="86" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="0" y="0" width="74" height="96" fill="url(#palletWood)" stroke="#7c3a17" stroke-width="1.5"/>
+      </g>
+      <g transform="translate(220,40)">
+        <rect x="-4" y="-4" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="58" y="-4" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="-4" y="86" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="58" y="86" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="0" y="0" width="74" height="96" fill="url(#palletWood)" stroke="#7c3a17" stroke-width="1.5"/>
+      </g>
+      <g transform="translate(60,170)">
+        <rect x="-4" y="-4" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="58" y="-4" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="-4" y="86" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="58" y="86" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="0" y="0" width="74" height="96" fill="url(#palletWood)" stroke="#7c3a17" stroke-width="1.5"/>
+      </g>
+      <g transform="translate(160,170)">
+        <rect x="-4" y="-4" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="58" y="-4" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="-4" y="86" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="58" y="86" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="0" y="0" width="74" height="96" fill="url(#palletWood)" stroke="#7c3a17" stroke-width="1.5"/>
+      </g>
+      <g transform="translate(260,170)">
+        <rect x="-4" y="-4" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="58" y="-4" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="-4" y="86" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="58" y="86" width="20" height="14" fill="url(#rubberMat)"/>
+        <rect x="0" y="0" width="74" height="96" fill="url(#palletWood)" stroke="#7c3a17" stroke-width="1.5"/>
+      </g>
+    </g>
+
+    <!-- arrow pointing at one mat -->
+    <line x1="-15" y1="50" x2="14" y2="42" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="-100" y="48" font-size="11" font-weight="700" fill="#dc2626">коврик</text>
+  </g>
+
+  <!-- ================ RIGHT panel: callout list ================ -->
+  <g transform="translate(460,80)">
+    <text x="0" y="0" font-size="13" font-weight="800" fill="#0f172a">Куда подкладывать коврики</text>
+
+    <!-- list -->
+    <g font-size="12" fill="#1f2937">
+      <text x="0" y="30" font-weight="700">1.</text>
+      <text x="20" y="30">Под все 4 угла каждой паллеты — коврики</text>
+      <text x="20" y="46">~150–200 × 100 мм, толщина 8–10 мм.</text>
+
+      <text x="0" y="78" font-weight="700">2.</text>
+      <text x="20" y="78">Под точку опоры тяжёлых единичных грузов</text>
+      <text x="20" y="94">(катушки, рулоны, станки) — особенно на</text>
+      <text x="20" y="110">смазанном или гладком металлическом полу.</text>
+
+      <text x="0" y="142" font-weight="700">3.</text>
+      <text x="20" y="142">Между ярусами при штабелировании груза</text>
+      <text x="20" y="158">— чтобы верхняя коробка не «съехала».</text>
+
+      <text x="0" y="190" font-weight="700">4.</text>
+      <text x="20" y="190">При перевозке металлических изделий</text>
+      <text x="20" y="206">с металлическим полом — обязательно.</text>
+    </g>
+
+    <!-- friction comparison -->
+    <g transform="translate(0,250)">
+      <rect x="0" y="0" width="380" height="80" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1"/>
+      <text x="190" y="22" text-anchor="middle" font-size="12" font-weight="800" fill="#15803d">Коэффициент трения</text>
+      <text x="20" y="44" font-size="11" fill="#1f2937">Без коврика (металл / дерево): <tspan font-weight="800" fill="#dc2626">μ = 0,2 – 0,3</tspan></text>
+      <text x="20" y="62" font-size="11" fill="#1f2937">С ковриком: <tspan font-weight="800" fill="#15803d">μ = 0,5 – 0,7</tspan> (Kraitec до 0,9)</text>
+    </g>
+  </g>
+
+  <!-- bottom yellow note -->
+  <g transform="translate(40,420)">
+    <rect x="0" y="0" width="800" height="32" rx="4" fill="#fef9c3" stroke="#a16207" stroke-width="1"/>
+    <text x="400" y="20" text-anchor="middle" font-size="11.5" font-weight="700" fill="#713f12">
+      Один коврик заменяет 1–2 прижимных ремня. Комбинируй: коврики + ремни — самый эффективный способ.
+    </text>
+  </g>
+</svg>

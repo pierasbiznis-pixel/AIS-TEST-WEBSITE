@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="480" viewBox="0 0 760 480" font-family="Roboto, Arial, sans-serif">
+  <rect width="760" height="480" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="40" y="44" font-size="25" font-weight="800" fill="#1F2937">SBS TURTLE</text>
+  <text x="40" y="68" font-size="15" fill="#6B7280">противоугонный замок на двери прицепа · anti-theft door lock</text>
+
+  <!-- Rear doors of the trailer (view from behind) -->
+  <rect x="120" y="92" width="500" height="320" rx="6" fill="#F0FDF4" stroke="#1F2937" stroke-width="2.5"/>
+  <!-- center split between doors -->
+  <line x1="370" y1="92" x2="370" y2="412" stroke="#1F2937" stroke-width="2" stroke-dasharray="2 4"/>
+
+  <!-- standard locking rods + handles on each door -->
+  <g fill="#374151">
+    <rect x="156" y="104" width="9" height="296" rx="4"/>
+    <rect x="575" y="104" width="9" height="296" rx="4"/>
+  </g>
+  <g fill="#6B7280">
+    <rect x="150" y="244" width="22" height="14" rx="2"/>
+    <rect x="568" y="244" width="22" height="14" rx="2"/>
+  </g>
+  <!-- hinges (outer edges) -->
+  <g fill="#9CA3AF">
+    <rect x="116" y="120" width="8" height="18"/><rect x="116" y="356" width="8" height="18"/>
+    <rect x="616" y="120" width="8" height="18"/><rect x="616" y="356" width="8" height="18"/>
+  </g>
+
+  <!-- 15 mm gap callout (top of split) -->
+  <g stroke="#15803D" stroke-width="1.6">
+    <line x1="356" y1="110" x2="384" y2="110"/>
+    <path d="M356 110 l9 -4 v8 z" fill="#15803D" stroke="none"/>
+    <path d="M384 110 l-9 -4 v8 z" fill="#15803D" stroke="none"/>
+  </g>
+  <text x="370" y="86" font-size="13" font-weight="700" fill="#15803D" text-anchor="middle">≈ 15 mm</text>
+
+  <!-- SBS Turtle: two halves bridging the split -->
+  <g>
+    <rect x="320" y="222" width="50" height="56" rx="5" fill="#16A34A" opacity="0.9"/>
+    <rect x="370" y="222" width="50" height="56" rx="5" fill="#15803D" opacity="0.9"/>
+    <!-- bolt heads -->
+    <g fill="#FFFFFF">
+      <circle cx="334" cy="236" r="3"/><circle cx="334" cy="264" r="3"/>
+      <circle cx="406" cy="236" r="3"/><circle cx="406" cy="264" r="3"/>
+    </g>
+    <!-- hasp hole in the middle -->
+    <circle cx="370" cy="250" r="9" fill="#FFFFFF" stroke="#1F2937" stroke-width="2"/>
+  </g>
+
+  <!-- padlock through the hasp -->
+  <g transform="translate(370 250)">
+    <path d="M-9 -2 a9 9 0 0 1 18 0 v8" fill="none" stroke="#1F2937" stroke-width="3.5"/>
+    <rect x="-15" y="6" width="30" height="26" rx="4" fill="#C8A951" stroke="#9A7B2E" stroke-width="2"/>
+    <circle cx="0" cy="17" r="3" fill="#1F2937"/>
+    <rect x="-1.6" y="18" width="3.2" height="9" fill="#1F2937"/>
+  </g>
+
+  <!-- labels -->
+  <line x1="430" y1="250" x2="500" y2="250" stroke="#9CA3AF" stroke-width="1.5"/>
+  <text x="506" y="246" font-size="14" font-weight="700" fill="#15803D">SBS Turtle</text>
+  <text x="506" y="264" font-size="12" fill="#6B7280">2 половины на створках</text>
+  <line x1="384" y1="282" x2="470" y2="320" stroke="#9CA3AF" stroke-width="1.5"/>
+  <text x="476" y="318" font-size="13" font-weight="700" fill="#1F2937">навесной замок</text>
+  <text x="476" y="334" font-size="11" fill="#9CA3AF">padlock · Abloy PL358 / SBS PL7000</text>
+
+  <!-- ground / bumper -->
+  <rect x="150" y="412" width="440" height="14" rx="3" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.5"/>
+  <line x1="60" y1="440" x2="700" y2="440" stroke="#9CA3AF" stroke-width="2"/>
+
+  <!-- BDL note -->
+  <text x="40" y="464" font-size="12.5" fill="#6B7280">BDL — отдельный замок-засов на распашные ворота (горизонтальный/вертикальный). · BDL = barn-door bar lock</text>
+</svg>

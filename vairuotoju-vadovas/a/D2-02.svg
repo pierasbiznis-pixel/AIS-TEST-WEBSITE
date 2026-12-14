@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 455" width="880" height="455">
+<style>text{font-family:'Roboto','Helvetica Neue','Noto Sans','Noto Sans Georgian','Noto Sans Armenian',Arial,sans-serif;}</style>
+<defs><marker id="arr" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#94a3b8"/></marker><marker id="arrd" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#0f172a"/></marker></defs>
+<rect width="880" height="455" rx="8" fill="#f1f5f9"/>
+<text x="20" y="34.0" font-size="20" font-weight="700" fill="#0f172a" text-anchor="start">How to Read the Ticket from the Yellow Column</text><text x="20" y="61.0" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Sample only: ticket format may differ at different terminals</text>
+<path d="M24 93.25 H274 V333.25 L267.8 341.25 L261.5 333.25 L255.2 341.25 L249.0 333.25 L242.8 341.25 L236.5 333.25 L230.2 341.25 L224.0 333.25 L217.8 341.25 L211.5 333.25 L205.2 341.25 L199.0 333.25 L192.8 341.25 L186.5 333.25 L180.2 341.25 L174.0 333.25 L167.8 341.25 L161.5 333.25 L155.2 341.25 L149.0 333.25 L142.8 341.25 L136.5 333.25 L130.2 341.25 L124.0 333.25 L117.8 341.25 L111.5 333.25 L105.2 341.25 L99.0 333.25 L92.8 341.25 L86.5 333.25 L80.2 341.25 L74.0 333.25 L67.8 341.25 L61.5 333.25 L55.2 341.25 L49.0 333.25 L42.8 341.25 L36.5 333.25 L30.2 341.25 L24.0 333.25 Z" fill="#fffdf2" stroke="#0f172a" stroke-width="1.5"/>
+<rect x="24" y="93.25" width="250" height="40" fill="#FFCC00" stroke="#0f172a" stroke-width="1.5"/>
+<text x="38" y="120.25" font-size="18" font-weight="800" fill="#D40511" font-style="italic">DHL</text>
+<text x="260" y="119.2" font-size="14" font-weight="700" fill="#0f172a" text-anchor="end">TICKET</text>
+<text x="38" y="157.2" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Tour</text>
+<text x="256" y="157.25" font-size="13" font-weight="700" fill="#0f172a" text-anchor="end" font-family="monospace">7 412 905</text>
+<line x1="36" y1="168.25" x2="262" y2="168.25" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="38" y="191.2" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Container</text>
+<text x="256" y="191.25" font-size="13" font-weight="700" fill="#0f172a" text-anchor="end" font-family="monospace">DHLU 104 233-1</text>
+<line x1="36" y1="202.25" x2="262" y2="202.25" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="38" y="225.2" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Position</text>
+<rect x="190" y="208.25" width="72" height="24" rx="4" fill="none" stroke="#D40511" stroke-width="2"/>
+<text x="256" y="225.25" font-size="16" font-weight="700" fill="#0f172a" text-anchor="end" font-family="monospace">214</text>
+<line x1="36" y1="236.25" x2="262" y2="236.25" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="38" y="259.2" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Container</text>
+<text x="256" y="259.25" font-size="13" font-weight="700" fill="#0f172a" text-anchor="end" font-family="monospace">DHLU 108 517-6</text>
+<line x1="36" y1="270.25" x2="262" y2="270.25" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="38" y="293.2" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Position</text>
+<rect x="190" y="276.25" width="72" height="24" rx="4" fill="none" stroke="#D40511" stroke-width="2"/>
+<text x="256" y="293.25" font-size="16" font-weight="700" fill="#0f172a" text-anchor="end" font-family="monospace">47A</text>
+<line x1="36" y1="304.25" x2="262" y2="304.25" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<rect x="300" y="93.25" width="556" height="92" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+<rect x="312" y="105.25" width="110" height="68" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="367" y="129.25" dominant-baseline="central" text-anchor="middle" font-size="16" font-weight="800" fill="#b45309" font-family="monospace">BITTE</text>
+<text x="367" y="149.25" dominant-baseline="central" text-anchor="middle" font-size="16" font-weight="800" fill="#b45309" font-family="monospace">WARTEN</text>
+<text x="438" y="123.2" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">BITTE WARTEN</text>
+<text x="438" y="144.0" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">«BITTE WARTEN» — container not ready yet. Ask where to</text>
+<text x="438" y="159.6" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">wait.</text>
+<rect x="300" y="195.25" width="556" height="92" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+<rect x="312" y="207.25" width="110" height="68" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="367" y="241.25" dominant-baseline="central" text-anchor="middle" font-size="24" font-weight="800" fill="#16a34a" font-family="monospace">214</text>
+<text x="438" y="225.2" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Digits only</text>
+<text x="438" y="246.0" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">Usually the container is at the ramp with this number.</text>
+<rect x="300" y="297.25" width="556" height="92" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+<rect x="312" y="309.25" width="110" height="68" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="367" y="343.25" dominant-baseline="central" text-anchor="middle" font-size="24" font-weight="800" fill="#2563eb" font-family="monospace">47A</text>
+<text x="438" y="327.2" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Digits + letter</text>
+<text x="438" y="348.0" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">Usually this is a parking position on site.</text>
+<rect x="300" y="403.25" width="556" height="38" rx="8" fill="#fee2e2"/>
+<text x="314" y="427.2" font-size="12.5" font-weight="600" fill="#991b1b" text-anchor="start">No position or no container there → ask yard staff</text>
+</svg>

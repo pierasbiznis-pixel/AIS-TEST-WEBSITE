@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <pattern id="paperGrain" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#f7f4ec"/>
+      <circle cx="2" cy="3" r="0.4" fill="#e7e1d2"/>
+      <circle cx="5" cy="1" r="0.3" fill="#e7e1d2"/>
+    </pattern>
+  </defs>
+
+  <!-- title -->
+  <text x="440" y="32" text-anchor="middle" font-size="17" font-weight="800" fill="#0f172a">
+    Запись о форс-мажоре на оборотной стороне распечатки тахографа
+  </text>
+  <text x="440" y="54" text-anchor="middle" font-size="12" fill="#475569">
+    Образец: ст. 12 Reg. 561/2006 — отступление от лимитов из-за непредвиденных обстоятельств
+  </text>
+
+  <!-- "printout" — narrow vertical thermal-paper style strip with torn top/bottom edges -->
+  <g transform="translate(110,80)">
+    <!-- jagged top -->
+    <path d="M0,0 L7,4 L14,0 L21,4 L28,0 L35,4 L42,0 L49,4 L56,0 L63,4 L70,0
+             L77,4 L84,0 L91,4 L98,0 L105,4 L112,0 L119,4 L126,0 L133,4 L140,0
+             L147,4 L154,0 L161,4 L168,0 L175,4 L182,0 L189,4 L196,0 L203,4 L210,0
+             L210,360 L0,360 Z" fill="url(#paperGrain)" stroke="#9ca3af" stroke-width="1"/>
+    <!-- jagged bottom drawn separately, behind already covered -->
+
+    <!-- "machine fonts" header on the back — most printouts have something here -->
+    <text x="14" y="22" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#6b7280">--- ОБОРОТНАЯ СТОРОНА ---</text>
+
+    <!-- handwritten note (cursive feel via stroke + slight rotation) -->
+    <g font-family="'Comic Sans MS', 'Marker Felt', cursive" fill="#1e3a8a" font-size="11" font-weight="700">
+      <text x="14" y="50" transform="rotate(-1 14 50)">Cт. 12 / Reg. 561/2006</text>
+      <text x="14" y="68" transform="rotate(0.5 14 68)">Дата: 07.05.2026  21:47</text>
+      <text x="14" y="86" transform="rotate(-0.5 14 86)">Место: A2, км 387, окрестность Познани</text>
+
+      <text x="14" y="118">Для обеспечения безопасности груза и</text>
+      <text x="14" y="134" transform="rotate(0.3 14 134)">ТС достигаю безопасной парковки</text>
+      <text x="14" y="150">«MOP Lubonia», 9 км впереди.</text>
+
+      <text x="14" y="180">Превышаю время вождения на 12 мин,</text>
+      <text x="14" y="196" transform="rotate(-0.4 14 196)">т. к. предыдущая стоянка переполнена,</text>
+      <text x="14" y="212">обочина А2 запрещена.</text>
+
+      <text x="14" y="244">ФИО: Иванов И. И.</text>
+      <text x="14" y="262">Карта № PL12345</text>
+      <text x="14" y="282">Тягач: WRA 12345 / RP 7890</text>
+
+      <!-- signature -->
+      <text x="14" y="320" font-family="'Brush Script MT', cursive" font-size="22" fill="#0c4a6e">~Иванов</text>
+    </g>
+
+    <!-- jagged bottom -->
+    <path d="M0,360 L7,356 L14,360 L21,356 L28,360 L35,356 L42,360 L49,356 L56,360
+             L63,356 L70,360 L77,356 L84,360 L91,356 L98,360 L105,356 L112,360 L119,356
+             L126,360 L133,356 L140,360 L147,356 L154,360 L161,356 L168,360 L175,356
+             L182,360 L189,356 L196,360 L203,356 L210,360 Z" fill="#f7f4ec" stroke="#9ca3af" stroke-width="0"/>
+  </g>
+
+  <!-- callouts pointing at the printout -->
+  <g font-size="11" fill="#475569">
+    <line x1="340" y1="100" x2="395" y2="100" stroke="#94a3b8" stroke-width="1"/>
+    <text x="400" y="98" font-weight="700" fill="#0f172a">1.</text>
+    <text x="418" y="98">Ссылка на правовую базу — обязательно.</text>
+    <text x="418" y="113" font-style="italic" fill="#64748b">«Ст. 12 / Reg. 561/2006»</text>
+
+    <line x1="340" y1="135" x2="395" y2="135" stroke="#94a3b8" stroke-width="1"/>
+    <text x="400" y="133" font-weight="700" fill="#0f172a">2.</text>
+    <text x="418" y="133">Дата, время, место — где происходит превышение.</text>
+
+    <line x1="340" y1="195" x2="395" y2="195" stroke="#94a3b8" stroke-width="1"/>
+    <text x="400" y="193" font-weight="700" fill="#0f172a">3.</text>
+    <text x="418" y="193">Цель: какую безопасность обеспечиваешь</text>
+    <text x="418" y="208" font-style="italic" fill="#64748b">(груза / ТС / людей) и куда едешь.</text>
+
+    <line x1="340" y1="240" x2="395" y2="240" stroke="#94a3b8" stroke-width="1"/>
+    <text x="400" y="238" font-weight="700" fill="#0f172a">4.</text>
+    <text x="418" y="238">Конкретная причина (ОДНА из):</text>
+    <text x="430" y="253" fill="#64748b">• нет свободных парковок</text>
+    <text x="430" y="267" fill="#64748b">• объезд / закрытая дорога</text>
+    <text x="430" y="281" fill="#64748b">• плохие погодные условия</text>
+    <text x="430" y="295" fill="#64748b">• ДТП впереди / эвакуация</text>
+
+    <line x1="340" y1="290" x2="395" y2="290" stroke="#94a3b8" stroke-width="1"/>
+    <text x="400" y="318" font-weight="700" fill="#0f172a">5.</text>
+    <text x="418" y="318">ФИО + номер карты + регистрация ТС.</text>
+
+    <line x1="340" y1="320" x2="395" y2="320" stroke="#94a3b8" stroke-width="1"/>
+    <text x="400" y="338" font-weight="700" fill="#0f172a">6.</text>
+    <text x="418" y="338" font-weight="700" fill="#dc2626">Подпись водителя — обязательна!</text>
+    <text x="418" y="353" font-style="italic" fill="#64748b">Без подписи запись не считается.</text>
+  </g>
+
+  <!-- bottom hint -->
+  <g transform="translate(40,420)">
+    <rect x="0" y="0" width="800" height="28" rx="4" fill="#fef9c3" stroke="#a16207" stroke-width="1"/>
+    <text x="400" y="18" text-anchor="middle" font-size="11" font-weight="700" fill="#713f12">
+      Запись делается ВО ВРЕМЯ нарушения или сразу после остановки. Возить с собой 56 дней. Скан в WhatsApp менеджеру в день события.
+    </text>
+  </g>
+</svg>

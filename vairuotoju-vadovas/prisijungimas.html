@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Vairuotojų vadovas · Aiketra</title>
+  <link rel="icon" type="image/png" href="/brand_assets/favicon-new.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --navy:#1C3575; --navy-dark:#0D1E45; --blue:#1e6fcf; --light:#F3F6FB; --line:rgba(28,53,117,0.12); --err:#b42318; }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Barlow',sans-serif; color:var(--navy); background:var(--light); min-height:100vh;
+           display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; line-height:1.6; }
+    header { background:#fff; border-bottom:1px solid var(--line); }
+    .bar { max-width:960px; margin:0 auto; padding:0 24px; height:64px; display:flex; align-items:center; justify-content:space-between; }
+    .bar img { height:30px; width:auto; display:block; }
+    .bar a { color:var(--navy); font-size:0.9rem; font-weight:500; text-decoration:none; }
+    .bar a:hover { color:var(--blue); }
+    main { flex:1; display:grid; place-items:center; padding:40px 20px 80px; }
+    form { width:100%; max-width:380px; background:#fff; border:1px solid var(--line); border-radius:4px;
+           padding:32px 28px; box-shadow:0 1px 2px rgba(13,30,69,0.04), 0 12px 32px rgba(28,53,117,0.08); }
+    h1 { font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:2rem; line-height:1.05;
+         letter-spacing:-0.02em; color:var(--navy-dark); }
+    .sub { margin:6px 0 24px; font-size:0.95rem; color:rgba(28,53,117,0.68); }
+    label { display:block; font-size:0.9rem; font-weight:600; margin-bottom:6px; color:var(--navy-dark); }
+    input[type=password] { width:100%; font:inherit; font-size:1rem; padding:11px 12px; color:var(--navy-dark);
+           border:1px solid rgba(28,53,117,0.25); border-radius:3px; background:#fff; }
+    input[type=password]:focus-visible { outline:2px solid var(--blue); outline-offset:1px; border-color:transparent; }
+    button { width:100%; margin-top:16px; font:inherit; font-weight:600; font-size:1rem; padding:12px; border:0;
+             border-radius:3px; background:var(--navy); color:#fff; cursor:pointer;
+             transition:background-color .15s ease, transform .15s cubic-bezier(.2,.8,.2,1); }
+    button:hover { background:var(--blue); }
+    button:active { transform:translateY(1px); }
+    button:focus-visible, a:focus-visible { outline:2px solid var(--blue); outline-offset:3px; }
+    .msg { display:none; margin-bottom:16px; padding:10px 12px; border-radius:3px; font-size:0.9rem;
+           background:#fef3f2; color:var(--err); border:1px solid rgba(180,35,24,0.18); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a href="/"><img src="/brand_assets/user_2276_0480bec8_1756820524.png" alt="AIKETRA – į pagrindinį puslapį"></a>
+      <a href="/">Į aiketra.lt</a>
+    </div>
+  </header>
+  <main>
+    <form method="post" action="/vairuotoju-vadovas/prisijungti">
+      <h1>Vairuotojų vadovas</h1>
+      <p class="sub">Vidinė medžiaga Aiketra vairuotojams. Įveskite slaptažodį.</p>
+      <p class="msg" id="msg" role="alert"></p>
+      <label for="pw">Slaptažodis</label>
+      <input type="password" id="pw" name="password" autocomplete="current-password" required autofocus>
+      <input type="hidden" name="next" id="next" value="/vairuotoju-vadovas/">
+      <button type="submit">Prisijungti</button>
+    </form>
+  </main>
+  <script>
+    (function () {
+      var q = new URLSearchParams(location.search), m = document.getElementById('msg');
+      if (q.get('next')) document.getElementById('next').value = q.get('next');
+      var t = q.get('uzrakinta') ? 'Per daug neteisingų bandymų. Pabandykite po 15 minučių.'
+            : q.get('klaida') ? 'Neteisingas slaptažodis. Bandykite dar kartą.' : '';
+      if (t) { m.textContent = t; m.style.display = 'block'; }
+    })();
+  </script>
+</body>
+</html>

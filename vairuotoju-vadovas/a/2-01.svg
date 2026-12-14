@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <!-- Title -->
+  <text x="440" y="32" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">
+    4 категории времени водителя в сутках
+  </text>
+  <text x="440" y="54" text-anchor="middle" font-size="13" fill="#475569">
+    Тахограф различает их пиктограммами; разные категории учитываются по разным регламентам
+  </text>
+
+  <!-- 24h bar -->
+  <g transform="translate(40,90)">
+    <text x="0" y="0" font-size="12" font-weight="700" fill="#0f172a">Пример 24-часовых суток (9 ч вождение + 2 ч др. работа + 2 ч готовность + 11 ч отдых)</text>
+
+    <!-- driving 9h -->
+    <rect x="0" y="14" width="300" height="44" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.5"/>
+    <text x="150" y="40" text-anchor="middle" font-size="13" font-weight="800" fill="white">⊙ Вождение</text>
+    <text x="150" y="55" text-anchor="middle" font-size="11" fill="white">9 ч</text>
+
+    <!-- other work 2h -->
+    <rect x="300" y="14" width="67" height="44" fill="#ea580c" stroke="#9a3412" stroke-width="1.5"/>
+    <text x="333" y="40" text-anchor="middle" font-size="11" font-weight="800" fill="white">✱ Другая</text>
+    <text x="333" y="54" text-anchor="middle" font-size="11" fill="white">2 ч</text>
+
+    <!-- availability 2h -->
+    <rect x="367" y="14" width="67" height="44" fill="#eab308" stroke="#a16207" stroke-width="1.5"/>
+    <text x="400" y="40" text-anchor="middle" font-size="11" font-weight="800" fill="#0f172a">▢ Готов.</text>
+    <text x="400" y="54" text-anchor="middle" font-size="11" fill="#0f172a">2 ч</text>
+
+    <!-- rest 11h -->
+    <rect x="434" y="14" width="366" height="44" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
+    <text x="617" y="40" text-anchor="middle" font-size="13" font-weight="800" fill="white">⌂ Отдых</text>
+    <text x="617" y="55" text-anchor="middle" font-size="11" fill="white">11 ч</text>
+
+    <!-- hour ticks -->
+    <g font-size="10" fill="#64748b">
+      <text x="0"   y="78" text-anchor="middle">0</text>
+      <text x="200" y="78" text-anchor="middle">6</text>
+      <text x="400" y="78" text-anchor="middle">12</text>
+      <text x="600" y="78" text-anchor="middle">18</text>
+      <text x="800" y="78" text-anchor="middle">24 ч</text>
+    </g>
+  </g>
+
+  <!-- Legend / explanations -->
+  <g transform="translate(40,200)" font-size="12">
+    <!-- Driving -->
+    <rect x="0" y="0" width="20" height="20" fill="#1d4ed8"/>
+    <text x="30" y="14" font-weight="800" fill="#0f172a">Вождение (Reg. 561/2006)</text>
+    <text x="30" y="32" fill="#475569">Только активное управление ТС. Лимиты: 9 ч/день (×2 — до 10 ч), 56 ч/нед, 90 ч за 2 нед.</text>
+
+    <!-- Other work -->
+    <rect x="0" y="56" width="20" height="20" fill="#ea580c"/>
+    <text x="30" y="70" font-weight="800" fill="#0f172a">Другая работа</text>
+    <text x="30" y="88" fill="#475569">Погрузка / разгрузка, оформление CMR, заправка, мойка, ТО, проверки. НЕ вождение, но идёт</text>
+    <text x="30" y="104" fill="#475569">в рабочее время по Директиве 2002/15/WE.</text>
+
+    <!-- Availability -->
+    <rect x="0" y="124" width="20" height="20" fill="#eab308"/>
+    <text x="30" y="138" font-weight="800" fill="#0f172a">Время готовности (стояние / ожидание)</text>
+    <text x="30" y="156" fill="#475569">Ожидание загрузки/разгрузки, паромная переправа в бодрствующем состоянии, пассажирство</text>
+    <text x="30" y="172" fill="#475569">в двойном экипаже. НЕ в рабочем времени, но фиксируется тахографом.</text>
+
+    <!-- Rest -->
+    <rect x="0" y="192" width="20" height="20" fill="#16a34a"/>
+    <text x="30" y="206" font-weight="800" fill="#0f172a">Отдых</text>
+    <text x="30" y="224" fill="#475569">Сон, личное время. Минимум 11 ч/сутки (или 9 ч сокращ.), 45 ч/неделю (или 24 ч сокращ.).</text>
+  </g>
+
+  <!-- Limit summary box -->
+  <g transform="translate(40,440)">
+    <rect x="0" y="-22" width="800" height="20" fill="#fef9c3" stroke="#a16207" stroke-width="1" rx="3"/>
+    <text x="400" y="-7" text-anchor="middle" font-size="11" font-weight="700" fill="#713f12">
+      Рабочее время по Директиве 2002/15/WE = вождение + другая работа. Лимит: 60 ч/нед; среднее 48 ч за 4 мес.
+    </text>
+  </g>
+</svg>
