@@ -36,6 +36,8 @@ main h1{font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing
 main h2{font-size:1.2rem;margin:2rem 0 .5rem}
 main h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
 main img{display:block;max-width:100%;height:auto;margin:.75rem 0;border:1px solid var(--line);border-radius:6px;background:var(--soft)}
+.video{position:relative;aspect-ratio:16/9;margin:1rem 0;border-radius:6px;overflow:hidden;background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .tbl{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid var(--line);border-radius:6px}
 table{border-collapse:collapse;width:100%;font-size:.92em}
 td,th{border-bottom:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
@@ -65,7 +67,7 @@ main a{overflow-wrap:anywhere}
 <div class="wrap">
 <nav id="nav">
   <input type="search" id="q" placeholder="Ieškoti skyriaus…" aria-label="Ieškoti skyriaus">
-  <div class="cat"><p class="cat-t">Trip preparation</p><ul><li><a href="#s1">1. Introduction</a></li><li><a href="#s2">1B. Tractor and trailer hand-over and acceptance</a></li><li><a href="#s3">1C. Base procedure: on arrival and at hand-over</a></li><li><a href="#s4">1D. Responsibility and safety on the road</a></li><li><a href="#s5">1G. PickLoads app: a guide for drivers</a></li></ul></div><div class="cat"><p class="cat-t">Working with elektroninės prekybos klientas</p><ul><li><a href="#s6">A. Working on elektroninės prekybos klientas warehouse premises: driver rules</a></li><li><a href="#s7">A1. External warehouses in the elektroninės prekybos klientas network: loading and unloading</a></li><li><a href="#s8">4A. Incident on elektroninės prekybos klientas premises: driver action procedure</a></li><li><a href="#s9">22. How to use the elektroninės prekybos klientas Relay app</a></li></ul></div><div class="cat"><p class="cat-t">Working with logistikos klientas</p><ul><li><a href="#s10">D. logistikos klientas Freight: general rules and transport disruptions</a></li><li><a href="#s11">D1. logistikos klientas Connect app: driver's guide</a></li><li><a href="#s12">D2. Practical tips: working the logistikos klientas line with BDF</a></li><li><a href="#s13">D3. How to fill out the logistikos klientas Freight waybill (Frachtbrief)</a></li><li><a href="#s14">12B. BDF System: working with swap bodies</a></li></ul></div><div class="cat"><p class="cat-t">Safe driving</p><ul><li><a href="#s15">1E. Defensive driving</a></li><li><a href="#s16">1F. Blind spots and vulnerable road users</a></li></ul></div><div class="cat"><p class="cat-t">Driving hours &amp; tachograph</p><ul><li><a href="#s17">2. Driver hours of work and rest</a></li><li><a href="#s18">2E. Drivers' working and rest times: table of all 561/2006 rules</a></li><li><a href="#s19">2F. Daily driver rest: 11 hours, 9 hours and the 3+9 rule</a></li><li><a href="#s20">2G. 90 hours in 2 weeks, 56 hours per week and 10 hours of driving</a></li><li><a href="#s21">2H. Two 24-hour breaks in a row: two reduced weekly rests</a></li><li><a href="#s22">2I. Compensation for the 45-hour rest after a 24-hour break</a></li><li><a href="#s23">2J. Article 12 of Regulation 561/2006 in English: driving to the base or home</a></li><li><a href="#s24">2D. Cheat sheet: 10 golden rules for driving hours and rest</a></li><li><a href="#s25">2A. Manual entry of the 45-hour pause into the tachograph</a></li><li><a href="#s26">2B. Tachograph VDO DTCO 4.1 (GEN2): detailed manual</a></li><li><a href="#s27">2C. How to correctly note a driving-time breach on the tachograph printout</a></li></ul></div><div class="cat"><p class="cat-t">Accidents &amp; insurance</p><ul><li><a href="#s28">3. Accident procedure in the EU and filling in the European Accident Statement</a></li><li><a href="#s29">4. Insurance cases — what to do</a></li><li><a href="#s30">4B. Cheat sheet: 10 golden rules for an accident and an insurance claim</a></li></ul></div><div class="cat"><p class="cat-t">Cargo &amp; equipment</p><ul><li><a href="#s31">5. Reefer: setup and temperature control</a></li><li><a href="#s32">6. Setting trip goals</a></li><li><a href="#s33">7. Cargo placement and securing</a></li><li><a href="#s34">7A. Securing specific cargo: real cases</a></li><li><a href="#s35">8. Standard pallet dimensions and capacity</a></li><li><a href="#s36">10. Tech check: daily and weekly checklist</a></li><li><a href="#s37">11A. Safety and responsibility — transporto įmonė internal rules</a></li><li><a href="#s38">36. Cargo and Driver Security — TAPA TSR</a></li><li><a href="#s39">36B. TAPA trip incidents: response protocols</a></li></ul></div><div class="cat"><p class="cat-t">Trailer coupling</p><ul><li><a href="#s40">12. Coupling and uncoupling the semi-trailer</a></li><li><a href="#s41">12A. Wielton trailers: operating specifics</a></li><li><a href="#s42">12C. puspriekabės gamintojas semi-trailer: roof height (Varios)</a></li><li><a href="#s43">12D. SBS locks on the trailer: how to fit them correctly</a></li><li><a href="#s44">12E. Mega semi-trailer: loading, driving and handling</a></li></ul></div><div class="cat"><p class="cat-t">Documents &amp; tolls</p><ul><li><a href="#s45">14. Filling in CMR</a></li><li><a href="#s46">14A. CMR and accompanying-document samples</a></li><li><a href="#s47">14B. How to scan a CMR and other documents with WhatsApp</a></li><li><a href="#s48">16. OBU boxes and EU road tolls</a></li><li><a href="#s49">16-AT. Austria: toll box error</a></li><li><a href="#s50">16A. Fuel cards, toll bridges and tunnels</a></li><li><a href="#s51">16C. kelių mokesčių įrenginio tiekėjas K1 — install, configure and the companion app</a></li><li><a href="#s52">16C1. BOX E100 — instructions</a></li><li><a href="#s53">16D. Explanation of the German licence</a></li><li><a href="#s54">16E. Changing the axle count on the toll box</a></li></ul></div><div class="cat"><p class="cat-t">Driving rules by country</p><ul><li><a href="#s55">16B. General traffic restrictions across EU countries</a></li><li><a href="#s56">16B-DE. Germany for the truck driver: bans, speed, Maut, fines</a></li><li><a href="#s57">16B-FR. France for the truck driver: bans, speed, Crit'Air, fines</a></li><li><a href="#s58">16B-IT. Italy for the Truck Driver: Bans, Speed, ZTL, Fines</a></li><li><a href="#s59">16B-AT. Austria for the truck driver: night ban, Tyrol, winter, fines</a></li><li><a href="#s60">16B-ES. Spain for the truck driver: DGT bans, Catalonia, speed, fines</a></li><li><a href="#s61">16B-PL. Poland for the truck driver: bans, overtaking, e-TOLL, fines</a></li><li><a href="#s62">16B-CZ. The Czech Republic for truck drivers: bans, speed, myto, winter</a></li><li><a href="#s63">16B-SK. Slovakia for the truck driver: bans, myto, winter tyres</a></li><li><a href="#s64">16B-BNL. Belgium, the Netherlands, Luxembourg for truck drivers: road tolls, LEZ, resting in the cab</a></li></ul></div><div class="cat"><p class="cat-t">Eco-driving</p><ul><li><a href="#s65">E. Cheat sheet: 10 golden rules of eco-driving</a></li><li><a href="#s66">17. Eco-driving: sunkvežimio gamintojas B Actros</a></li><li><a href="#s67">18. Eco-driving: sunkvežimio gamintojas A FH / FH Aero</a></li><li><a href="#s68">18A. sunkvežimio gamintojas A FH / FH Aero: everyday functions</a></li><li><a href="#s69">19. Eco-driving: sunkvežimio gamintojas C XF / XG</a></li><li><a href="#s70">20. Eco-driving: Scania R/S</a></li></ul></div><div class="cat"><p class="cat-t">Other</p><ul><li><a href="#s71">21. Fuel card and road-expenses log</a></li><li><a href="#s72">24. Fuses — sunkvežimio gamintojas B Actros</a></li><li><a href="#s73">25. Fuses — sunkvežimio gamintojas A FH / FH Aero</a></li><li><a href="#s74">26. Fuses — sunkvežimio gamintojas C XF</a></li><li><a href="#s75">26A. Fuses — sunkvežimio gamintojas C XG / XG+</a></li><li><a href="#s76">27. Fuses — Scania R / S</a></li><li><a href="#s77">28. Truck navigation — setup and use</a></li><li><a href="#s78">29. Cab tilt — sunkvežimio gamintojas B Actros</a></li><li><a href="#s79">30. Cab tilt — sunkvežimio gamintojas C XG</a></li><li><a href="#s80">31. Cab tilt — sunkvežimio gamintojas C XF 106</a></li><li><a href="#s81">32. Cab tilt — sunkvežimio gamintojas A FH / FH Aero</a></li><li><a href="#s82">33. Snow chains — how to fit them on a tractor</a></li><li><a href="#s83">34. Electric tractor sunkvežimio gamintojas C XF Electric — operation</a></li><li><a href="#s84">35. How to replace the battery in the sunkvežimio gamintojas A FH Aero key fob</a></li><li><a href="#s85">37. C+E driver documents in Poland: Code 95, driver card, medical examination</a></li></ul></div>
+  <div class="cat"><p class="cat-t">Trip preparation</p><ul><li><a href="#s1">1. Introduction</a></li><li><a href="#s2">1B. Tractor and trailer hand-over and acceptance</a></li><li><a href="#s3">1C. Base procedure: on arrival and at hand-over</a></li><li><a href="#s4">1D. Responsibility and safety on the road</a></li></ul></div><div class="cat"><p class="cat-t">Safe driving</p><ul><li><a href="#s15">1E. Defensive driving</a></li><li><a href="#s16">1F. Blind spots and vulnerable road users</a></li></ul></div><div class="cat"><p class="cat-t">Driving hours &amp; tachograph</p><ul><li><a href="#s17">2. Driver hours of work and rest</a></li><li><a href="#s18">2E. Drivers' working and rest times: table of all 561/2006 rules</a></li><li><a href="#s19">2F. Daily driver rest: 11 hours, 9 hours and the 3+9 rule</a></li><li><a href="#s20">2G. 90 hours in 2 weeks, 56 hours per week and 10 hours of driving</a></li><li><a href="#s21">2H. Two 24-hour breaks in a row: two reduced weekly rests</a></li><li><a href="#s22">2I. Compensation for the 45-hour rest after a 24-hour break</a></li><li><a href="#s23">2J. Article 12 of Regulation 561/2006 in English: driving to the base or home</a></li><li><a href="#s24">2D. Cheat sheet: 10 golden rules for driving hours and rest</a></li><li><a href="#s25">2A. Manual entry of the 45-hour pause into the tachograph</a></li><li><a href="#s26">2B. Tachograph VDO DTCO 4.1 (GEN2): detailed manual</a></li><li><a href="#s27">2C. How to correctly note a driving-time breach on the tachograph printout</a></li></ul></div><div class="cat"><p class="cat-t">Accidents &amp; insurance</p><ul><li><a href="#s28">3. Accident procedure in the EU and filling in the European Accident Statement</a></li><li><a href="#s29">4. Insurance cases — what to do</a></li><li><a href="#s30">4B. Cheat sheet: 10 golden rules for an accident and an insurance claim</a></li></ul></div><div class="cat"><p class="cat-t">Cargo &amp; equipment</p><ul><li><a href="#s32">6. Setting trip goals</a></li><li><a href="#s33">7. Cargo placement and securing</a></li><li><a href="#s34">7A. Securing specific cargo: real cases</a></li><li><a href="#s35">8. Standard pallet dimensions and capacity</a></li><li><a href="#s36">10. Tech check: daily and weekly checklist</a></li><li><a href="#s37">11A. Safety and responsibility — transporto įmonė internal rules</a></li><li><a href="#s38">36. Cargo and Driver Security — TAPA TSR</a></li><li><a href="#s39">36B. TAPA trip incidents: response protocols</a></li></ul></div><div class="cat"><p class="cat-t">Trailer coupling</p><ul><li><a href="#s40">12. Coupling and uncoupling the semi-trailer</a></li><li><a href="#s41">12A. Wielton trailers: operating specifics</a></li><li><a href="#s42">12C. puspriekabės gamintojas semi-trailer: roof height (Varios)</a></li><li><a href="#s43">12D. SBS locks on the trailer: how to fit them correctly</a></li></ul></div><div class="cat"><p class="cat-t">Documents &amp; tolls</p><ul><li><a href="#s45">14. Filling in CMR</a></li><li><a href="#s46">14A. CMR and accompanying-document samples</a></li><li><a href="#s47">14B. How to scan a CMR and other documents with WhatsApp</a></li><li><a href="#s90">14C. LocTracker: iškrovimo statusai ir CMR įkėlimas</a></li><li><a href="#s48">16. OBU boxes and EU road tolls</a></li><li><a href="#s50">16A. Fuel cards, toll bridges and tunnels</a></li><li><a href="#s51">16C. kelių mokesčių įrenginio tiekėjas K1 — install, configure and the companion app</a></li><li><a href="#s52">16C1. BOX E100 — instructions</a></li><li><a href="#s54">16E. Changing the axle count on the toll box</a></li></ul></div><div class="cat"><p class="cat-t">Driving rules by country</p><ul><li><a href="#s55">16B. General traffic restrictions across EU countries</a></li><li><a href="#s56">16B-DE. Germany for the truck driver: bans, speed, Maut, fines</a></li><li><a href="#s57">16B-FR. France for the truck driver: bans, speed, Crit'Air, fines</a></li><li><a href="#s58">16B-IT. Italy for the Truck Driver: Bans, Speed, ZTL, Fines</a></li><li><a href="#s59">16B-AT. Austria for the truck driver: night ban, Tyrol, winter, fines</a></li><li><a href="#s60">16B-ES. Spain for the truck driver: DGT bans, Catalonia, speed, fines</a></li><li><a href="#s61">16B-PL. Poland for the truck driver: bans, overtaking, e-TOLL, fines</a></li><li><a href="#s62">16B-CZ. The Czech Republic for truck drivers: bans, speed, myto, winter</a></li><li><a href="#s63">16B-SK. Slovakia for the truck driver: bans, myto, winter tyres</a></li><li><a href="#s64">16B-BNL. Belgium, the Netherlands, Luxembourg for truck drivers: road tolls, LEZ, resting in the cab</a></li></ul></div><div class="cat"><p class="cat-t">Eco-driving</p><ul><li><a href="#s65">E. Cheat sheet: 10 golden rules of eco-driving</a></li><li><a href="#s66">17. Eco-driving: sunkvežimio gamintojas B Actros</a></li><li><a href="#s67">18. Eco-driving: sunkvežimio gamintojas A FH / FH Aero</a></li><li><a href="#s68">18A. sunkvežimio gamintojas A FH / FH Aero: everyday functions</a></li><li><a href="#s69">19. Eco-driving: sunkvežimio gamintojas C XF / XG</a></li><li><a href="#s70">20. Eco-driving: Scania R/S</a></li></ul></div><div class="cat"><p class="cat-t">Other</p><ul><li><a href="#s71">21. Fuel card and road-expenses log</a></li><li><a href="#s72">24. Fuses — sunkvežimio gamintojas B Actros</a></li><li><a href="#s73">25. Fuses — sunkvežimio gamintojas A FH / FH Aero</a></li><li><a href="#s74">26. Fuses — sunkvežimio gamintojas C XF</a></li><li><a href="#s75">26A. Fuses — sunkvežimio gamintojas C XG / XG+</a></li><li><a href="#s76">27. Fuses — Scania R / S</a></li><li><a href="#s77">28. Truck navigation — setup and use</a></li><li><a href="#s78">29. Cab tilt — sunkvežimio gamintojas B Actros</a></li><li><a href="#s79">30. Cab tilt — sunkvežimio gamintojas C XG</a></li><li><a href="#s80">31. Cab tilt — sunkvežimio gamintojas C XF 106</a></li><li><a href="#s81">32. Cab tilt — sunkvežimio gamintojas A FH / FH Aero</a></li><li><a href="#s82">33. Snow chains — how to fit them on a tractor</a></li><li><a href="#s83">34. Electric tractor sunkvežimio gamintojas C XF Electric — operation</a></li><li><a href="#s84">35. How to replace the battery in the sunkvežimio gamintojas A FH Aero key fob</a></li><li><a href="#s85">37. C+E vairuotojo dokumentai Lietuvoje: kodas 95, vairuotojo kortelė, sveikatos patikra</a></li></ul></div>
 </nav>
 <main>
 
@@ -148,31 +150,6 @@ main a{overflow-wrap:anywhere}
 </thead>
 <tbody>
 <tr>
-<td>22</td>
-<td>How to register with elektroninės prekybos klientas via the Relay app</td>
-<td><a href="https://www.youtube.com/watch?v=IhWM3MbMs4A" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=IhWM3MbMs4A</a></td>
-</tr>
-<tr>
-<td>22</td>
-<td>The elektroninės prekybos klientas Relay app</td>
-<td><a href="https://www.youtube.com/watch?v=keLAURVpZMM" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=keLAURVpZMM</a></td>
-</tr>
-<tr>
-<td>12B</td>
-<td>BDF system in action — swap body exchange on the road</td>
-<td><a href="https://www.youtube.com/watch?v=zyORkCjxtJ4" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=zyORkCjxtJ4</a></td>
-</tr>
-<tr>
-<td>12B</td>
-<td>Crash Course BDF — how to pick up a swap body</td>
-<td><a href="https://www.youtube.com/watch?v=-JvuB6VT0to" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=-JvuB6VT0to</a></td>
-</tr>
-<tr>
-<td>12B</td>
-<td>Loading a BDF container — instructions</td>
-<td><a href="https://www.youtube.com/watch?v=G8pI1KyQ2Og" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=G8pI1KyQ2Og</a></td>
-</tr>
-<tr>
 <td>2A</td>
 <td>Manual data entry on the VDO DTCO tachograph</td>
 <td><a href="https://www.youtube.com/watch?v=jwwpE0U-0EY" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=jwwpE0U-0EY</a></td>
@@ -186,16 +163,6 @@ main a{overflow-wrap:anywhere}
 <td>3</td>
 <td>European Accident Statement — filling it in after a crash</td>
 <td><a href="https://www.youtube.com/watch?v=FdLw3HfRaZU" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=FdLw3HfRaZU</a></td>
-</tr>
-<tr>
-<td>5</td>
-<td>Setting up the reefer — the basics in 3 minutes</td>
-<td><a href="https://www.youtube.com/watch?v=BPCSTKyle4c" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=BPCSTKyle4c</a></td>
-</tr>
-<tr>
-<td>5</td>
-<td>ThermoKing Smart Reefer 3 — temperature setup and controller use</td>
-<td><a href="https://www.youtube.com/watch?v=GNXJpvsaH-Q" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=GNXJpvsaH-Q</a></td>
 </tr>
 <tr>
 <td>7</td>
@@ -251,11 +218,6 @@ main a{overflow-wrap:anywhere}
 <td>12D</td>
 <td>How to use the SBS/ABLOY Turtle lock</td>
 <td><a href="https://www.youtube.com/watch?v=BP8EWnFVhB0" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=BP8EWnFVhB0</a></td>
-</tr>
-<tr>
-<td>12E</td>
-<td>Mega trailer vs. Standard trailer</td>
-<td><a href="https://www.youtube.com/watch?v=9t2qBVV6Bwk" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=9t2qBVV6Bwk</a></td>
 </tr>
 <tr>
 <td>14</td>
@@ -381,10 +343,6 @@ main a{overflow-wrap:anywhere}
 </table></div>
 <h2>PDF dokumentai</h2>
 <ul>
-<li>4A: <a href="/vairuotoju-vadovas/a/amazon-incident-checklist.pdf" target="_blank">elektroninės prekybos klientas_incident_checklist.pdf</a></li>
-<li>22: <a href="/vairuotoju-vadovas/a/Relay-Driver-Guide-RU.pdf" target="_blank">Relay-Driver-Guide-RU.pdf</a></li>
-<li>D1: <a href="/vairuotoju-vadovas/a/DHL-Connect-guide-en.pdf" target="_blank">logistikos klientas_Connect_guide_en.pdf</a></li>
-<li>D3: <a href="/vairuotoju-vadovas/a/DHL-Frachtbriefe-instrukcja-ru.pdf" target="_blank">logistikos klientas_Frachtbriefe_instrukcja_ru.pdf</a></li>
 <li>2B: <a href="/vairuotoju-vadovas/a/VDO-DTCO-4-1-instrukcja-ru.pdf" target="_blank">VDO_DTCO_4.1_instrukcja_ru.pdf</a></li>
 <li>3: <a href="/vairuotoju-vadovas/a/europrotokol-wspolne-oswiadczenie-PL-EN.pdf" target="_blank">europrotokol_wspolne_oswiadczenie_PL_EN.pdf</a></li>
 <li>3: <a href="/vairuotoju-vadovas/a/oswiadczenie-kierujacego-dwujezyczne.pdf" target="_blank">oswiadczenie_kierujacego_dwujezyczne.pdf</a></li>
@@ -608,7 +566,7 @@ Photos: vehicle outside and inside, trailer from all sides, all wheels, all dama
 <p>⚠ Speed &gt;105 km/h → trailer warranty void</p>
 <p>If diagnostics later reveal a speeding episode and the warranty is refused because of it — the driver who was speeding covers all the repair costs in case of a trailer failure. The over-speed log is stored in the diagnostic record at one-second resolution, so identifying who was at the wheel is trivial.</p>
 <h2>Staying in touch with management on the road</h2>
-<p>Phone budget on the road — 10 € a month, work matters only. You don't have to report mileage every morning, but management MUST hear from you about the key events of the trip.</p>
+<p>You don't have to report mileage every morning, but management MUST hear from you about the key events of the trip.</p>
 <p>⚠ Work phone — for work only</p>
 <p>The company phone is issued EXCLUSIVELY for work tasks — personal calls and non-work messaging are not allowed, the tariffs are very expensive. Make calls mainly via WhatsApp (over internet/Wi-Fi). A regular voice call through the mobile carrier can only be made to Polish numbers — you cannot call numbers in other countries that way.</p>
 <h3>What you must report</h3>
@@ -787,1708 +745,6 @@ Photos: vehicle outside and inside, trailer from all sides, all wheels, all dama
 </ul>
 <p>✓ You are the face of the company on the road</p>
 <p>Remember: on the road you represent transporto įmonė, and your actions directly shape the company image. How you talk at loading, how you drive, how your tractor looks on a lot — that is what the customer and other drivers see as «transporto įmonė».</p>
-
-<h1 id="s5">1G. PickLoads app: a guide for drivers</h1>
-<p>PickLoads is the mobile app for drivers. It brings all your daily work together: assigned trips, handover and takeover of a tractor unit, trailer or car with photos, requests for expenses, advances, fines and service, plus your earnings and deductions. Below: where everything is and how to go through each step.</p>
-<p>✓ Screenshots are from a test account</p>
-<p>Load IDs, vehicle numbers, amounts and dates in the pictures are examples. The interface can be in Russian or English — the language is switched on the sign-in screen and in the profile — so the English button names are given next to the descriptions.</p>
-<h2>1. Overview: the five sections of the app</h2>
-<p>At the bottom of the screen is the navigation bar. It switches between the five main sections:</p>
-<p><img loading="lazy" decoding="async" width="464" height="129" alt="Fig. 1G-1. PickLoads bottom navigation bar." src="/vairuotoju-vadovas/a/1G-01.webp" /> Zoom in</p>
-<p>Fig. 1G-1. PickLoads bottom navigation bar.</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Section</th>
-<th>What it is for</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Loads</td>
-<td>Trip cards: route, distance, start timer, loading and unloading statuses.</td>
-</tr>
-<tr>
-<td>Swap</td>
-<td>Pick up and Drop off of a tractor unit, trailer or car — with mandatory photos and an equipment check.</td>
-</tr>
-<tr>
-<td>Tickets</td>
-<td>Three kinds of requests: expenses (Ticket), advances and police fines (Advance), technical service (Service).</td>
-</tr>
-<tr>
-<td>Finance</td>
-<td>Earnings (Daily total), bonuses (Rewards), debt (Dept total), breakdown of transactions.</td>
-</tr>
-<tr>
-<td>Profile</td>
-<td>Personal and work details, interface language, log out.</td>
-</tr>
-</tbody>
-</table></div>
-<h2>2. Sign in and sign up</h2>
-<p>On first launch the Sign in screen opens. In the top right corner choose the interface language, then enter your Email and Password. If you don't have an account yet, tap Sign up; if you forgot your password, tap Forgot password.</p>
-<p><img loading="lazy" decoding="async" width="1600" height="865" alt="Fig. 1G-2. Sign in screen (left) and sign up screens." src="/vairuotoju-vadovas/a/1G-02.webp" /> Zoom in</p>
-<p>Fig. 1G-2. Sign in screen (left) and sign up screens.</p>
-<h3>Sign up</h3>
-<ul>
-<li>Confirm your e-mail: enter the 8-digit code in the XXXX-XXXX format that is sent to your e-mail. Until the code is entered, the form fields are locked.</li>
-<li>Fill in the form: e-mail, personal phone (with country code), password and its confirmation, Name, Surname, date of birth, Nationality, a profile photo in PNG format, your tachograph card number (Tacho ID) and home address.</li>
-<li>Tick the box to accept the Privacy policy and Terms of use — only then does the Sign up button become active.</li>
-</ul>
-<h3>Password recovery (Forgot password)</h3>
-<p><img loading="lazy" decoding="async" width="974" height="700" alt="Fig. 1G-3. Password recovery: e-mail → 8-digit code → new password." src="/vairuotoju-vadovas/a/1G-03.webp" /> Zoom in</p>
-<p>Fig. 1G-3. Password recovery: e-mail → 8-digit code → new password.</p>
-<ul>
-<li>On the Forgot password screen enter the e-mail you registered with and tap Send code.</li>
-<li>In the Verification window enter the 8-digit code from the e-mail. If the e-mail did not arrive, the Resend code button becomes available when the timer runs out.</li>
-<li>Wrong code — the fields turn red and «The code is incorrect» appears. Correct code — the fields turn green and the Create new password screen opens.</li>
-</ul>
-<h2>3. Loads: your trips</h2>
-<p>The Loads section lists the trips assigned to you. Each card holds all the information you need for the job.</p>
-<p><img loading="lazy" decoding="async" width="1600" height="443" alt="Fig. 1G-4. Trip card and cancellation menu (left), loading confirmation (centre) and unloading confirmation (right)." src="/vairuotoju-vadovas/a/1G-04.webp" /> Zoom in</p>
-<p>Fig. 1G-4. Trip card and cancellation menu (left), loading confirmation (centre) and unloading confirmation (right).</p>
-<h3>What the trip card shows</h3>
-<ul>
-<li>ID and client — the unique load code (e.g. AAD4AB7ER), order type (Spot / Tendered) and the customer's logo.</li>
-<li>Starts in — countdown to the planned start of the trip.</li>
-<li>Destinations — numbered route points (e.g. 1. WRO5 Okmiany → 2. OVD1 Siero) with the planned arrival date and time. The Show route link opens the route on a map.</li>
-<li>Distance &amp; Time — route length in kilometres and estimated driving time.</li>
-<li>The «three dots» menu — special notices for the trip, for example «Load is canceled».</li>
-</ul>
-<h3>How to mark loading and unloading</h3>
-<ul>
-<li>Loading: tap Start loading. In the Load statement window («Change load status to "Loaded"?») tap Confirm. A green Is loaded mark appears and the button changes to Start unloading.</li>
-<li>Unloading: after unloading tap Start unloading and in the Load statement window («Change load status to "Unload" and send the load to history?») tap Confirm. The trip moves to history automatically.</li>
-</ul>
-<p>⚠ Mark statuses on time</p>
-<p>Tap Start loading and Start unloading right after the actual loading and unloading, not all at once at the end of the day — dispatch uses these marks to see where the load is.</p>
-<h2>4. Swap: taking over and handing over vehicles</h2>
-<p>The Swap section is the official record of the vehicle's condition and equipment when you take over or hand over a tractor unit, trailer or car. How to inspect the vehicle on site — see sections 1B and 1C; in the app you document the same thing.</p>
-<p><img loading="lazy" decoding="async" width="437" height="932" alt="Fig. 1G-5. Choosing the operation (Pick up / Drop off) and the vehicle type." src="/vairuotoju-vadovas/a/1G-05.webp" /> Zoom in</p>
-<p>Fig. 1G-5. Choosing the operation (Pick up / Drop off) and the vehicle type.</p>
-<h3>Step 1. Choose the action and the vehicle type</h3>
-<ul>
-<li>Choose an action: select Pick up or Drop off. Until an action is chosen, the vehicle cards are inactive.</li>
-<li>Choose a vehicle: Truck (tractor unit), Trailer or Car.</li>
-</ul>
-<p>✓ You cannot take a second tractor unit</p>
-<p>If a tractor unit is already assigned to you, the Truck card is locked when you choose Pick up, with the message: «You cannot pick up another truck because one is already assigned to you». First do the Drop off of the previous one.</p>
-<h3>Step 2. Fill in the pick-up / drop-off card</h3>
-<p>Your name and e-mail are already on the page of the chosen vehicle. Fill in:</p>
-<p><img loading="lazy" decoding="async" width="1295" height="932" alt="Fig. 1G-6. Pick-up card: number, photos from all sides, equipment list and comment." src="/vairuotoju-vadovas/a/1G-06.webp" /> Zoom in</p>
-<p>Fig. 1G-6. Pick-up card: number, photos from all sides, equipment list and comment.</p>
-<ul>
-<li>Vehicle number (Swap details) — choose it from the list; quick search by characters works (e.g. KRA55F4S).</li>
-<li>External photos (Attach external photos) — mandatory. On the vehicle diagram tap the arrows and take 6 views: Front view, Front left, Back left, Back view, Front right wheel, Back right wheel.</li>
-<li>Interior photos (Attach interior photos) — up to 3 photos.</li>
-<li>Additional photos (Attach additional photos) — up to 16 photos: damage, dirt, dashboard readings. Remove an unwanted photo with the cross (×).</li>
-<li>Equipment list (Items) — tick what is present and use the «−» / «+» buttons to correct the actual quantity.</li>
-<li>Comment — mandatory, up to 200 characters: the vehicle's condition, damage you noticed, anything missing.</li>
-<li>Tap Submit.</li>
-</ul>
-<p>⚠ Photos protect you</p>
-<p>Anything not photographed and not written in the comment at takeover is later treated as damage that happened while you had the vehicle. Take clear photos in good light, each damage as a separate additional photo.</p>
-<h3>Equipment list (Items) by vehicle type</h3>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Tractor unit (Truck) — 13 items</th>
-<th>Trailer — 6 items</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1. Black folder</td>
-<td>1. Documents</td>
-</tr>
-<tr>
-<td>2. Phone</td>
-<td>2. Load bar (Belka)</td>
-</tr>
-<tr>
-<td>3. Padlock</td>
-<td>3. Lashing strap (Belt)</td>
-</tr>
-<tr>
-<td>4. Wrench set</td>
-<td>4. Security lock</td>
-</tr>
-<tr>
-<td>5. Light bulb set</td>
-<td>5. Spare wheels (Extra wheels quantity)</td>
-</tr>
-<tr>
-<td>6. Fuse set</td>
-<td>6. Customs rope</td>
-</tr>
-<tr>
-<td>7. Jack with wheel changer</td>
-<td></td>
-</tr>
-<tr>
-<td>8. Rubber bands / O-rings</td>
-<td></td>
-</tr>
-<tr>
-<td>9. Snow chains</td>
-<td></td>
-</tr>
-<tr>
-<td>10. Fire extinguisher</td>
-<td></td>
-</tr>
-<tr>
-<td>11. Reflective vest</td>
-<td></td>
-</tr>
-<tr>
-<td>12. EU-standard warning triangle (EU approved warning)</td>
-<td></td>
-</tr>
-<tr>
-<td>13. Car first aid kit</td>
-<td></td>
-</tr>
-</tbody>
-</table></div>
-<h2>5. Tickets</h2>
-<p>The main screen of the Tickets section shows three kinds of requests, each with its own create button:</p>
-<ul>
-<li>Ticket — expenses (+ Create ticket);</li>
-<li>Advance — an advance or a police fine (+ Create advance);</li>
-<li>Service — technical service and repairs (+ Create service).</li>
-</ul>
-<p><img loading="lazy" decoding="async" width="437" height="932" alt="Fig. 1G-7. Main screen of the Tickets section." src="/vairuotoju-vadovas/a/1G-07.webp" /> Zoom in</p>
-<p>Fig. 1G-7. Main screen of the Tickets section.</p>
-<h3>How to work with request cards</h3>
-<ul>
-<li>Tapping anywhere on a card expands or collapses the details.</li>
-<li>The red bin in the top right corner closes the request (Close ticket / Close advance): enter the reason for cancelling and tap Confirm.</li>
-</ul>
-<h3>5.1. Expense request (Ticket)</h3>
-<p><img loading="lazy" decoding="async" width="749" height="932" alt="Fig. 1G-8. List of requests (left) and the Create ticket window." src="/vairuotoju-vadovas/a/1G-08.webp" /> Zoom in</p>
-<p>Fig. 1G-8. List of requests (left) and the Create ticket window.</p>
-<ul>
-<li>Tap + Create ticket.</li>
-<li>Choose the topic (Ticket topic). If the topic is Item, also specify the exact inventory items.</li>
-<li>Enter the amount and currency (Amount &amp; currency).</li>
-<li>Set the date and time of purchase with the scroll picker (Date &amp; time — day, hour, minute).</li>
-<li>Attach a photo of the fiscal receipt (Attach fiscal receipt) — mandatory; add other photos if needed (Attach additional images).</li>
-<li>Fill in the Description and tap Submit.</li>
-</ul>
-<p>⚠ The receipt photo is mandatory</p>
-<p>The fiscal receipt photo is a mandatory field. Photograph the receipt right after the purchase, whole and legible: the amount, date and seller's name must be readable.</p>
-<h3>5.2. Advance and police fine (Advance)</h3>
-<p><img loading="lazy" decoding="async" width="866" height="932" alt="Fig. 1G-9. The Advance section and the create advance window." src="/vairuotoju-vadovas/a/1G-09.webp" /> Zoom in</p>
-<p>Fig. 1G-9. The Advance section and the create advance window.</p>
-<p>Tap + Create advance, choose the topic — Advance or Police fine — and enter the amount, currency and description. The request then moves through the tabs:</p>
-<ul>
-<li>Pending — the request has been created and is awaiting review.</li>
-<li>Paid &amp; waiting — the money has been paid; the card has a Payment confirmation file and the Paid amount.</li>
-<li>Rejected — the request was refused; the reason is shown on the card.</li>
-</ul>
-<p>Police fine requests have High priority:</p>
-<ul>
-<li>Pending — the fine is registered and being checked.</li>
-<li>Paid &amp; Waiting — the company has paid the fine (the card has a Payment confirmation), and an orange Awaiting invoice upload badge appears. You must upload a photo of the receipt in the Invoice block and tap Accept — the status changes to a green Invoice is uploaded.</li>
-<li>Paid — the request is closed and the full breakdown is shown: Final amount, Driver due amount, Company due amount, Drivers fund due amount and the Police fine type.</li>
-</ul>
-<p>⚠ Don't forget to upload the fine receipt</p>
-<p>As long as the orange Awaiting invoice upload badge is on the fine card, the request is not closed. Upload a photo of the receipt and tap Accept.</p>
-<h3>5.3. Service</h3>
-<p><img loading="lazy" decoding="async" width="394" height="834" alt="Fig. 1G-10. The Create service window." src="/vairuotoju-vadovas/a/1G-10.webp" /> Zoom in</p>
-<p>Fig. 1G-10. The Create service window.</p>
-<p>Tap + Create service and specify: Service type (e.g. Truck), Service topic, Truck number, photos of the fault (Uploaded images) and the Description.</p>
-<ul>
-<li>If an expense report is needed for the repair, the card shows the Requires ticket status and a Create ticket button. Once the request is created, the status changes to Ticket is created and the Go to ticket button opens it.</li>
-<li>The service manager may leave you directions in the Instructions for driver block — read them.</li>
-<li>The Responsibility field shows who pays for the repair: Company, Driver or Not defined.</li>
-</ul>
-<h3>Request status tabs</h3>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Tab</th>
-<th>What it contains</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Pending</td>
-<td>New requests waiting to be reviewed by a manager or accounting. Such a request can still be cancelled.</td>
-</tr>
-<tr>
-<td>Paid &amp; Waiting</td>
-<td>Advance and Service: payment has been made, waiting for the driver to upload the closing invoice.</td>
-</tr>
-<tr>
-<td>Paid</td>
-<td>Fully completed and paid requests with payment documents and a financial breakdown.</td>
-</tr>
-<tr>
-<td>Rejected</td>
-<td>Requests rejected on review, always with the reason for rejection (Rejection reason).</td>
-</tr>
-</tbody>
-</table></div>
-<h2>6. Finance</h2>
-<p>The Finance section shows your earnings, bonuses and current deductions.</p>
-<p><img loading="lazy" decoding="async" width="1600" height="863" alt="Fig. 1G-11. Finance summary panel, Daily total, Rewards and Fines." src="/vairuotoju-vadovas/a/1G-11.webp" /> Zoom in</p>
-<p>Fig. 1G-11. Finance summary panel, Daily total, Rewards and Fines.</p>
-<h3>6.1. Summary blocks</h3>
-<ul>
-<li>Daily total (Salary / Daily total) — earnings for the period in EUR and PLN, change versus last month (e.g. +5% from last month), days worked (Days), mileage (KM) and a calendar to choose the period. Tap the block to open Daily total broken down by day: country, daily Rate, Work time, kilometres, truck number and status.</li>
-<li>Rewards — bonuses in EUR and PLN. The list shows whether a bonus is still Pending or Confirmed; the bonus window shows the amount and description.</li>
-<li>Dept total — current deductions or debt in EUR and PLN.</li>
-<li>Categories — totals in PLN and EUR by section: Advance, Service, Expenses, Fines (internal fines) and Road fines.</li>
-</ul>
-<h3>6.2. Transaction details</h3>
-<p>In the Expenses, Fines and Road fines categories a list of transactions opens with the columns Date (date and time), Ticket topic, Amount and Status (e.g. Confirmed). Tap a row to open the transaction card: Truck No, the date of the offence (for road fines), photos or a scan of the protocol (Uploaded protocol) and the description.</p>
-<p>✓ Disagree with a deduction?</p>
-<p>Open the transaction card and check the protocol and the description. If you think the deduction is wrong, contact your dispatcher or accounting.</p>
-<h2>7. Profile</h2>
-<p><img loading="lazy" decoding="async" width="866" height="932" alt="Fig. 1G-12. Driver profile: personal and work details, log out button. Personal data of the test account is blurred." src="/vairuotoju-vadovas/a/1G-12.webp" /> Zoom in</p>
-<p>Fig. 1G-12. Driver profile: personal and work details, log out button. Personal data of the test account is blurred.</p>
-<p>At the top: your photo (you can upload or change it), full name and role. Below:</p>
-<ul>
-<li>the app interface language;</li>
-<li>full name;</li>
-<li>account e-mail;</li>
-<li>personal phone;</li>
-<li>work phone;</li>
-<li>Tacho ID — your tachograph card number;</li>
-<li>home address;</li>
-<li>registration number of the truck assigned to you.</li>
-</ul>
-<p>✓ Check the data in your profile</p>
-<p>Especially Tacho ID and phone: dispatch and accounting use them to reach you. If something is wrong, correct it or tell the office.</p>
-<h3>Log out</h3>
-<p>Tap Log out in the top right corner. The question «Are you sure you want to log out?» appears — tap Confirm to log out or Cancel to stay.</p>
-
-<h1 id="s6">A. Working on elektroninės prekybos klientas warehouse premises: driver rules</h1>
-<h2>What this section covers</h2>
-<p>elektroninės prekybos klientas sets strict requirements for how drivers behave on its warehouse premises (FC — Fulfilment Center). On entry, every driver must read and sign the site rules. Below is the set of mandatory rules, based on elektroninės prekybos klientas's official carrier regulation (Carrier SOP, Pan-EU).</p>
-<p>⚠ Breaking the rules = removal from site and a ban</p>
-<p>Aggressive conduct or failure to follow the safety rules is not tolerated: the driver is removed from the premises immediately and the carrier may be banned from future deliveries. So the rules below are not advice — they are mandatory.</p>
-<p>✓ Each site may have its own rules</p>
-<p>These rules apply at all elektroninės prekybos klientas sites in the EU. A specific site may have additional requirements — always read the signage and the briefing handed to you on entry.</p>
-<h2>Entry and check-in</h2>
-<ul>
-<li>Register your arrival at the gatehouse (or pre-check area) as soon as you arrive — even if there is a queue. If you do not report your arrival, the trip may be counted as a No-Show with a chargeback.</li>
-<li>Enter and exit only through the marked gates.</li>
-<li>Read and sign the site rules — your signature confirms that you understand them and agree to follow them.</li>
-<li>Access is forbidden to children and persons under 18, to outsiders (anyone who is not an employee of the carrier), and to any animals.</li>
-</ul>
-<p>⚠ Don't arrive more than 2 hours before your scheduled time</p>
-<p>Unless the forwarding department has told you to arrive earlier, don't show up for loading/unloading more than 2 hours before the time elektroninės prekybos klientas assigned you. Arrival is logged automatically by GPS, even if you haven't checked in on site — an early arrival counts as an untimely arrival and hurts your punctuality score. If you haven't been unloaded within 1.5 hours of your scheduled arrival time, be sure to notify the forwarding department. The mark is triggered already about 1 km before the warehouse, so if you are early, wait outside that zone.</p>
-<h2>Personal protective equipment (PPE)</h2>
-<p>At all times on the premises, while outside the cab, the driver must wear:</p>
-<ul>
-<li>a high-visibility vest, class 2 or above;</li>
-<li>S1P safety footwear.</li>
-</ul>
-<p>The driver provides their own PPE. You may not leave the cab without a hi-vis vest and safety footwear.</p>
-<h2>Moving around the site</h2>
-<ul>
-<li>Speed — no more than 15 km/h (10 mph). If a different limit is posted at the site, follow it.</li>
-<li>Give way to pedestrians.</li>
-<li>Follow the signage and the instructions of elektroninės prekybos klientas personnel (Yard Marshal, shunter).</li>
-<li>You may not use a mobile phone while driving, nor while standing or walking in the yard.</li>
-<li>Use the marked pedestrian walkways only. Taking shortcuts is forbidden.</li>
-<li>Do not remain in the yard without an elektroninės prekybos klientas escort.</li>
-<li>You may not take driving-hours (RTO) breaks on elektroninės prekybos klientas premises.</li>
-</ul>
-<h2>Docking and reversing</h2>
-<ul>
-<li>Before reversing into a bay, get authorization (gatehouse, Yard Marshal or shunter).</li>
-<li>While reversing, switch on your hazard lights and reverse alarm.</li>
-<li>elektroninės prekybos klientas does NOT provide a banksman. You may not ask staff to help with the manoeuvre — the driver must be able to manoeuvre alone. Assisting other drivers' manoeuvres is also forbidden.</li>
-<li>Never walk behind or beside a reversing vehicle — those are blind spots.</li>
-<li>Once parked — apply the parking brake and switch off the engine; apply the trailer parking brake too.</li>
-<li>Switch off the engine during check-in, sealing, and whenever personnel are working within 6 m of the vehicle.</li>
-</ul>
-<p>⚠ Do not touch safety equipment</p>
-<p>Before loading, the wheels are secured with chocks or an automatic lock. Removing or attempting to remove any fitted safety equipment is forbidden. Do not attach to a trailer that has a Lock'n'Stop stand or a jack stand in front of it — that means it is being loaded or unloaded.</p>
-<h2>Keys and waiting</h2>
-<ul>
-<li>Hand your keys (including spare keys) and paperwork to the Outdoor Yard Marshal or security for the duration of (un)loading.</li>
-<li>Leave the cab and wait in the Drivers Waiting Room.</li>
-<li>Do not leave the room or return to your vehicle without authorization. The Yard Marshal escorts you to the vehicle and back.</li>
-<li>To use a restroom outside the Drivers Waiting Room, you must be escorted by elektroninės prekybos klientas personnel (unless a dedicated safe walkway is provided).</li>
-</ul>
-<p>After (un)loading you will be notified and your paperwork and keys returned so you can depart.</p>
-<h2>Leaving the bay</h2>
-<p>⚠ Only on a green light</p>
-<p>You may pull away from the bay only when the bay traffic light is green. If there is no light, only on the explicit instruction of a Yard Marshal or shunter. Pulling away on a red light is a serious safety violation.</p>
-<h2>What is forbidden</h2>
-<ul>
-<li>Smoking outside designated areas; eating or drinking outside designated locations; using your own cooking equipment.</li>
-<li>Alcohol and drugs on the premises are strictly prohibited.</li>
-<li>Entering the warehouse without permission and an elektroninės prekybos klientas escort.</li>
-<li>Climbing ladders or the rear of the trailer and working at height; access to the trailer floor from ground level is forbidden. Open doors and curtains only from the ground or the dock.</li>
-<li>Aggressive conduct and non-compliance lead to immediate removal from the site and a ban on future deliveries.</li>
-</ul>
-<h2>Accidents and evacuation</h2>
-<ul>
-<li>Report any incident (damage to the vehicle, building, property or environment) to elektroninės prekybos klientas management immediately.</li>
-<li>In an evacuation, switch off the engine at once (without blocking evacuation routes), leave the vehicle and go to the nearest assembly point. Do not move the vehicle at this time.</li>
-</ul>
-<p>✓ Incident procedure and app are in separate sections</p>
-<p>The step-by-step procedure for damage or missing equipment is in the section “Incident on elektroninės prekybos klientas premises”. Working with the app is in the “elektroninės prekybos klientas Relay” section.</p>
-<h2>In short: on elektroninės prekybos klientas premises</h2>
-<ul>
-<li>Registered at the gatehouse as soon as I arrived.</li>
-<li>Wearing a hi-vis vest (class 2+) and S1P footwear.</li>
-<li>Speed ≤ 15 km/h, giving way to pedestrians, phone away.</li>
-<li>Reversing only with authorization and hazard lights; elektroninės prekybos klientas gives no banksman.</li>
-<li>Keys handed in, waiting in the Drivers Waiting Room, escorted across the yard.</li>
-<li>Leaving the bay only on a green light.</li>
-<li>No smoking or eating outside zones, not entering the warehouse, not working at height.</li>
-<li>Any incident — report to elektroninės prekybos klientas immediately.</li>
-</ul>
-
-<h1 id="s7">A1. External warehouses in the elektroninės prekybos klientas network: loading and unloading</h1>
-<h2>What this section is about</h2>
-<p>Besides elektroninės prekybos klientas’s own warehouses with a site code (KSF7, NUE1, LEJ5, etc.), some orders in the elektroninės prekybos klientas network go to external warehouses — they have no such code, but the order is placed through the elektroninės prekybos klientas network and handled in the elektroninės prekybos klientas Relay app.</p>
-<p>How these warehouses differ from regular elektroninės prekybos klientas sites:</p>
-<ul>
-<li>Often there is no QR-code scanning procedure at the gate.</li>
-<li>Everything relies on the driver arriving at the point marked in the app. Once you are there, a loading window appears in the app, with a button at the bottom to confirm that loading has started.</li>
-<li>The point in the app is often located away from the warehouse itself — due to a navigation error on elektroninės prekybos klientas’s side.</li>
-</ul>
-<p>⚠ App point does not match the warehouse — inform the dispatcher/forwarder</p>
-<p>In this situation it is best to inform the dispatcher or forwarder right away so that they send a request to elektroninės prekybos klientas and elektroninės prekybos klientas itself sets the arrival time.</p>
-<h2>If the elektroninės prekybos klientas point and the actual warehouse do not match</h2>
-<p>There are usually two possible scenarios:</p>
-<h3>Scenario 1. elektroninės prekybos klientas point first, then the warehouse</h3>
-<p>The driver is told to go to a specific point and complete the loading-related steps there. Then the driver goes to load at the actual loading point — and informs the forwarder so that they pass everything on to elektroninės prekybos klientas.</p>
-<h3>Scenario 2. The elektroninės prekybos klientas point is ignored</h3>
-<p>The driver goes straight to the actual loading point. The forwarder is informed and sends a request to elektroninės prekybos klientas to set the arrival mark (A).</p>
-<h2>Arrival marks in elektroninės prekybos klientas</h2>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Mark</th>
-<th>Meaning</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>MG — mobile geofence</td>
-<td>GPS mark that the driver has arrived on site (triggered about 1 km before the warehouse)</td>
-</tr>
-<tr>
-<td>Y</td>
-<td>Loading terminal confirms the driver has been checked in</td>
-</tr>
-<tr>
-<td>G</td>
-<td>Gate sensor scanner recorded the plates passing through the gate</td>
-</tr>
-</tbody>
-</table></div>
-<p>Any mark changes the route status and reduces the chance of complications. Ideally, every stop should have a Y mark.</p>
-<h2>After loading / unloading</h2>
-<p>As soon as you have been loaded or unloaded, always send the CMR/delivery notes to the forwarder or dispatcher — they will pass them on to elektroninės prekybos klientas. elektroninės prekybos klientas needs complete reporting for the order: even when elektroninės prekybos klientas sets the arrival marks, the app at these warehouses does not work properly all the way to unloading.</p>
-<h2>Checklist</h2>
-<ul>
-<li>Arrived at the app point; if it does not match the warehouse — informed the dispatcher/forwarder.</li>
-<li>If loaded away from the elektroninės prekybos klientas point — the forwarder knows and has requested the arrival mark.</li>
-<li>Confirmed in the loading window that loading has started.</li>
-<li>After loading/unloading, sent the CMR/delivery notes to the forwarder/dispatcher.</li>
-</ul>
-
-<h1 id="s8">4A. Incident on elektroninės prekybos klientas premises: driver action procedure</h1>
-<h2>When to use this procedure</h2>
-<p>This procedure sets the mandatory steps for incidents found on elektroninės prekybos klientas premises (FC — Fulfilment Center). It applies in four cases:</p>
-<ul>
-<li>tractor damage;</li>
-<li>trailer damage;</li>
-<li>missing safety bars;</li>
-<li>missing cargo straps.</li>
-</ul>
-<p>✓ Purpose</p>
-<p>Make sure every incident is reported correctly, fully documented and processed through to the final financial decision. Whether elektroninės prekybos klientas accepts the claim or charges the damage to the carrier depends on how accurately the driver completes the first step.</p>
-<h2>Driver responsibilities</h2>
-<p>The driver is responsible for the first and most important stage: report the incident, record it and pass the information to the dispatcher. All of this is done while the driver is still on elektroninės prekybos klientas premises.</p>
-<h3>1. Report the incident immediately</h3>
-<p>As soon as you notice it, report the incident to elektroninės prekybos klientas representatives:</p>
-<ul>
-<li>Yard Marshal — the elektroninės prekybos klientas yard coordinator;</li>
-<li>Site POC — the site contact person (Site Point of Contact).</li>
-</ul>
-<p>⚠ Report it while you are still on elektroninės prekybos klientas premises</p>
-<p>The incident must always be reported while the driver is still on elektroninės prekybos klientas premises. If you leave the FC and report later, elektroninės prekybos klientas may reject the claim and the cost will fall on the carrier or the driver.</p>
-<h3>2. Inform the dispatcher</h3>
-<p>Contact the dispatcher immediately and report three things:</p>
-<ul>
-<li>what happened;</li>
-<li>where it happened (site, FC);</li>
-<li>when it happened.</li>
-</ul>
-<h3>3. Take photos</h3>
-<p>The photos must:</p>
-<ul>
-<li>clearly show the damage or missing equipment;</li>
-<li>be taken on elektroninės prekybos klientas premises;</li>
-<li>be taken before leaving the FC.</li>
-</ul>
-<h3>4. Collect the Site POC details</h3>
-<p>Record the details of the elektroninės prekybos klientas representative who took the report:</p>
-<ul>
-<li>name;</li>
-<li>role of the elektroninės prekybos klientas representative (if available).</li>
-</ul>
-<h3>5. Prepare the driver's statement</h3>
-<p>Prepare a short factual statement — facts only, no assumptions or opinions.</p>
-<p>✓ Example of a driver's statement</p>
-<p>“During unloading, damage to the rear bumper of the trailer was found. The incident was immediately reported to the Yard Marshal. Photos were taken before leaving the FC.”</p>
-<ul>
-<li>Incident reported to elektroninės prekybos klientas (Yard Marshal / Site POC).</li>
-<li>Dispatcher informed (what / where / when).</li>
-<li>Photos taken on elektroninės prekybos klientas premises before leaving the FC.</li>
-<li>Site POC details recorded (name, role).</li>
-<li>Driver's statement prepared.</li>
-</ul>
-<p>Driver checklist (elektroninės prekybos klientas) — bilingual PDF (RU/EN + PL/EN)</p>
-<p>Printable form to fill in on the spot: incident details, type, sequence of actions, Site POC details, driver’s statement. Every page is in two languages (English under each line), because transport is international. Front side Russian + English, back side Polish + English. Keep it in the cab and fill it in before leaving the FC. <a href="/vairuotoju-vadovas/a/amazon-incident-checklist.pdf" target="_blank">Atsisiųsti →</a></p>
-<h2>Process overview</h2>
-<p>The full incident-handling path has three stages. The driver is responsible only for the first; after that the dispatcher and the Accessorial Team handle the case.</p>
-<h3>Stage 1. Driver (on elektroninės prekybos klientas premises)</h3>
-<p>Found the incident → reported it to elektroninės prekybos klientas → took photos → informed the dispatcher → prepared the statement.</p>
-<h3>Stage 2. Dispatcher</h3>
-<p>Opened an elektroninės prekybos klientas Damage / Missing Equipment case → collected the documentation → submitted the case → added a record to the Damage Tracker.</p>
-<h3>Stage 3. Accessorial Team</h3>
-<p>Review and handling of the claim, communication with elektroninės prekybos klientas → financial decision and case closure.</p>
-<p>⚠ Key points for the driver</p>
-<p>Always report the incident before leaving elektroninės prekybos klientas premises. Always take photos on elektroninės prekybos klientas premises. Always collect the Site POC details. Describe facts only — no assumptions or opinions. Do not delay reporting to the dispatcher.</p>
-
-<h1 id="s9">22. How to use the elektroninės prekybos klientas Relay app</h1>
-<h2>What elektroninės prekybos klientas Relay is</h2>
-<p>elektroninės prekybos klientas Relay is a mobile app for drivers running trips for elektroninės prekybos klientas. It requires mandatory registration, an electronic agreement and strict adherence to elektroninės prekybos klientas's protocol at every step.</p>
-<h2>In brief: how the workflow goes</h2>
-<p><img loading="lazy" decoding="async" width="720" height="742" alt="Five steps of one trip in elektroninės prekybos klientas Relay — from the task to driving the route." src="/vairuotoju-vadovas/a/22-01.svg" /></p>
-<p>Five steps of one trip in elektroninės prekybos klientas Relay — from the task to driving the route.</p>
-<p>In short, an elektroninės prekybos klientas Relay trip goes like this:</p>
-<ul>
-<li>A task comes in — open the app, press «Start work» and enter the tractor and trailer.</li>
-<li>Drive to the elektroninės prekybos klientas warehouse. On arrival the app detects your location and marks the arrival automatically. The arrival is registered roughly 1 km before the warehouse.</li>
-<li>Complete check-in and get your ramp (dock door) number, then drive to the ramp.</li>
-<li>After loading and receiving all the documents, seals, etc., mark the loading in the app and drive off.</li>
-<li>While carrying the load, keep geolocation on and follow the elektroninės prekybos klientas route.</li>
-</ul>
-<p>✓ If there is no electronic CMR</p>
-<p>If the app has no electronic CMR, ask for a paper one to be printed. Stamp it, sign it and write in the tractor and trailer numbers.</p>
-<p>When swapping trailers, the dispatcher changes the task in the app — you don't need to switch anything.</p>
-<p>elektroninės prekybos klientas Relay app guide (PDF)</p>
-<p>The full official driver's guide to the elektroninės prekybos klientas Relay app (in Russian) — download and view. <a href="/vairuotoju-vadovas/a/Relay-Driver-Guide-RU.pdf" target="_blank">Atsisiųsti →</a></p>
-<p>📹 How to register with elektroninės prekybos klientas via the Relay app</p>
-<p>🎬 Video: How to register with elektroninės prekybos klientas via the Relay app — <a href="https://www.youtube.com/watch?v=IhWM3MbMs4A" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=IhWM3MbMs4A</a></p>
-<p>A short step-by-step video on registering in elektroninės prekybos klientas Relay. Complements the guide above.</p>
-<h2>1. Start screen and tractor registration</h2>
-<p>If you have no assigned tasks — you see a waiting screen. When a task is assigned — a screen with detailed cargo info appears. Press «Start work» to begin.</p>
-<p>✓ Vehicle registration</p>
-<p>Make sure your vehicle is registered in elektroninės prekybos klientas IN ADVANCE. Registering on the spot wastes hours.</p>
-<p>Before the trip — register the tractor and trailer. Then press «Next».</p>
-<p>Enter the trailer number: pick from the list if it was used at elektroninės prekybos klientas before, or pick «Trailer not in the list». Finish with «Done».</p>
-<p><img loading="lazy" decoding="async" width="1000" height="563" alt="Fig. 22-1. Three key trip screens in elektroninės prekybos klientas Relay: Check In (arrival registration and QR for gate security), Pick Up (trailer and dock door confirmation), Drop Off (uncoupling report and yard rating)." src="/vairuotoju-vadovas/a/22-02.webp" /></p>
-<p>Fig. 22-1. Three key trip screens in elektroninės prekybos klientas Relay: Check In (arrival registration and QR for gate security), Pick Up (trailer and dock door confirmation), Drop Off (uncoupling report and yard rating).</p>
-<h2>2. Reporting delays</h2>
-<p>Inform the forwarder to get information on the further plan of action.</p>
-<p><img loading="lazy" decoding="async" width="1000" height="563" alt="Fig. 22-2. Help menu («?» icon): «Report an issue», «Report a delay», «Out of hours of service» and related help articles. The arrow marks the help icon in the lower-right corner of every task screen." src="/vairuotoju-vadovas/a/22-03.webp" /></p>
-<p>Fig. 22-2. Help menu («?» icon): «Report an issue», «Report a delay», «Out of hours of service» and related help articles. The arrow marks the help icon in the lower-right corner of every task screen.</p>
-<h2>3. Arrival at the pickup</h2>
-<p>On arrival at the pickup zone GPS tracking is started automatically.</p>
-<p>⚠ Arrival counts from about 1 km away</p>
-<p>The app marks your arrival automatically once the truck is about 1 km from the warehouse. If you are early, don't wait within 1 km: park further away from the warehouse, otherwise the arrival is recorded too early and your punctuality score suffers.</p>
-<ul>
-<li>Swipe up to show the QR code.</li>
-<li>Show the QR to the security at the gate.</li>
-<li>If the QR isn't scanned — tap the screen and check in manually.</li>
-<li>Confirm safety briefing acknowledgement — it's mandatory.</li>
-</ul>
-<p>⚠ Swipe only on actual arrival</p>
-<p>Use the swipe gesture only when you have actually arrived at the site. A premature QR = SOP violation.</p>
-<h2>4. Electronic CMR confirmation</h2>
-<p>After loading the app sends a CMR confirmation message.</p>
-<ul>
-<li>Review the data.</li>
-<li>If something is missing — press «Add note», enter a comment and tap «Update».</li>
-<li>Press «Confirm» if you agree.</li>
-<li>If an error appears — notify the on-site duty officer and get a paper CMR.</li>
-</ul>
-<h2>5. Departure and travel</h2>
-<p>Scan the QR at the exit. Tap «Navigate» to start the route. Review the route and ETA. elektroninės prekybos klientas Relay's built-in navigation is truck-aware: it accounts for size, avoids low bridges and residential areas, takes you to the right warehouse gate.</p>
-<p>⚠ Don't blindly trust the built-in navigation</p>
-<p>The in-app navigation is built for the route to the warehouse, but it isn't a full truck GPS: it may not show every local height, weight, ADR, or through-traffic restriction. Keep your own professional truck navigation running (Sygic Truck &amp; Caravan, ROAD LORDS, your tractor's built-in navigator — see section 28 "Truck navigation") and cross-check it, especially on an unfamiliar approach to a warehouse.</p>
-<p>⚠ Do NOT close elektroninės prekybos klientas Relay while driving</p>
-<p>If you close the app while driving — GPS tracking breaks, the task status «hangs», an elektroninės prekybos klientas fine is possible.</p>
-<p><img loading="lazy" decoding="async" width="1000" height="563" alt="Fig. 22-3. elektroninės prekybos klientas Relay turn-by-turn navigation: route, speed limits, ETA and exit-task button." src="/vairuotoju-vadovas/a/22-04.webp" /></p>
-<p>Fig. 22-3. elektroninės prekybos klientas Relay turn-by-turn navigation: route, speed limits, ETA and exit-task button.</p>
-<h2>6. Arrival and unloading</h2>
-<p>Check in at the unloading site — same as at the loading warehouse (QR or manual).</p>
-<ul>
-<li>On early arrival park only in allowed spots.</li>
-<li>After unloading the duty officer signals you are clear to leave.</li>
-</ul>
-<h2>7. Task completion</h2>
-<p>Check out at the exit. Tap «Tap to close» to complete the task. In the menu pick «Support» if you need help or information.</p>
-<h2>elektroninės prekybos klientas site safety rules</h2>
-<p>These rules are mandatory reading — the driver signs them on first entering an elektroninės prekybos klientas warehouse.</p>
-<h3>Registration and access</h3>
-<ul>
-<li>All drivers register at the gate or in the pre-check zone on arrival.</li>
-<li>On registration, entry, exit and within 6 m of the vehicle — engage the hand-brake and SWITCH OFF the engine. Hand the keys to the person doing the work.</li>
-<li>Use the designated entries and exits.</li>
-<li>Entry is forbidden for children and minors &lt; 18 years, persons not employed by the carrier. Pets not allowed.</li>
-</ul>
-<h3>Conduct on site</h3>
-<ul>
-<li>The driver must read and sign the safety rules to confirm acceptance.</li>
-<li>Smoking — only in designated areas. Eating and drinking — only in designated zones. Personal kitchen utensils on site — NO.</li>
-<li>Alcohol and drugs — strictly forbidden.</li>
-<li>PPE always: S1P safety shoes + Class 2 or higher hi-vis clothing.</li>
-<li>Speed — no more than 15 km/h (or less if marked on site).</li>
-<li>Give way to pedestrians.</li>
-<li>Don't drive behind or next to a reversing vehicle. Avoid blind spots.</li>
-</ul>
-<h3>Reverse manoeuvres</h3>
-<ul>
-<li>Before backing into a ramp — get permission (gate, duty officer, or terminal shunter).</li>
-<li>While reversing turn on hazards and reverse-warning lights.</li>
-<li>Do NOT ask elektroninės prekybos klientas staff to help with the manoeuvre — elektroninės prekybos klientas does not provide spotters.</li>
-<li>Do NOT help other drivers with manoeuvres.</li>
-<li>After backing in — hand-brake, engine off, trailer brakes engaged.</li>
-<li>Wheel chocks are fitted by external staff before loading. Do not remove them.</li>
-</ul>
-<h3>During loading/unloading</h3>
-<ul>
-<li>Hand all documents and keys (including spares) to the external yard marshal / elektroninės prekybos klientas security at sealing/check-in.</li>
-<li>Leave the cab and go to the driver lounge. Returning to the vehicle without permission is forbidden.</li>
-<li>Yard escort required. To the WC outside the waiting area — only with an elektroninės prekybos klientas employee.</li>
-<li>Do NOT remove the vehicle's safety equipment.</li>
-</ul>
-<h3>After completion</h3>
-<ul>
-<li>The elektroninės prekybos klientas employee returns documents and keys. Leave the ramp on green light or by special direction.</li>
-<li>Don't couple with another trailer or move it if Lock'n'Stop (a wheel stand with a STOP sign) is fitted or the trailer legs are down — that means the trailer is still being unloaded/loaded.</li>
-<li>Mobile phones — NOT to be used while driving or walking on site.</li>
-<li>Taking shortcuts outside designated walkways is forbidden.</li>
-</ul>
-<p>⚠ Any incident — immediately to elektroninės prekybos klientas Building Management</p>
-<p>ANY incident (vehicle, building, property, environment) must be reported immediately to elektroninės prekybos klientas Building Management (Yard Marshal zone manager) BEFORE leaving the site. Otherwise the insurer won't entertain the claim.</p>
-<p>⚠ Evacuation</p>
-<p>On evacuation: switch off the engine (without blocking evacuation routes), exit the vehicle, proceed to the nearest assembly point per the site rules. Do not drive in, out or around.</p>
-<p>Aggressive behaviour or non-compliance with elektroninės prekybos klientas rules = banned from the site with no future deliveries. Repairing the vehicle on elektroninės prekybos klientas premises or in elektroninės prekybos klientas car parks is forbidden.</p>
-<h2>Video: the elektroninės prekybos klientas Relay app</h2>
-<p>📹 The elektroninės prekybos klientas Relay app</p>
-<p>🎬 Video: The elektroninės prekybos klientas Relay app — <a href="https://www.youtube.com/watch?v=keLAURVpZMM" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=keLAURVpZMM</a></p>
-<p>A visual overview of working with the elektroninės prekybos klientas Relay app. Complements the instructions above.</p>
-
-<h1 id="s10">D. logistikos klientas Freight: general rules and transport disruptions</h1>
-<p>transporto įmonė is opening a new line of work — swap bodies (containers) BDF and cooperation with logistikos klientas Freight Germany. This section covers the general rules for reporting transport disruptions. Working with the driver app is described in section D1 «logistikos klientas Connect app», and handling the BDF swap bodies themselves — in section 12B.</p>
-<h2>General rules of conduct on logistikos klientas premises</h2>
-<ul>
-<li>Speed on the premises — maximum 30 km/h unless signs indicate otherwise; outside buildings, the German road traffic regulations (StVO) apply.</li>
-<li>Personal protective equipment is mandatory: safety footwear, and when working with pallets or roll containers, also footwear with reinforced heel protection and protective gloves.</li>
-<li>A high-visibility vest (standard EN 20471) is required across the entire premises; carrying it in the cab is a StVZO requirement.</li>
-<li>Enter the warehouse only through the designated doors and report your arrival to warehouse staff. Entering or exiting through loading/unloading gates is prohibited.</li>
-<li>Turn off the engine when parked; only the auxiliary heater (if fitted) may be left running.</li>
-<li>For vehicles over 4 t when parked — apply the parking brake and place wheel chocks under the wheels; for extended parking, also engage the lowest gear (manual transmission) or P (automatic transmission).</li>
-<li>Before departure, be sure to clear snow and ice from the cab, body, and swap body.</li>
-<li>Breaks or parking on the premises are only allowed with the customer's agreement and only in a designated spot; parking on the roadway is prohibited.</li>
-</ul>
-<p>Reversing and backing up to a gate are only permitted if there is a guaranteed absence of danger to people. If this cannot be guaranteed, reverse only with the help of a signal person: turn on the hazard lights, keep speed to a minimum, and use the mirrors and (if fitted) the rear-view camera. Before the gate, make sure it is closed and no one is nearby.</p>
-<p>✓ Additionally at the parcel center</p>
-<p>The entire premises are under video surveillance, and the customer may measure speed. Walking is only permitted on marked walkways. Overtaking and double-parking on the premises are prohibited. Give way to maneuvering vehicles with their beacon light on — they always have priority and are allowed to travel against one-way traffic. Dipped headlights must be on at all times, year-round, regardless of time of day. Smoking is only permitted in designated areas.</p>
-<h2>Coupling and uncoupling trailers</h2>
-<p>⚠ Reversing into position during coupling is strictly prohibited</p>
-<p>Reversing up to a trailer by "ramming" it is strictly prohibited — this is one of the main causes of injuries and damage at yards. Couple and uncouple the trailer carefully, at low speed, following the safety instructions for coupling commercial vehicles (DGUV Information 214-080).</p>
-<p>Disconnect the trailer's brake and electrical lines (lighting and brakes) only after the trailer has been parked and secured against unintended movement. You may only drive off with the trailer once the brake and supply hoses are connected and a mechanical connection to the tractor unit has been established.</p>
-<h2>Ramps, forklifts and dangerous goods</h2>
-<p>Loading ramps, platforms and forklift trucks on logistikos klientas premises may only be used by trained and authorized personnel. Never place a transition plate between the ramp/platform and the vehicle's tail lift.</p>
-<p>Before departing with a swap body, always check: all 4 locking devices are closed, the support legs are secured in travel position, and the doors or curtain are closed. If even one lock won't close, a support leg won't lock, or a door/curtain won't close — the swap body must not be coupled: notify the responsible personnel on site and at the receiving point.</p>
-<h2>Dangerous goods: supplement to logistikos klientas Freight rules</h2>
-<p>If the mass of dangerous goods in limited quantities under ADR does not exceed 8 t, no vehicle marking is required, and neither is an ADR certificate or special equipment. Any special permits used by the customer are passed to the carrier as a copy.</p>
-<p>Only accept dangerous goods for transport if the sender has affixed permissible hazard labels to the packaging. Shipments with impermissible labels, or that are damaged (especially if leaking) or contaminated must not be loaded or transported further — they must remain at the location where they were found.</p>
-<p>⚠ Smoking while handling dangerous goods</p>
-<p>During loading and unloading of dangerous goods, smoking (including any e-cigarettes) near or inside the vehicle/container is strictly prohibited.</p>
-<h2>Actions in an emergency</h2>
-<p>Fire, sudden illness, or a hazardous substance leak — call 112 immediately (fire department/ambulance). Assault, break-in, or general threat — call 110 (police).</p>
-<p>Immediately afterward, report the incident to transport/company management or the on-site security service. Follow the instructions of emergency responders and security personnel. In case of evacuation — go immediately to the designated assembly point and report your arrival to the coordinator.</p>
-<h2>Roll containers (RBeh/RoCo) and cage trolleys (BehW)</h2>
-<p>At some logistikos klientas/Deutsche Post sites, loading and unloading is done using roll containers (RBeh/RoCo — on rings) and cage trolleys (BehW). If your tour involves this, keep the following rules in mind.</p>
-<ul>
-<li>Before lifting a roll container in any way (forks, tail lift, platform) — always engage the parking brake lock.</li>
-<li>Move only one roll container at a time by hand, hold the unfolded handle firmly at arm's length — don't let go of it abruptly, don't hang onto the container, and don't ride along with it.</li>
-<li>On downhill sections — only in short stretches and with maximum caution, gradient no more than 5% (3°); the load must always face uphill.</li>
-<li>A folded (unopened) roll container must not be lifted with forklift forks (except special forklifts with side clamps) and must not be rolled onto slopes or inclines.</li>
-<li>When towed in a train behind a tractor unit — no more than 5 roll containers at a time, speed not exceeding 6 km/h.</li>
-<li>Load heavy shipments at the bottom, distribute the load evenly, and secure it with the roll container's straps.</li>
-</ul>
-<p>BehW trolley: use only trolleys in proper working condition with all 6 tie-down straps (without them the trolley is considered defective), do not exceed the load capacity of 300 kg, move the trolley by the handle, and park it with the parking brake engaged.</p>
-<p>⚠ Core rule: report a disruption 60–10 minutes BEFORE arrival at the CCC</p>
-<p>If you realise you will be late to the final customer, report it by phone strictly within the window of 60 to 10 minutes BEFORE the scheduled arrival time at the CCC. The service number for this call is listed in your tour.</p>
-<h2>What is a transport disruption</h2>
-<p>A transport disruption (Transport Disruption) is an event that impedes operations and prevents on-time arrival: traffic jams and congestion, vehicle defects, bad weather, accidents and the like.</p>
-<h2>Call the logistikos klientas dispatcher immediately</h2>
-<p>Phone: 0511/67491182. Without waiting for the 60–10 minute window, report the following immediately:</p>
-<ul>
-<li>Accidents — of any kind.</li>
-<li>Theft / break-in — seal damage.</li>
-<li>Vehicle immobilization — temporary withdrawal from service.</li>
-<li>Defective or missing swap body (WAB / BDF).</li>
-<li>Delivery refusal — cargo damage.</li>
-</ul>
-<h2>Delays and special cases</h2>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Situation</th>
-<th>Action</th>
-<th>Service number?</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Loading delay &gt; 15 min</td>
-<td>Report via Edatagate or by phone</td>
-<td>No</td>
-</tr>
-<tr>
-<td>Unloading delay &gt; 15 min</td>
-<td>Report via Edatagate or by phone</td>
-<td>Only if it leads to a further disruption</td>
-</tr>
-<tr>
-<td>Tension strap difference</td>
-<td>Report within 1 hour</td>
-<td>Yes</td>
-</tr>
-<tr>
-<td>Cancellation (no freight)</td>
-<td>Customer confirmation required</td>
-<td>Yes</td>
-</tr>
-<tr>
-<td>No empty WAB available</td>
-<td>Report 45 minutes before departure</td>
-<td>Yes</td>
-</tr>
-</tbody>
-</table></div>
-<h2>Meeting traffic and VIA transports: codes</h2>
-<p>Delivering Driver: report the swap body (WAB) — code 43.</p>
-<p>Collecting Driver: telephone confirmation before departure — code 44.</p>
-<p>✓ Service numbers do not affect the bonus/malus system</p>
-<p>Using the service numbers is not linked to the bonus/malus system. Don't be afraid to call and report a disruption — it does not affect your rating; what gets penalised is staying silent and being late without warning.</p>
-<p>How to record all of this in the app — section D1 «logistikos klientas Connect app». How to work with BDF swap bodies (positioning, locks, supports) — section 12B «BDF system».</p>
-
-<h1 id="s11">D1. logistikos klientas Connect app: driver's guide</h1>
-<p>logistikos klientas Connect (in Google Play — «logistikos klientas Drivers Connect») is the logistikos klientas Freight driver app. It records all tour events: arrival at loading, swap-body numbers, departure, delays, arrival at unloading and document scanning. The core rule — press the buttons IMMEDIATELY at the moment of the event, especially «Arrival».</p>
-<p>logistikos klientas Drivers Connect — Google Play</p>
-<p>The official logistikos klientas Freight driver app. Find it in Google Play by searching «logistikos klientas Connect».</p>
-<p>play.google.comlogistikos klientas Connect guide — full manual (PDF)</p>
-<p>The official logistikos klientas Freight guide to installing and using the app: login, swap body numbers, departure, delays, VIA transports, scanning consignment notes and working offline. Download it to read without a connection. <a href="/vairuotoju-vadovas/a/DHL-Connect-guide-en.pdf" target="_blank">Atsisiųsti →</a></p>
-<h2>Installation and setup</h2>
-<p>Download the app from Google Play by searching «logistikos klientas Connect» / «logistikos klientas Drivers Connect». Requires Android 8.0 or higher — on older versions there may be malfunctions.</p>
-<p>On first launch the app will ask once for access to location and the camera — it will not work without them. Grant access («OK»).</p>
-<p><img loading="lazy" decoding="async" width="355" height="628" alt="Location access request on first launch — confirm («OK»). This lets the app record the coordinates of your current position." src="/vairuotoju-vadovas/a/D1-01.webp" /></p>
-<p>Location access request on first launch — confirm («OK»). This lets the app record the coordinates of your current position.</p>
-<p>For error-free operation, enable high GPS accuracy: phone settings → location → mode «GPS, Wi-Fi and mobile networks» (high accuracy).</p>
-<p><img loading="lazy" decoding="async" width="377" height="662" alt="Android location settings: select high-accuracy mode («GPS, WLAN und mobile Netzwerke verwenden»)." src="/vairuotoju-vadovas/a/D1-02.webp" /></p>
-<p>Android location settings: select high-accuracy mode («GPS, WLAN und mobile Netzwerke verwenden»).</p>
-<p>The interface language is selected in the app menu — Russian is available.</p>
-<p><img loading="lazy" decoding="async" width="362" height="763" alt="Selecting the app language in the menu (Deutsch, English, Polski, Русский and others)." src="/vairuotoju-vadovas/a/D1-03.webp" /></p>
-<p>Selecting the app language in the menu (Deutsch, English, Polski, Русский and others).</p>
-<p>The app needs the internet and GPS enabled (it checks automatically). If there is no connection at the moment of positioning — see the «Working offline» block at the end of the section.</p>
-<h2>Login and loading tour data</h2>
-<p>Before starting the tour, launch the app. To log in you need the tractor's plate number and the tour number.</p>
-<p><img loading="lazy" decoding="async" width="359" height="628" alt="Login screen: the «Kfz-Kennzeichen» (tractor plate) and «Tournummer» (tour number) fields." src="/vairuotoju-vadovas/a/D1-04.webp" /></p>
-<p>Login screen: the «Kfz-Kennzeichen» (tractor plate) and «Tournummer» (tour number) fields.</p>
-<ul>
-<li>The plate is entered without special characters: type «X-YZ 123» simply as «xyz123».</li>
-<li>Tour number: the date is filled in automatically (today's, can be changed if needed), you only need to enter the last 4 digits. Example of a full number: 20200803-0001.</li>
-<li>Press «Login» — the tour overview (Tourübersicht) opens.</li>
-<li>To see the details of a leg, select «Tourstrecke 1» (leg 1).</li>
-</ul>
-<p><img loading="lazy" decoding="async" width="361" height="632" alt="Filled-in example: plate «xyz123», tour number «20200803-0001» → press «Login»." src="/vairuotoju-vadovas/a/D1-05.webp" /></p>
-<p>Filled-in example: plate «xyz123», tour number «20200803-0001» → press «Login».</p>
-<p><img loading="lazy" decoding="async" width="359" height="629" alt="Tour overview (Tourübersicht): all legs with location and scheduled departure time. Select «Tourstrecke 1»." src="/vairuotoju-vadovas/a/D1-06.webp" /></p>
-<p>Tour overview (Tourübersicht): all legs with location and scheduled departure time. Select «Tourstrecke 1».</p>
-<h2>Start of the tour: positioning and swap-body numbers</h2>
-<p>⚠ Press the buttons at the moment of the event</p>
-<p>Press the buttons in the app immediately, at the moment of the event itself. Especially «Arrival» — ideally at the same time as registering at the entrance (for example, at the BETSY barrier on postal transports). Otherwise you will get a negative deviation in the quality evaluation.</p>
-<p><img loading="lazy" decoding="async" width="437" height="775" alt="Leg screen (Tourstrecke): transport orders, order numbers (TA-Nr.), the «WAB-Nr.» fields and the bottom row of buttons — positioning, departure, delay, arrival." src="/vairuotoju-vadovas/a/D1-07.webp" /></p>
-<p>Leg screen (Tourstrecke): transport orders, order numbers (TA-Nr.), the «WAB-Nr.» fields and the bottom row of buttons — positioning, departure, delay, arrival.</p>
-<p>Positioning (Gestellung = arrival at the loading point): confirm as soon as you arrive. The button is available only if you and your phone are inside the geofence — i.e. on the premises of the loading point. Press the left button.</p>
-<p><img loading="lazy" decoding="async" width="376" height="664" alt="Hint: positioning (Gestellung) can only be reported once you have reached the loading point and are within its geofence." src="/vairuotoju-vadovas/a/D1-08.webp" /></p>
-<p>Hint: positioning (Gestellung) can only be reported once you have reached the loading point and are within its geofence.</p>
-<p>If you confirm positioning late — the app will require you to state the reason for the delay (see the «Delays during the tour» block).</p>
-<p>Before leaving, enter the swap-body numbers (WAB-Nr.) for each transport order: tap the empty «WAB-Nr.» field, enter the correct number in the window that opens and confirm «OK». If the transport is on a semi-trailer — leave the preset value «SATTEL» and press «OK».</p>
-<p><img loading="lazy" decoding="async" width="437" height="775" alt="The «WAB-Nr.» field on the leg — tap it to enter the swap-body number for each transport order." src="/vairuotoju-vadovas/a/D1-09.webp" /></p>
-<p>The «WAB-Nr.» field on the leg — tap it to enter the swap-body number for each transport order.</p>
-<p><img loading="lazy" decoding="async" width="436" height="763" alt="The «Eingabe WAB-Nr.» window: enter the swap-body number and confirm «OK». For a semi-trailer, leave «SATTEL»." src="/vairuotoju-vadovas/a/D1-10.webp" /></p>
-<p>The «Eingabe WAB-Nr.» window: enter the swap-body number and confirm «OK». For a semi-trailer, leave «SATTEL».</p>
-<p>In the tour overview the icons of successful transmission turn green: the swap-body-number icon and the positioning icon. If you forget to enter the swap-body number — the app will remind you when you report departure.</p>
-<p><img loading="lazy" decoding="async" width="359" height="631" alt="Success: on the leg the swap-body-number and positioning icons have turned green — the data has been sent to logistikos klientas." src="/vairuotoju-vadovas/a/D1-11.webp" /></p>
-<p>Success: on the leg the swap-body-number and positioning icons have turned green — the data has been sent to logistikos klientas.</p>
-<h2>Reporting departure (Abfahrt)</h2>
-<p>Before leaving the loading point, report that you have started the leg — press the «Abfahrt» (departure) button. You must do this while still inside the geofence. If you forgot the positioning or a swap-body number — the app will remind you exactly when you try to report departure.</p>
-<p><img loading="lazy" decoding="async" width="379" height="664" alt="Reminder at departure: positioning not reported. «ABBRECHEN» — cancel, «TROTZDEM SENDEN» — send anyway." src="/vairuotoju-vadovas/a/D1-12.webp" /></p>
-<p>Reminder at departure: positioning not reported. «ABBRECHEN» — cancel, «TROTZDEM SENDEN» — send anyway.</p>
-<p><img loading="lazy" decoding="async" width="362" height="629" alt="Reminder at departure: swap-body number not entered." src="/vairuotoju-vadovas/a/D1-13.webp" /></p>
-<p>Reminder at departure: swap-body number not entered.</p>
-<p>On successful sending, the departure icon turns green.</p>
-<p><img loading="lazy" decoding="async" width="356" height="629" alt="Successful departure report — the icon in the tour overview has turned green." src="/vairuotoju-vadovas/a/D1-14.webp" /></p>
-<p>Successful departure report — the icon in the tour overview has turned green.</p>
-<h2>Delays during the tour (Verspätung)</h2>
-<p>If a delay occurs during the tour — report it via the «Verspätung» button. Choose a category and a reason, then indicate how long the disruption is expected to last.</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Category</th>
-<th>Reasons</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Customer (Kunde)</td>
-<td>Traffic jam at the entrance to the loading point; loading delay; unloading delay; refusal to sign the receipt.</td>
-</tr>
-<tr>
-<td>Carrier (Frachtführer)</td>
-<td>Driver late for loading; cause on the driver's side; problems during meeting traffic; accident; truck breakdown; delay at the transhipment point (UBF).</td>
-</tr>
-<tr>
-<td>Traffic (Verkehr)</td>
-<td>Driver in a BAG inspection; traffic jam; full road closure; extreme weather.</td>
-</tr>
-</tbody>
-</table></div>
-<p><img loading="lazy" decoding="async" width="357" height="629" alt="Selecting the expected duration of the disruption (Verspätungsdauer): from 5 minutes to «more than 3 hours»." src="/vairuotoju-vadovas/a/D1-15.webp" /></p>
-<p>Selecting the expected duration of the disruption (Verspätungsdauer): from 5 minutes to «more than 3 hours».</p>
-<p>⚠ Actual delay to the customer — call 60–10 minutes before</p>
-<p>If you realise you will genuinely be late to the final customer, in addition to marking it in the app report it by phone within the window of 60–10 minutes before the scheduled arrival. The service number is listed in the tour. This is the same rule as in section D.</p>
-<p>✓ Disruption photo and when it can be reported</p>
-<p>You can attach a photo to the delay report. For the reason «traffic jam at the entrance to the loading point» a photo of the entrance is mandatory. After successful sending, a green clock icon appears in the tour overview. Important: a delay can only be reported while you have not yet reported «Arrival».</p>
-<p><img loading="lazy" decoding="async" width="359" height="632" alt="For some reasons (for example «traffic jam at the entrance to the loading point») the app requires you to attach a photo as proof." src="/vairuotoju-vadovas/a/D1-16.webp" /></p>
-<p>For some reasons (for example «traffic jam at the entrance to the loading point») the app requires you to attach a photo as proof.</p>
-<p><img loading="lazy" decoding="async" width="355" height="619" alt="Delay sent to logistikos klientas: an additional green clock icon has appeared in the tour overview." src="/vairuotoju-vadovas/a/D1-17.webp" /></p>
-<p>Delay sent to logistikos klientas: an additional green clock icon has appeared in the tour overview.</p>
-<h2>End of the tour: reporting arrival (Ankunft)</h2>
-<p>At the unloading point, confirm arrival — press the «Ankunft» button. The report is available only if you are inside the geofence of the unloading point.</p>
-<p><img loading="lazy" decoding="async" width="376" height="665" alt="Hint: arrival (Ankunft) can only be reported once you have reached the unloading point and are within its geofence." src="/vairuotoju-vadovas/a/D1-18.webp" /></p>
-<p>Hint: arrival (Ankunft) can only be reported once you have reached the unloading point and are within its geofence.</p>
-<p>After a successful report, you can move on to the next leg of the route in the tour overview.</p>
-<p><img loading="lazy" decoding="async" width="313" height="537" alt="After a successful arrival report, you can tap the next leg in the tour overview." src="/vairuotoju-vadovas/a/D1-19.webp" /></p>
-<p>After a successful arrival report, you can tap the next leg in the tour overview.</p>
-<h2>Special transports</h2>
-<h3>Meeting traffic (Begegnungsverkehr)</h3>
-<p>Report the swap-body numbers, positioning and departure at the loading point as usual. After you have exchanged swap bodies with the meeting driver, you can log in to HIS tour using your own plate number to report arrival at unloading. The meeting driver will do the same with your tour — so be sure to tell him your tour number.</p>
-<h3>VIA transports</h3>
-<p>A VIA order is carried by two independent tours. If you are the first driver: report positioning and departure at the loading point (while in the geofence); you do NOT need to report arrival at the transhipment point — you leave the order for the second driver. Report delays as usual.</p>
-<p><img loading="lazy" decoding="async" width="356" height="627" alt="VIA transport, first driver: reports positioning and departure at the loading point; does not report arrival at the transhipment point." src="/vairuotoju-vadovas/a/D1-20.webp" /></p>
-<p>VIA transport, first driver: reports positioning and departure at the loading point; does not report arrival at the transhipment point.</p>
-<p>If you are the second driver: you do not report positioning, departure or the swap-body number (the first driver already did that); you only report arrival at the final point and, if necessary, delays en route.</p>
-<p><img loading="lazy" decoding="async" width="356" height="628" alt="VIA transport, second driver: reports only arrival at the final destination (and delays, if any)." src="/vairuotoju-vadovas/a/D1-21.webp" /></p>
-<p>VIA transport, second driver: reports only arrival at the final destination (and delays, if any).</p>
-<h2>After the tour: scanning documents and logging out</h2>
-<ul>
-<li>Scan all consignment notes (Frachtbriefe) and any accompanying documents received via the «Frachtbriefe scannen» button in the tour overview.</li>
-<li>You can take up to 10 photos — they are sent automatically. Watch the quality of the shots.</li>
-<li>Logging out: menu → «Logout» → you return to the login screen.</li>
-</ul>
-<p><img loading="lazy" decoding="async" width="358" height="630" alt="The «Frachtbriefe scannen» button in the tour overview: photograph the consignment notes and accompanying documents (up to 10 photos, sent automatically)." src="/vairuotoju-vadovas/a/D1-22.webp" /></p>
-<p>The «Frachtbriefe scannen» button in the tour overview: photograph the consignment notes and accompanying documents (up to 10 photos, sent automatically).</p>
-<p><img loading="lazy" decoding="async" width="247" height="420" alt="App menu: language selection, information and the «LOGOUT» button to log out of the tour." src="/vairuotoju-vadovas/a/D1-23.webp" /></p>
-<p>App menu: language selection, information and the «LOGOUT» button to log out of the tour.</p>
-<h2>Working offline</h2>
-<p>Sometimes there may be no connection at the very moment you want to report an event. That's not a problem — provided you did not log out of the app beforehand. The app stores the tour data even after it is closed, so events can be sent without a connection (offline). The data will go to logistikos klientas as soon as the internet is available.</p>
-<p><img loading="lazy" decoding="async" width="354" height="623" alt="Offline: the event icon in the tour overview turns orange (awaiting sending), and after successful transmission — green as usual." src="/vairuotoju-vadovas/a/D1-24.webp" /></p>
-<p>Offline: the event icon in the tour overview turns orange (awaiting sending), and after successful transmission — green as usual.</p>
-<p>✓ Related sections</p>
-<p>Handling the BDF swap bodies themselves (positioning, locks, supports, body types) — section 12B «BDF system». General disruption rules, phone numbers and codes — section D «logistikos klientas Freight».</p>
-
-<h1 id="s12">D2. Practical tips: working the logistikos klientas line with BDF</h1>
-<p>This section is based on the real-world experience of drivers who already work the logistikos klientas line with BDF swap bodies. Here «container» = BDF swap body. These tips will help you get up to speed quickly and avoid the typical mistakes newcomers make, from entering the terminal to leaving with your documents. The official logistikos klientas rules are in section D, working in the app is covered in section D1, and the handling of BDF bodies (locks, support legs, setting down) is covered in section 12B.</p>
-<p>✓ These are tips from fellow drivers, not an official logistikos klientas instruction</p>
-<p>The details of the yards, the app and the documents are described based on the experience of one specific line. On site, always check against the signs, markings and instructions from terminal staff. Carry out technical operations on the bodies only after practical training and according to the instructions for your equipment.</p>
-<p><img loading="lazy" decoding="async" width="880" height="439" alt="Fig. D2-1. The driver's route through the logistikos klientas terminal: 7 steps from entry to exit." src="/vairuotoju-vadovas/a/D2-01.svg" /> Zoom in</p>
-<p>Fig. D2-1. The driver's route through the logistikos klientas terminal: 7 steps from entry to exit.</p>
-<h2>1. Preparation before entering the terminal</h2>
-<ul>
-<li>Before leaving the cab, put on your high-visibility vest and safety footwear. Wear protective gloves when working with the body's mechanisms. Always bring a hard hat for a rail terminal.</li>
-<li>Keep the following at hand: your logistikos klientas card, the tour number, the delivery address, the CMR and a phone with the working logistikos klientas Connect app.</li>
-<li>Make sure the vehicle has working wheel chocks, at least two.</li>
-<li>Before starting your shift, inspect the truck, the trailer and the container fastenings. Report any defects to the dispatcher before starting work, not at the terminal.</li>
-</ul>
-<h2>2. Entry and the ticket from the yellow column</h2>
-<p>Go through the entry check and stop when security tells you to. From the very first metres, watch for STOP signs, stop lines and local restrictions; they are enforced on logistikos klientas premises.</p>
-<p>Find the yellow logistikos klientas column. It is a round yellow-and-black post at the entrance to the working area. Hold your logistikos klientas card to it and get a ticket with the container details. Sometimes the operator asks over the intercom for the tour number or delivery address, so keep them at hand. Read the ticket before you start manoeuvring, not while driving.</p>
-<p><img loading="lazy" decoding="async" width="880" height="455" alt="Fig. D2-2. How to read the ticket: BITTE WARTEN means wait; digits only means a ramp; digits with a letter means a parking position. The numbers in the figure are examples." src="/vairuotoju-vadovas/a/D2-02.svg" /> Zoom in</p>
-<p>Fig. D2-2. How to read the ticket: BITTE WARTEN means wait; digits only means a ramp; digits with a letter means a parking position. The numbers in the figure are examples.</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>What the ticket shows</th>
-<th>What to do</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>BITTE WARTEN</td>
-<td>«Please wait»: the container is not ready yet. Ask where you can wait, and do not block the driveway.</td>
-</tr>
-<tr>
-<td>A position with digits only (for example, 214)</td>
-<td>Usually the container is in the ramp area with this number.</td>
-</tr>
-<tr>
-<td>A position with digits and a letter (for example, 47A)</td>
-<td>This is usually a parking position on the premises.</td>
-</tr>
-</tbody>
-</table></div>
-<p>✓ The position is unclear or the container is not there</p>
-<p>Do not drive around the yard searching; ask the yard staff where the container is. The numbering scheme may differ from terminal to terminal.</p>
-<h2>3. Finding your way around the premises</h2>
-<p>According to drivers, many logistikos klientas warehouses on the line are shaped like an upside-down U: the entrance and the container drop-off area are at the top-left corner of this simplified layout, and there are ramps both outside the building and in the inner yard, where they face each other.</p>
-<p><img loading="lazy" decoding="async" width="880" height="501" alt="Fig. D2-3. Schematic layout of a typical yard: a U-shaped building, counter-clockwise traffic flow, a STOP line at the exit from the inner yard. The actual route is determined by the arrows and signs at the specific warehouse." src="/vairuotoju-vadovas/a/D2-03.svg" /> Zoom in</p>
-<p>Fig. D2-3. Schematic layout of a typical yard: a U-shaped building, counter-clockwise traffic flow, a STOP line at the exit from the inner yard. The actual route is determined by the arrows and signs at the specific warehouse.</p>
-<p><img loading="lazy" decoding="async" width="1400" height="716" alt="Fig. D2-3a. A typical logistikos klientas site seen from above: a building in the shape of an «upside-down U», with ramps on the outside and in the inner courtyard, a ring road around it and rows of swap bodies (yellow), and the entrance with a checkpoint at the top right." src="/vairuotoju-vadovas/a/D2-04.webp" /> Zoom in</p>
-<p>Fig. D2-3a. A typical logistikos klientas site seen from above: a building in the shape of an «upside-down U», with ramps on the outside and in the inner courtyard, a ring road around it and rows of swap bodies (yellow), and the entrance with a checkpoint at the top right.</p>
-<ul>
-<li>Traffic is often organized in a counter-clockwise circuit. But the route is set by the arrows and signs at the specific warehouse, not by the shape of the building.</li>
-<li>At exits from the inner yard, pay particular attention to the stop lines. At a STOP sign, come to a full stop, even if no one is in sight.</li>
-<li>Give way to terminalo manevrinio traktoriaus gamintojas shunting vehicles that move containers around the yard, and keep your distance. At the terminals where our drivers have worked, they have priority; check the local rules on entry.</li>
-<li>terminalo manevrinio traktoriaus gamintojas drivers can often tell you where your container or the position you need is — some of them speak Russian. But for questions about documents and authorization for operations, ask only the responsible staff member or security.</li>
-<li>Staff in cars with a yellow beacon supervise operations on the premises. Follow their instructions and the safety requirements.</li>
-</ul>
-<p><img loading="lazy" decoding="async" width="1200" height="800" alt="Fig. D2-4. terminalo manevrinio traktoriaus gamintojas shunting tractor for swap bodies — give way to it in the yard. Photo: Transporter Industry International, CC BY-SA 4.0, Wikimedia Commons." src="/vairuotoju-vadovas/a/D2-05.webp" /></p>
-<p>Fig. D2-4. terminalo manevrinio traktoriaus gamintojas shunting tractor for swap bodies — give way to it in the yard. Photo: Transporter Industry International, CC BY-SA 4.0, Wikimedia Commons.</p>
-<p>⚠ Dorsten and Krefeld are the most difficult sites</p>
-<p>Drivers rate these terminals as the most difficult in terms of entry and maneuvering. Before your first trip there, ask the dispatcher or a colleague who has already worked there about the entry procedure and positioning specifics.</p>
-<h2>4. Changing containers</h2>
-<p><img loading="lazy" decoding="async" width="1077" height="813" alt="Fig. D2-5. sunkvežimio gamintojas C XG with a BDF swap-body trailer: each container sits on its own frame — one on the truck and one on the trailer." src="/vairuotoju-vadovas/a/D2-06.webp" /></p>
-<p>Fig. D2-5. sunkvežimio gamintojas C XG with a BDF swap-body trailer: each container sits on its own frame — one on the truck and one on the trailer.</p>
-<p>Before driving under the container, check its actual number against the assignment. Inspect the container, the support legs and the locking devices. Make sure the maneuvering area is clear and that the fixings on the frame are in the position for driving under the container (details — section 12B).</p>
-<p>✓ Drivers' tip: trailer first, then the truck</p>
-<p>When working with a combination, first align the trailer with the container, then the truck. Move slowly. If visibility is insufficient, stop, get out and take a look, and if necessary ask someone to help with signals.</p>
-<p>A handy trick from practice: leave the trailer directly under the container that you will then pick up onto the trailer — if this is permitted at that position and you are confident in using this method.</p>
-<h3>Uncoupling and parking the trailer</h3>
-<p><img loading="lazy" decoding="async" width="880" height="485" alt="Fig. D2-6. Uncoupling sequence: trailer parking brake → two chocks on both sides of the wheel of a non-lifting, non-steering axle → only then the air lines." src="/vairuotoju-vadovas/a/D2-07.svg" /> Zoom in</p>
-<p>Fig. D2-6. Uncoupling sequence: trailer parking brake → two chocks on both sides of the wheel of a non-lifting, non-steering axle → only then the air lines.</p>
-<p>Before uncoupling, apply the trailer's parking brake and place two wheel chocks — on both sides of the wheel. Use the wheel of a non-lifting, non-steering axle and follow the local chocking pattern.</p>
-<p><img loading="lazy" decoding="async" width="1200" height="925" alt="Fig. D2-7. Wheel chocks (Unterlegkeile) — keep at least two serviceable ones in the truck. Photo: UlrichHeither, CC BY-SA 3.0, Wikimedia Commons." src="/vairuotoju-vadovas/a/D2-08.webp" /></p>
-<p>Fig. D2-7. Wheel chocks (Unterlegkeile) — keep at least two serviceable ones in the truck. Photo: UlrichHeither, CC BY-SA 3.0, Wikimedia Commons.</p>
-<p>⚠ A disconnected air line is not a brake</p>
-<p>Disconnecting the "red" line does not replace the trailer's parking brake. A trailer without a brake and chocks can roll away — especially on a sloping ramp.</p>
-<p>⚠ Approaching the ramp without a trailer: protect your rear lights</p>
-<p>When the trailer is uncoupled and the vehicle with the container is brought up to the ramp, drivers often lower the rear bumper to get closer, and in doing so they frequently smash the vehicle's rear lights against the ramp. Before approaching, check where the lights will end up relative to the ramp and its bumpers, reverse slowly, watch your mirrors, and if you are not sure, stop, get out and take a look.</p>
-<h3>After placing the container</h3>
-<ul>
-<li>All container fixings are closed and locked.</li>
-<li>The support legs are retracted and secured in the transport position.</li>
-<li>An empty container is secured just as fully as a loaded one.</li>
-<li>If you are driving without a container, the free twist locks must be tightened and secured according to the equipment instructions.</li>
-</ul>
-<h2>5. Working in the logistikos klientas Connect app</h2>
-<p>Some of the check-ins in the app are only available within logistikos klientas premises — outside the gate the button may remain inactive. Make your check-ins while you are in the right zone; do not put them off "for later".</p>
-<p>✓ Button is inactive</p>
-<p>Stop safely and check your location. If you need to move around the premises, arrange it with the staff. If the action is still unavailable, notify the dispatcher and attach a screenshot.</p>
-<p><img loading="lazy" decoding="async" width="880" height="384" alt="Fig. D2-8. Which number goes in which field: the upper field is for the container on the trailer, the lower field is for the container on the truck (based on the experience of drivers on this route; check against the field labels in the app)." src="/vairuotoju-vadovas/a/D2-09.svg" /> Zoom in</p>
-<p>Fig. D2-8. Which number goes in which field: the upper field is for the container on the trailer, the lower field is for the container on the truck (based on the experience of drivers on this route; check against the field labels in the app).</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>WAB-Nr. field in the app</th>
-<th>Which container to enter</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Upper</td>
-<td>Container on the trailer</td>
-</tr>
-<tr>
-<td>Lower</td>
-<td>Container on the truck</td>
-</tr>
-</tbody>
-</table></div>
-<p>Enter the container number itself and do not confuse it with the reference number. Before saving, check both numbers and their positions once more. Step-by-step entry screens are in section D1.</p>
-<h3>If you are running late</h3>
-<p>A delay is reported in the app with the Verspätung button: select the category that matches the actual reason and attach a photo (for example, for a traffic jam at the entrance to the loading site, a photo of the entrance is mandatory). For details, see section D1. If you are unsure which category to choose, do not pick at random — ask the dispatcher.</p>
-<h2>6. Photos for the dispatcher</h2>
-<p><img loading="lazy" decoding="async" width="880" height="449" alt="Fig. D2-9. What to photograph: for an empty container, the number; for a loaded one, the seal and lock so that the seal number is legible." src="/vairuotoju-vadovas/a/D2-10.svg" /> Zoom in</p>
-<p>Fig. D2-9. What to photograph: for an empty container, the number; for a loaded one, the seal and lock so that the seal number is legible.</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Container status</th>
-<th>What to photograph</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Empty</td>
-<td>The container number — so that it is legible</td>
-</tr>
-<tr>
-<td>Loaded</td>
-<td>The seal and lock; the seal number must be legible</td>
-</tr>
-</tbody>
-</table></div>
-<p>Send the photos to the dispatcher via the channel used on your route. Check that they are sharp and note which container each photo refers to. If the seal is damaged, the lock is missing or the number does not match, notify the dispatcher immediately, before leaving the terminal.</p>
-<h2>7. Rail terminals</h2>
-<p><img loading="lazy" decoding="async" width="1200" height="750" alt="Fig. D2-10. Gantry crane at a combined transport terminal: the container is lifted off by the crane, and the driver moves to a safe place while it is being lifted. Photo: JoachimKohler-HB, CC BY-SA 4.0, Wikimedia Commons." src="/vairuotoju-vadovas/a/D2-11.webp" /></p>
-<p>Fig. D2-10. Gantry crane at a combined transport terminal: the container is lifted off by the crane, and the driver moves to a safe place while it is being lifted. Photo: JoachimKohler-HB, CC BY-SA 4.0, Wikimedia Commons.</p>
-<ul>
-<li>A hard hat is mandatory; a high-visibility vest and safety shoes are also required. Check the specific terminal's requirements on arrival.</li>
-<li>The container is lifted off by the crane. Take your assigned position — sometimes you need to drive right up to the crane's work area (example: the terminal near Bonn).</li>
-<li>Open the twist locks only at your assigned position, after you have stopped and agreed with the staff, immediately before the crane operation. Once the container is placed, close them right away.</li>
-<li>Never drive off with an unsecured container.</li>
-<li>During the lift, move to the safe place indicated by the staff and stay in contact with the operator. Move off only with their permission.</li>
-</ul>
-<h2>8. Completing the CMR</h2>
-<p>The line uses a CMR set of five copies. Next to the logistikos klientas stamp, write the actual times of entry and exit. When unloading at logistikos klientas, be sure to get the stamp.</p>
-<p><img loading="lazy" decoding="async" width="880" height="440" alt="Fig. D2-11. Where the CMR copies go, based on the experience of drivers on the line. Check the destination of each copy against its label and the signs at the mailboxes." src="/vairuotoju-vadovas/a/D2-12.svg" /> Zoom in</p>
-<p>Fig. D2-11. Where the CMR copies go, based on the experience of drivers on the line. Check the destination of each copy against its label and the signs at the mailboxes.</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Copy</th>
-<th>Where to hand it in</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Front copy</td>
-<td>Stays with the driver in his own set</td>
-</tr>
-<tr>
-<td>With blue stripe</td>
-<td>In the document mailbox at loading</td>
-</tr>
-<tr>
-<td>With green stripe</td>
-<td>In the document mailbox at unloading</td>
-</tr>
-<tr>
-<td>The other two</td>
-<td>Ask the dispatcher about the handover procedure</td>
-</tr>
-</tbody>
-</table></div>
-<p>✓ No stamp on the CMR</p>
-<p>Drivers advise: if the CMR is missing a required mark (for example, on a trip without cargo), go to the exit check — you can get the stamp from security at the exit. While there, also check that all required fields are filled in.</p>
-<h3>Check your documents before leaving</h3>
-<ul>
-<li>Container numbers, destination and trip details are correct.</li>
-<li>Actual entry and exit times are entered, and the required stamp has been obtained.</li>
-<li>Copies have been handed over to the appropriate mailboxes, and you have the driver's copy.</li>
-</ul>
-<h2>9. Shift organization and waiting</h2>
-<p><img loading="lazy" decoding="async" width="880" height="473" alt="Fig. D2-12. A typical line-haul shift: usually starts after 15:00 and often ends between 03:00 and 05:00. Guideline figures based on drivers' experience." src="/vairuotoju-vadovas/a/D2-13.svg" /> Zoom in</p>
-<p>Fig. D2-12. A typical line-haul shift: usually starts after 15:00 and often ends between 03:00 and 05:00. Guideline figures based on drivers' experience.</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Parameter</th>
-<th>Guideline based on drivers' experience</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Start of work</td>
-<td>Usually after 15:00</td>
-</tr>
-<tr>
-<td>End of work</td>
-<td>Often between 03:00 and 05:00</td>
-</tr>
-<tr>
-<td>Loading containers</td>
-<td>About 20–30 minutes</td>
-</tr>
-<tr>
-<td>Unloading containers</td>
-<td>About 10 minutes</td>
-</tr>
-</tbody>
-</table></div>
-<p>Times are approximate and depend on how ready the containers are and on queues. For unloading you can sometimes arrive early. Arriving early for loading, however, often does not speed up departure, because the container is not yet ready. Check at the specific terminal whether early entry is possible.</p>
-<p>Breaks sometimes have to be taken in industrial areas. Choose a permitted parking spot in advance, do not block access roads, and plan your shift with the driving and rest time rules in mind (section 2).</p>
-<p>✓ Combination weight</p>
-<p>According to drivers' experience, the total combination weight is usually 29–30 t, with a maximum of 33 t. Check the limit for your own vehicle and trip with the dispatcher, and verify the permissible weights and axle loads against the documents.</p>
-<h2>10. Short driver checklist</h2>
-<h3>Before entering</h3>
-<ul>
-<li>Vest, safety shoes, logistikos klientas card, Tournummer, address and CMR are ready; for a rail terminal, a hard hat is available.</li>
-<li>Check completed, ticket received, container numbers and positions are clear; in case of BITTE WARTEN, a waiting spot has been agreed.</li>
-</ul>
-<h3>When handling containers</h3>
-<ul>
-<li>Container number checked; supports, locks and the maneuvering area inspected.</li>
-<li>The trailer being uncoupled is held by the parking brake and wheel chocks.</li>
-<li>Before moving off, the containers are secured, and the supports are retracted and locked in place; without a container, the free locks are tightened and secured.</li>
-<li>At the ramp without a trailer: with the rear bumper lowered, the rear lights will not touch the ramp.</li>
-</ul>
-<h3>Before leaving the terminal</h3>
-<ul>
-<li>Coupling, connections, truck and trailer checked; wheel chocks removed after all operations are completed.</li>
-<li>The correct numbers are in the app: the top field is the trailer, the bottom field is the truck; all check-ins have been recorded on site.</li>
-<li>Photos sent: empty container — number; loaded container — seal and lock. Delay, if any, has been reported.</li>
-<li>The time is entered in the CMR, the required stamp has been obtained, and the copies have been handed over to the right recipients. The route and the location of the next break are clear.</li>
-</ul>
-<p>Safety sources: BG Verkehr — «Abstellen und Kuppeln»; DGUV Information 214-079 «Wechselbehälter» (May 2024); DUSS — Zentrale Hausordnung für DUSS Terminals. Work organization, ticket, CMR, app, photos and times — based on the records of the line's drivers, October 2026.</p>
-
-<h1 id="s13">D3. How to fill out the logistikos klientas Freight waybill (Frachtbrief)</h1>
-<p>The logistikos klientas Freight waybill complies with the requirements of the CMR Convention and can therefore be used for both domestic and international transport. This section is the official logistikos klientas Freight guide: it will help you fill out the document correctly. For how to hand over and scan waybills on the road, see sections D1 and D2.</p>
-<p>logistikos klientas Freight waybill completion guide (PDF, in Russian)</p>
-<p>The original 5-page guide with sample forms. Download it to read offline. <a href="/vairuotoju-vadovas/a/DHL-Frachtbriefe-instrukcja-ru.pdf" target="_blank">Atsisiųsti →</a></p>
-<p>✓ Names, numbers and signatures on the samples are for illustration only</p>
-<p>The samples are taken from the logistikos klientas Freight guide and only show what to enter and where. Enter the details of your own trip.</p>
-<h2>1. How the waybill is structured</h2>
-<p>Put simply, the waybill is divided into three areas.</p>
-<p><img loading="lazy" decoding="async" width="732" height="1060" alt="Fig. D3-1. logistikos klientas Freight waybill form. Fields 1–18 are the top area, 19–21 the middle area, 22–26 the bottom area." src="/vairuotoju-vadovas/a/D3-01.webp" /> Zoom in</p>
-<p>Fig. D3-1. logistikos klientas Freight waybill form. Fields 1–18 are the top area, 19–21 the middle area, 22–26 the bottom area.</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Area</th>
-<th>What it contains</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Top (fields 1–18)</td>
-<td>Details of the loading location and the consignee. Also information about the cargo, loading units, load securing equipment and, if needed, other documents.</td>
-</tr>
-<tr>
-<td>Middle (fields 19–21)</td>
-<td>Irregularities (in particular, damage and losses) and carrier's reservations.</td>
-</tr>
-<tr>
-<td>Bottom (fields 22–26)</td>
-<td>Confirmation of handover and confirmation of delivery by the sender/consignee, confirmation by the carrier(s), and a field for pallet exchange.</td>
-</tr>
-</tbody>
-</table></div>
-<h3>What is printed on the form itself</h3>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Rule on the form</th>
-<th>What it means</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Frachtbrief nur mit Kugelschreiber ausfüllen (bitte leserlich, in Druckbuchstaben). Nichtzutreffendes ggf. streichen.</td>
-<td>Fill it in only with a ballpoint pen, legibly, in block letters. Cross out anything that does not apply, if needed.</td>
-</tr>
-<tr>
-<td>Die mit fett gedruckten Linien eingerahmten Rubriken müssen vom Frachtführer ausgefüllt werden.</td>
-<td>Fields in a bold frame are filled in by the carrier. The sender is responsible for the remaining fields.</td>
-</tr>
-</tbody>
-</table></div>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Copy</th>
-<th>Recipient</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Original (white)</td>
-<td>logistikos klientas Freight GmbH</td>
-</tr>
-<tr>
-<td>1st copy (green)</td>
-<td>To the Consignee</td>
-</tr>
-<tr>
-<td>2nd copy (yellow)</td>
-<td>To Carrier No. 2</td>
-</tr>
-<tr>
-<td>3rd copy (red)</td>
-<td>To Carrier No. 1</td>
-</tr>
-<tr>
-<td>4th copy (blue)</td>
-<td>To the Sender</td>
-</tr>
-</tbody>
-</table></div>
-<h2>2. Upper section: fields 1–18</h2>
-<p><img loading="lazy" decoding="async" width="1029" height="590" alt="Fig. D3-2. Sample upper section: two loading points and one consignee." src="/vairuotoju-vadovas/a/D3-02.webp" /> Zoom in</p>
-<p>Fig. D3-2. Sample upper section: two loading points and one consignee.</p>
-<p>In this example, two loading points are visited (fields 1 and 2) and delivery is made to one consignee (field 5). If there is only one loading or unloading point, simply leave the corresponding 2nd field blank.</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Field</th>
-<th>On the form</th>
-<th>What to enter</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1</td>
-<td>Absender (Trailer / WAB #1)</td>
-<td>Sender: name, street, postal code, city, country.</td>
-</tr>
-<tr>
-<td>2</td>
-<td>2. Ladestelle / Absender (WAB #2)</td>
-<td>Second loading point. If there is only one — leave blank.</td>
-</tr>
-<tr>
-<td>3</td>
-<td>Weitere Begleitpapiere der Ladung</td>
-<td>Other accompanying documents: Lieferschein Nr. (delivery note number), Palettenschein Nr. (pallet receipt number), Fahrerinformation (driver information).</td>
-</tr>
-<tr>
-<td>4</td>
-<td>Ladungssicherungsmaterial</td>
-<td>Securing equipment: Anzahl — quantity, Art — type (e.g., 14 straps Gurte, 28 corner protectors Kantenschoner). In case of discrepancy — Abweichung / Differenz and Servicenummer CCC.</td>
-</tr>
-<tr>
-<td>5</td>
-<td>Empfänger (Trailer / WAB #1)</td>
-<td>Consignee: name, street, postal code, city, country.</td>
-</tr>
-<tr>
-<td>6</td>
-<td>2. Entladestelle / Absender (WAB #2)</td>
-<td>Second unloading point. If there is only one — leave blank.</td>
-</tr>
-<tr>
-<td>7–12</td>
-<td>Angaben zur Ladung</td>
-<td>Cargo data separately for Trailer / WAB #1 and WAB #2.</td>
-</tr>
-<tr>
-<td>8</td>
-<td>Bezeichnung des Gutes</td>
-<td>Description of goods.</td>
-</tr>
-<tr>
-<td>9</td>
-<td>Art der Verpackung</td>
-<td>Type of packaging (e.g., Paletten).</td>
-</tr>
-<tr>
-<td>10</td>
-<td>Anzahl der Packstücke</td>
-<td>Number of cargo units.</td>
-</tr>
-<tr>
-<td>11</td>
-<td>Bruttogewicht in kg</td>
-<td>Gross weight, kg.</td>
-</tr>
-<tr>
-<td>12</td>
-<td>Kd-Auftragsnr. / Load ID; Carrier Ref ID</td>
-<td>Customer order number or Load ID; carrier reference.</td>
-</tr>
-<tr>
-<td>13–17</td>
-<td>Angaben zur Ladeeinheit</td>
-<td>Data on the loading unit separately for Trailer / WAB #1 and WAB #2.</td>
-</tr>
-<tr>
-<td>14</td>
-<td>Kennzeichen / WAB-Nr.</td>
-<td>Registration number of the trailer or swap body number.</td>
-</tr>
-<tr>
-<td>15</td>
-<td>Plomben-Nr.</td>
-<td>Seal number.</td>
-</tr>
-<tr>
-<td>16</td>
-<td>Ladeeinheit verbleibt beim Empfänger</td>
-<td>Whether the loading unit remains with the consignee: Ja — yes, Nein — no.</td>
-</tr>
-<tr>
-<td>17</td>
-<td>Im Tausch sunkvežimio gamintojas Cür erhalten (Kennzeichen / WAB-Nr.)</td>
-<td>What is received in exchange: registration number or WAB number.</td>
-</tr>
-<tr>
-<td>18</td>
-<td>Gefahrgut</td>
-<td>Dangerous goods: UN-Nr., Klasse (class), Buchstabe (letter).</td>
-</tr>
-</tbody>
-</table></div>
-<p>⚠ Field 4: discrepancy during loading</p>
-<p>If there is a discrepancy during loading between the material delivered and the material required, you must notify CCC and enter the service number received.</p>
-<p>✓ Field 17: exchange of loading units</p>
-<p>If you leave loaded units with the consignee and take empty ones in exchange, enter the registration number/numbers or WAB here.</p>
-<p>✓ Field 18: dangerous goods</p>
-<p>To be filled in only when transporting dangerous goods.</p>
-<h2>3. Middle section: irregularities and reservations (fields 19–21)</h2>
-<p><img loading="lazy" decoding="async" width="1173" height="316" alt="Fig. D3-3. Sample middle section: refusal of acceptance due to wet pallets." src="/vairuotoju-vadovas/a/D3-03.webp" /> Zoom in</p>
-<p>Fig. D3-3. Sample middle section: refusal of acceptance due to wet pallets.</p>
-<p>In this example, acceptance was refused due to wet pallets: Annahmeverweigerung and Nässe are marked, field 21 states that 2 pallets were not accepted because they got wet (hole in the loading unit) and were returned to the sender, with the CCC service number noted alongside.</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Field</th>
-<th>On the form</th>
-<th>What to enter</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>19</td>
-<td>Unregelmäßigkeiten</td>
-<td>Irregularities: Annahmeverweigerung — refusal of acceptance (mark the reason in field 20); Verspätung / Stau — delay/traffic jam; Unfall — accident; Trailer / WAB beschädigt — trailer/swap body damaged; Plombe(n) beschädigt — seal(s) damaged.</td>
-</tr>
-<tr>
-<td>20</td>
-<td>Ladungsschäden</td>
-<td>Cargo damage: Beschädigung / Bruch — damage/breakage; Nässe — moisture damage; Fehlmenge / Differenz — shortage/discrepancy; Diebstahl — theft.</td>
-</tr>
-<tr>
-<td>21</td>
-<td>Schadensdetails, Vorbehalte, Bemerkungen des Frachtführers</td>
-<td>Details, reservations and remarks of the carrier: who, what, why (Wer? Was? Warum?). Servicenummer CCC is noted below.</td>
-</tr>
-</tbody>
-</table></div>
-<p>⚠ Attention</p>
-<p>Entries must be as precise as possible. A negative example: "Goods are wet". Report irregularities immediately to CCC or the responsible logistikos klientas Freight branch. CCC phone number on the form: +49 511 67491-182.</p>
-<h2>4. Bottom section: confirmations and pallets (fields 22–26)</h2>
-<p><img loading="lazy" decoding="async" width="1049" height="796" alt="Fig. D3-4. Sample bottom section: dates, &quot;planned/actual&quot; times, signatures and stamps, carrier details." src="/vairuotoju-vadovas/a/D3-04.webp" /> Zoom in</p>
-<p>Fig. D3-4. Sample bottom section: dates, "planned/actual" times, signatures and stamps, carrier details.</p>
-<p>The carrier must enter the loading and unloading dates, as well as the times of gestellung, departure, arrival and unloading (each as "planned"/"actual"), and the sender/consignee must confirm them with a signature.</p>
-<p>The carrier enters their details in field 24. In the event of a possible meeting of vehicles, the second carrier receiving the cargo signs in field 26.</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Field</th>
-<th>On the form</th>
-<th>What to enter</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>22</td>
-<td>Übergabebestätigung</td>
-<td>Confirmation of handover: Beladedatum — loading date; Übernahmeort / -land — place and country of acceptance; Uhrzeit Gestellung — time of gestellung; Uhrzeit Abfahrt — time of departure (Soll/Ist — planned/actual). Signature and stamp of the sender, name in block letters.</td>
-</tr>
-<tr>
-<td>23</td>
-<td>Empfangsbestätigung</td>
-<td>Confirmation of receipt: Entladedatum — unloading date; Auslieferungsort / -land — place and country of delivery; Uhrzeit Ankunft — arrival time; Uhrzeit Entladung — unloading time (Soll/Ist — planned/actual). Signature and stamp of the consignee, name in block letters.</td>
-</tr>
-<tr>
-<td>24</td>
-<td>Übernahmebestätigung (Frachtführer #1)</td>
-<td>Carrier data: Tour#, Frachtführer (Firma) — company, Anschrift / Land — address and country, Fahrername — driver's name, ID-Karte, Kennzeichen (Zugmaschine / Motorwagen) — tractor/truck registration number, date and signature.</td>
-</tr>
-<tr>
-<td>25</td>
-<td>Palettentausch bei Empfänger</td>
-<td>Entries for pallet exchange at the consignee.</td>
-</tr>
-<tr>
-<td>26</td>
-<td>Übernahmebestätigung (Frachtführer #2)</td>
-<td>The same data for the second carrier taking over the cargo at the vehicle meeting point.</td>
-</tr>
-</tbody>
-</table></div>
-<h3>Pallet exchange</h3>
-<p>Entries for pallet exchange at the consignee are made in field 25. If the exchange also takes place at the consignor, enter these records in field 21.</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Abbreviation</th>
-<th>Meaning</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>#1 or #2</td>
-<td>1st or 2nd unloading point</td>
-</tr>
-<tr>
-<td>Entl.</td>
-<td>Number of pallets unloaded</td>
-</tr>
-<tr>
-<td>Belad.</td>
-<td>Number of pallets received</td>
-</tr>
-<tr>
-<td>defekt</td>
-<td>Number of pallets declared as damaged</td>
-</tr>
-<tr>
-<td>n. vorh.</td>
-<td>Missing: if no pallet exchange took place or it was incomplete, indicate the difference here</td>
-</tr>
-</tbody>
-</table></div>
-<h2>5. Load Unit Damage Report</h2>
-<p>On the back of the consignment note (original/1st copy) there is also a «Schadensprotokoll Ladeeinheit» (Load Unit Damage Report). Use it if you discover damage to the load unit (trailer/semi-trailer or swap body), and send it promptly to logistikos klientas Freight or to the branch responsible for you.</p>
-<p><img loading="lazy" decoding="async" width="1259" height="980" alt="Fig. D3-5. «Load Unit Damage Report» on the back of the original consignment note." src="/vairuotoju-vadovas/a/D3-05.webp" /> Zoom in</p>
-<p>Fig. D3-5. «Load Unit Damage Report» on the back of the original consignment note.</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Step</th>
-<th>What to do</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1</td>
-<td>Mark the location where you discovered the damage.</td>
-</tr>
-<tr>
-<td>2</td>
-<td>Enter the registration number (of the trailer/semi-trailer) or the swap body number.</td>
-</tr>
-<tr>
-<td>3</td>
-<td>Describe the damage in detail: when and where it occurred, where it was discovered, how it happened, who caused it.</td>
-</tr>
-<tr>
-<td>4</td>
-<td>Enter the driver's/participants' details and sign.</td>
-</tr>
-</tbody>
-</table></div>
-<p>⚠ Attention</p>
-<p>If further travel with the trailer/semi-trailer is not possible, immediately inform the responsible lessor, as well as the branch of logistikos klientas Freight responsible for you.</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Lessor (from the form)</th>
-<th>Working hours</th>
-<th>Non-working hours and weekends</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>TIP</td>
-<td>Mon–Fri 08:00–17:00: +49 (0)2 21 / 80 00 48-252 or -244</td>
-<td>Mon–Fri 17:00–08:00, Sat/Sun: +49 (0)69 / 22 22 16 78</td>
-</tr>
-<tr>
-<td>PACCAR</td>
-<td>Mon–Fri 08:00–18:00: +49 (0) 60 71 / 98 89-753 or -752</td>
-<td>Mon–Fri 18:00–08:00, Sat/Sun: +49 (0)800 / 72 25 32 73</td>
-</tr>
-</tbody>
-</table></div>
-<h2>6. Transports for elektroninės prekybos klientas: a different consignment note</h2>
-<p>For transports for elektroninės prekybos klientas, a different consignment note must be used. elektroninės prekybos klientas issues a form based on the CMR consignment note that contains some additional information (highlighted in yellow). Other entries are made according to the corresponding instructions on the form.</p>
-<p><img loading="lazy" decoding="async" width="1016" height="1427" alt="Fig. D3-6. elektroninės prekybos klientas form: additional information is highlighted in yellow, a sample incident entry is shown in the green oval, field 27 is shown in the red box." src="/vairuotoju-vadovas/a/D3-06.webp" /> Zoom in</p>
-<p>Fig. D3-6. elektroninės prekybos klientas form: additional information is highlighted in yellow, a sample incident entry is shown in the green oval, field 27 is shown in the red box.</p>
-<p>⚠ No double documentation is required</p>
-<p>An additional logistikos klientas consignment note or the carrier's own consignment note is not drawn up.</p>
-<p>In the case of carrier reservations/remarks, or in the event of irregularities during transport (CCC service number), we recommend entering these notes not in field 18 (due to lack of space), but in the free area of the cargo fields — where the green oval is shown on the sample (if necessary, with a brief reference in field 18 — shown as an asterisk on the sample).</p>
-<p>Swap body numbers are entered on this form in field 27.</p>
-<p><img loading="lazy" decoding="async" width="1328" height="239" alt="Fig. D3-7. Field 27 of the elektroninės prekybos klientas form: swap body numbers are entered in the Behältnummer / Trailer number line." src="/vairuotoju-vadovas/a/D3-07.webp" /> Zoom in</p>
-<p>Fig. D3-7. Field 27 of the elektroninės prekybos klientas form: swap body numbers are entered in the Behältnummer / Trailer number line.</p>
-<h2>7. If a standard CMR consignment note is used</h2>
-<p>Use the logistikos klientas consignment note whenever possible — it is suitable for both domestic and international transports. It complies with CMR requirements and also provides, for example, for recording pallet exchanges.</p>
-<p>If you nevertheless use a (your own) standard CMR consignment note, make sure to record the vehicle registration numbers or swap body numbers, as well as seal numbers if applicable. We recommend entering these in field 16 (see sample), or alternatively in fields 6–12.</p>
-<p><img loading="lazy" decoding="async" width="918" height="1473" alt="Fig. D3-8. Sample completion of a standard CMR consignment note with an irregularity entry." src="/vairuotoju-vadovas/a/D3-08.webp" /> Zoom in</p>
-<p>Fig. D3-8. Sample completion of a standard CMR consignment note with an irregularity entry.</p>
-<p>In addition, here too it must be ensured that all reservations and irregularities during transport are noted on the consignment note (see explanations in field 18 and fields 6–12, circled in red, as well as the sample) and, where necessary/possible, confirmed by all parties involved (signature). In addition, you must complete additional documents if required (e.g. pallet form, etc.).</p>
-<h3>How to record an irregularity: explanation based on the sample</h3>
-<p>Record any irregularity — damage, delay, loss, accident — in field 18 or field 6. The entry must be clear enough, and must always be signed by the party responsible, the sender, the recipient, etc. (if necessary, with the name printed in block letters).</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Entry</th>
-<th>Assessment</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>«Diverse Kartons beschädigt» — "various boxes damaged"</td>
-<td>Incorrect: not clear enough.</td>
-</tr>
-<tr>
-<td>«u. V.» (unter Vorbehalt — "with reservation") next to the signature</td>
-<td>Incorrect: such a note is not valid.</td>
-</tr>
-<tr>
-<td>«Be-/Entladeverzögerung, weil kein Personal vor Ort» — "loading/unloading delay because no staff on site"</td>
-<td>Correct.</td>
-</tr>
-<tr>
-<td>«Ware nicht kontrollierbar, weil Ladung verplombt» — "goods cannot be checked because the load is sealed"</td>
-<td>Correct.</td>
-</tr>
-<tr>
-<td>«4 Kartons beim Beladen vom Absender durch Gabelstapler aufgerissen» — "4 cartons torn open by a forklift during loading by the shipper"</td>
-<td>Correct.</td>
-</tr>
-</tbody>
-</table></div>
-<p>Source: logistikos klientas Freight Germany, "Instructions for Completing Waybills", 1702-V1-RU; logistikos klientas Freight form 915-100-300 05.15.</p>
-
-<h1 id="s14">12B. BDF System: working with swap bodies</h1>
-<p>BDF (German: Bundesverband des Deutschen Güterfernverkehrs) is the European standard for swap bodies (Wechselbehälter). The body mounts onto the truck or trailer frame but can stand independently on four retractable legs. The driver drops a body at a yard and immediately picks up the next one — a swap takes 10–15 minutes.</p>
-<p><img loading="lazy" decoding="async" width="1077" height="813" alt="sunkvežimio gamintojas C XG+ 6×2 with SDG HV120KT BDF frame (no body fitted): guide rails, locks, and lift mechanism clearly visible." src="/vairuotoju-vadovas/a/12B-01.webp" /></p>
-<p>sunkvežimio gamintojas C XG+ 6×2 with SDG HV120KT BDF frame (no body fitted): guide rails, locks, and lift mechanism clearly visible.</p>
-<p>📹 BDF system in action — swap body exchange on the road</p>
-<p>🎬 Video: BDF system in action — swap body exchange on the road — <a href="https://www.youtube.com/watch?v=zyORkCjxtJ4" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=zyORkCjxtJ4</a></p>
-<p>📹 Crash Course BDF — how to pick up a swap body</p>
-<p>🎬 Video: Crash Course BDF — how to pick up a swap body — <a href="https://www.youtube.com/watch?v=-JvuB6VT0to" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=-JvuB6VT0to</a></p>
-<p>A short guide to picking up a BDF swap body. Complements the text above. Video in Ukrainian.</p>
-<p>📹 Loading a BDF container — instructions</p>
-<p>🎬 Video: Loading a BDF container — instructions — <a href="https://www.youtube.com/watch?v=G8pI1KyQ2Og" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=G8pI1KyQ2Og</a></p>
-<p>A practical walkthrough of loading a BDF swap body. Complements the text above. Video in Russian.</p>
-<h2>Swap body types</h2>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Type</th>
-<th>Loading</th>
-<th>Use</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Curtain-sided (kurtynowy)</td>
-<td>From sides, forklift</td>
-<td>Pallets, groupage</td>
-</tr>
-<tr>
-<td>Box van (furgon)</td>
-<td>Rear doors</td>
-<td>Parcels, cartons</td>
-</tr>
-<tr>
-<td>Refrigerated (chłodniczy)</td>
-<td>Rear, with reefer unit</td>
-<td>Food, pharma</td>
-</tr>
-</tbody>
-</table></div>
-<h2>Sizes and standards</h2>
-<p>Swap bodies are built to EN 283 / EN 284. Locking to the frame is identical to a 20-ft ISO container (twistlocks or frame bolts).</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Code</th>
-<th>Length</th>
-<th>Capacity</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>C 715</td>
-<td>7150 mm</td>
-<td>17 EUR pallets</td>
-</tr>
-<tr>
-<td>C 745</td>
-<td>7450 mm</td>
-<td>18 EUR pallets</td>
-</tr>
-<tr>
-<td>C 782 (most common)</td>
-<td>7820 mm</td>
-<td>19 EUR pallets</td>
-</tr>
-</tbody>
-</table></div>
-<p>Truck + BDF trailer double combination (2 × C 782) = 38 pallets, up to ~115 m³. A loading ramp between the two bodies enables drive-through loading.</p>
-<p>✓ Parking height of legs</p>
-<p>EN 284 standard standing height: 1320 mm or 1220 mm. Older yards may use 980 mm. Before driving under, confirm the chassis frame is lower than the body threshold.</p>
-<h2>Construction: key points for drivers</h2>
-<ul>
-<li>Four fold-out legs — extended and retracted manually. They carry the full body weight when set down.</li>
-<li>Locking devices — twistlocks (rotating cones) or frame bolts with levers. Positioned around the frame perimeter.</li>
-<li>Centring tunnel on the chassis frame — guides the body into position during pick-up. Depth 90 mm, joint width 60 mm. If you miss centre, the body will not seat on the locks.</li>
-<li>Air suspension on the chassis — used to raise and lower the frame when swapping bodies.</li>
-</ul>
-<h2>Setting down a body — leaving it at the yard</h2>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Step</th>
-<th>Action</th>
-<th>Note</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1</td>
-<td>Stop on a level, hard surface. Apply handbrake.</td>
-<td>No slope allowed. Concrete or asphalt only.</td>
-</tr>
-<tr>
-<td>2</td>
-<td>Raise air suspension fully.</td>
-<td>Frame lifts the body — legs still in the air.</td>
-</tr>
-<tr>
-<td>3</td>
-<td>Extend all 4 legs and lock them.</td>
-<td>Each leg must touch the ground firmly.</td>
-</tr>
-<tr>
-<td>4</td>
-<td>Lower air suspension.</td>
-<td>Weight transfers to legs. Frame drops below body — gap visible.</td>
-</tr>
-<tr>
-<td>5</td>
-<td>Open all body locking devices.</td>
-<td>Check every lock is open.</td>
-</tr>
-<tr>
-<td>6</td>
-<td>Drive slowly out from under the body. Watch mirrors.</td>
-<td>Step out and check visually if needed.</td>
-</tr>
-<tr>
-<td>7</td>
-<td>Confirm body stands level and stable.</td>
-<td>Body is ready for loading without the driver.</td>
-</tr>
-</tbody>
-</table></div>
-<p>⚠ Yard surface requirements</p>
-<p>Hard flat surface: concrete or asphalt, no potholes. No longitudinal or lateral slope. Enough space to manoeuvre a 15.65 m combination without sideways deviation. Soil, gravel, mud — prohibited: legs sink, body tilts.</p>
-<p><img loading="lazy" decoding="async" width="820" height="248" alt="Fig. 12B-1. Setting down a body: 4 steps — normal position → raise suspension and extend legs → lower suspension (weight on legs) → drive out from under." src="/vairuotoju-vadovas/a/12B-02.svg" /></p>
-<p>Fig. 12B-1. Setting down a body: 4 steps — normal position → raise suspension and extend legs → lower suspension (weight on legs) → drive out from under.</p>
-<h2>Manual leg locking — details from logistikos klientas Freight</h2>
-<p>At logistikos klientas Freight and Deutsche Post sites, safety regulations require following the exact sequence for lowering the folding support legs and checking that each one is locked by listening for the click.</p>
-<ul>
-<li>Wear protective gloves and footwear with reinforced heel protection; in darkness, use a headlamp or handheld flashlight.</li>
-<li>Release the leg's lock, move the free-travel catch aside, and grip the leg with both hands.</li>
-<li>Extend the leg together with the diagonal brace and lower it by hand — do not let it drop, hold the brace all the way down until it reaches the end of its travel.</li>
-<li>Secure the diagonal brace, snap the lowered leg's lock into place, and check that the lock has engaged.</li>
-</ul>
-<p>Sequence for a single body or trailer (4 legs): front left → rear left → rear right → front right. For a tractor with trailer (8 legs): first the tractor (front left → rear left), then the trailer all the way around (front left → rear left → rear right → front right), and finally the tractor again (rear right → front right).</p>
-<p>✓ Listening check</p>
-<p>After extending all the legs, go back through them in reverse order and tap each leg with your hand, counting the taps: 4 taps for a single body or trailer, 8 for a tractor with trailer. This confirms that each leg is actually locked.</p>
-<p>⚠ Leg won't extend or lock</p>
-<p>If even one leg cannot be extended or locked with the diagonal brace, the body must not be set down. Stay in the cab and immediately notify the customer. Drive the body up to the unloading gate and wait for it to be unloaded, then take the body to the repair location and leave it there on trestles or other supports as instructed.</p>
-<h2>Picking up a body — coupling at the yard</h2>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Step</th>
-<th>Action</th>
-<th>Note</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1</td>
-<td>Lower air suspension — frame below body threshold.</td>
-<td>Gap must be visible. Too high = frame hits the legs.</td>
-</tr>
-<tr>
-<td>2</td>
-<td>Drive slowly under the body, precisely centred.</td>
-<td>Centring tunnel self-aligns the body. Do not rush.</td>
-</tr>
-<tr>
-<td>3</td>
-<td>Raise air suspension — frame lifts body off legs.</td>
-<td>Body rises evenly from legs. Watch for levelness.</td>
-</tr>
-<tr>
-<td>4</td>
-<td>Confirm body sits flat, no tilt.</td>
-<td>Gaps between frame and body equal along full length.</td>
-</tr>
-<tr>
-<td>5</td>
-<td>Close and secure all locks.</td>
-<td>Check every lock. One open lock = body falls off under way.</td>
-</tr>
-<tr>
-<td>6</td>
-<td>Retract all 4 legs. Lock in transport position.</td>
-<td>Legs must be fully retracted and secured.</td>
-</tr>
-<tr>
-<td>7</td>
-<td>Lower suspension to normal ride height.</td>
-<td>Standard travel position.</td>
-</tr>
-<tr>
-<td>8</td>
-<td>Walk around the combination before departure.</td>
-<td>Locks closed, legs retracted, body not rocking.</td>
-</tr>
-</tbody>
-</table></div>
-<p>⚠ Common costly mistakes</p>
-<p>Driving away without opening locks → tears frame and body. Picking up body without retracting legs → legs drag on the road at speed, body falls off. Setting body on uneven or soft ground → body tilts, impossible to pick up. Off-centre approach → body does not seat on locks, bolts do not close.</p>
-<p><img loading="lazy" decoding="async" width="820" height="248" alt="Fig. 12B-2. Picking up a body: 4 steps — drive under with suspension lowered → raise suspension → close locks and retract legs → ready to depart." src="/vairuotoju-vadovas/a/12B-03.svg" /></p>
-<p>Fig. 12B-2. Picking up a body: 4 steps — drive under with suspension lowered → raise suspension → close locks and retract legs → ready to depart.</p>
-<h2>Pre-departure check</h2>
-<ul>
-<li>All 4 legs retracted and locked in transport position.</li>
-<li>All locking devices closed and secured.</li>
-<li>Body does not rock and is not tilted.</li>
-<li>Air pressure in truck reservoir ≥ 12 bar, trailer ≥ 8 bar.</li>
-<li>Body doors / curtain closed and sealed (if required).</li>
-<li>Trailer/dolly lights working.</li>
-</ul>
-<h2>BDF vs. standard semi-trailer</h2>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th></th>
-<th>BDF</th>
-<th>Semi-trailer</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Body</td>
-<td>Interchangeable, self-standing</td>
-<td>Fixed, inseparable</td>
-</tr>
-<tr>
-<td>Driver needed during loading</td>
-<td>No</td>
-<td>Truck and driver on site</td>
-</tr>
-<tr>
-<td>Cargo change time</td>
-<td>10–15 min</td>
-<td>Hours at the dock</td>
-</tr>
-<tr>
-<td>Coupling manoeuvre</td>
-<td>Straight drive-under, centred</td>
-<td>Fifth-wheel coupling</td>
-</tr>
-<tr>
-<td>Bodies per shift</td>
-<td>Multiple bodies per shift</td>
-<td>One body per route</td>
-</tr>
-</tbody>
-</table></div>
 
 <h1 id="s15">1E. Defensive driving</h1>
 <p>Defensive driving is the habit of anticipating danger early and always keeping a margin — in distance, in speed and in room to manoeuvre. The goal is that someone else’s mistake (a hard brake, a cut-in, a pedestrian on the road) does not become your crash. A loaded 40 t combination weighs dozens of times more than a car and takes far longer to stop — so you make decisions before everyone else.</p>
@@ -3729,11 +1985,6 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 <td>Wide shot, damage, plates, markings, traces</td>
 </tr>
 <tr>
-<td>5</td>
-<td>Record the other driver's details</td>
-<td>Name, contact, country, plate, insurer, policy no.</td>
-</tr>
-<tr>
 <td>6</td>
 <td>Fill in the European Statement together</td>
 <td>Front — together, back — each on their own</td>
@@ -3887,7 +2138,7 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 <li>Take photos of the scene and damage.</li>
 </ul>
 <h3>D. Vehicle breakdown</h3>
-<p>A breakdown alone is not an insurance event, but if it harms the cargo (e.g. reefer failure and temperature-sensitive cargo spoils) — it becomes a CMR case. Treat as «cargo damage».</p>
+<p>A breakdown alone is not an insurance event. Treat as «cargo damage».</p>
 <h2>Notification deadlines</h2>
 <div class="tbl"><table>
 <thead>
@@ -3973,106 +2224,6 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 <p>✓ The full version is in Sections 3 and 4</p>
 <p>This is only what you need to know by heart. The step-by-step procedure, the European Accident Statement form, the 'Driver's Statement' form, and the full document checklist for the insurer are in Section 3 'Accidents in the EU' and Section 4 'Insurance claims'.</p>
 <p>10 rules for an accident and insurance claim — printable card (RU/PL)</p>
-
-<h1 id="s31">5. Reefer: setup and temperature control</h1>
-<h2>What is on the driver</h2>
-<p>The reefer unit runs automatically — but it is the driver who is responsible for delivering the load at the required temperature. Wrong mode, no pre-cooling or a reefer that was switched off = a claim from the consignee.</p>
-<h2>Before loading</h2>
-<ul>
-<li>Ladder cleanliness: floor, walls, roof free of previous-cargo traces, moisture, foreign smells.</li>
-<li>Door seals intact — no tears or gaps.</li>
-<li>Condensate drain open and not blocked.</li>
-<li>Reefer fuel topped up for the whole trip with a buffer.</li>
-<li>Reefer unit passes self-test with no errors.</li>
-<li>Pre-cool mode set at least 30–60 minutes before loading.</li>
-<li>Datalogger — working, enough paper/memory.</li>
-</ul>
-<p>✓ What pre-cooling is and why it matters</p>
-<p>If you load warm cargo into a non-pre-cooled trailer, the unit will be «chasing» the temperature, burning fuel and not catching up. Part of the load will end up at the edge of the range. Pre-cooling to the target temperature 30–60 minutes before loading solves the problem.</p>
-<h2>Mode setup</h2>
-<p>The mode (target temperature and unit operation) is given:</p>
-<ul>
-<li>in the sender's instructions (CMR field 13);</li>
-<li>in the customer's specification;</li>
-<li>on the cargo packaging and labels;</li>
-<li>in the trip task.</li>
-</ul>
-<p>If data don't match — call the dispatcher before departure. Don't set the mode «by eye».</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Cargo type</th>
-<th>Typical range</th>
-<th>Unit mode</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Deep frozen (fish, ice cream)</td>
-<td>−25 … −18 °C</td>
-<td>Continuous</td>
-</tr>
-<tr>
-<td>Frozen</td>
-<td>−18 … −12 °C</td>
-<td>Continuous</td>
-</tr>
-<tr>
-<td>Chilled meat/fish</td>
-<td>0 … +4 °C</td>
-<td>Continuous or start/stop</td>
-</tr>
-<tr>
-<td>Dairy, ready meals</td>
-<td>+2 … +6 °C</td>
-<td>Start/stop allowed</td>
-</tr>
-<tr>
-<td>Vegetables/fruit (general)</td>
-<td>+4 … +12 °C</td>
-<td>Per specification</td>
-</tr>
-<tr>
-<td>Pharma (see section 15)</td>
-<td>+2 … +8 °C / +15 … +25 °C</td>
-<td>Continuous, with logging</td>
-</tr>
-</tbody>
-</table></div>
-<p>Continuous — the unit runs all the time, holding stable temperature. Start/stop — cycles on and off. For frozen cargo and pharma — continuous only.</p>
-<p>📹 Setting up the reefer — the basics in 3 minutes</p>
-<p>🎬 Video: Setting up the reefer — the basics in 3 minutes — <a href="https://www.youtube.com/watch?v=BPCSTKyle4c" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=BPCSTKyle4c</a></p>
-<p>A short overview of setting the refrigeration unit and the main controller functions. Complements the text above. Video in Russian.</p>
-<p>📹 ThermoKing Smart Reefer 3 — temperature setup and controller use</p>
-<p>🎬 Video: ThermoKing Smart Reefer 3 — temperature setup and controller use — <a href="https://www.youtube.com/watch?v=GNXJpvsaH-Q" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=GNXJpvsaH-Q</a></p>
-<p>A detailed guide to the ThermoKing Smart Reefer 3 controller: how to set the temperature and use the main functions. Video in Russian.</p>
-<h2>During loading and on the road</h2>
-<ul>
-<li>Doors open no longer than needed. On long loading — close the unit or use door curtains (if fitted).</li>
-<li>Don't disturb the loading pattern: leave airflow channels between pallets and walls; don't cover the evaporator grille.</li>
-<li>Every 2–3 hours — visual check of temperature on the display.</li>
-<li>On long stops — check the unit (engine running, no alarms).</li>
-</ul>
-<p><img loading="lazy" decoding="async" width="1600" height="659" alt="Fig. 5-1. Airflow in the reefer." src="/vairuotoju-vadovas/a/5-01.webp" /></p>
-<p>Fig. 5-1. Airflow in the reefer.</p>
-<h2>Datalogger and temperature records</h2>
-<p>The recording device is the mandatory proof of temperature compliance. On unloading the printout/file is often asked for by the consignee; for pharma and food cargo — mandatory. Before each trip make sure the device is active and the time is correct.</p>
-<ul>
-<li>Don't interfere with the recorder and don't change its parameters.</li>
-<li>Don't switch the unit off «for a minute while they unload» — a temperature dip mark stays forever.</li>
-<li>If there is an electronic datalogger — sync if needed and store the report in the trip folder.</li>
-</ul>
-<h2>If the unit fails or raises an alarm</h2>
-<ul>
-<li>Don't kill the unit. Check the fuel — frequent reason for shutdown.</li>
-<li>Check the error code on the display, write it down word-for-word.</li>
-<li>Notify the dispatcher and technical support (contact in section 1) — with the error, time, place, current temperature.</li>
-<li>Do NOT open the doors without approval.</li>
-<li>If possible — park in the shade, limit heat ingress.</li>
-<li>For a long failure the dispatcher arranges repair or transfer — you do not decide on your own.</li>
-</ul>
-<p>⚠ No «I'll open it and check myself»</p>
-<p>Opening a sealed reefer body without approval = losing all arguments with the insurer. Even if the unit is not cooling, the cargo inside is still intact. The dispatcher decides what to do with it.</p>
 
 <h1 id="s32">6. Setting trip goals</h1>
 <h2>Why plan before departure</h2>
@@ -4348,7 +2499,6 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 <li>All straps inspected, damaged ones removed, replaced.</li>
 <li>Lashing-strap angles — 75–90° to the floor.</li>
 <li>Anti-slip mats used under slippery cargo.</li>
-<li>Temperature mode set (for reefer).</li>
 <li>Doors / tarp closed, sealed, seal numbers logged.</li>
 <li>Cargo placement matches CMR and customer specification.</li>
 <li>Sender's seal (if issued) and transporto įmonė padlock attached to rear doors.</li>
@@ -4883,7 +3033,7 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 <p>Speeding above 105 km/h voids the trailer warranty. If diagnostics after an incident shows such an episode, the manufacturer will refuse warranty repairs of axles, brakes or the pneumatic system.</p>
 <p>In the diagnostic record over-speeding is logged at one-second resolution — identifying the culprit is trivial.</p>
 <h2>Talking to the dispatcher on the road</h2>
-<p>Phone budget — 10 € a month. Work matters only. You don't need to tell management «where I am» every morning. Mandatory reports:</p>
+<p>You don't need to tell management «where I am» every morning. Mandatory reports:</p>
 <ul>
 <li>«I am at the unloading».</li>
 <li>«They are not unloading» / «they started unloading».</li>
@@ -5750,11 +3900,6 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 <td>Immediately</td>
 </tr>
 <tr>
-<td>5</td>
-<td>Unable to follow the planned route: traffic jam, blockade, strike, road closure, bad weather</td>
-<td>Only in the event of a threat or an aggressive blockade</td>
-</tr>
-<tr>
 <td>6</td>
 <td>Vehicle breakdown</td>
 <td>Only if the vehicle is obstructing traffic or deliberate action is suspected</td>
@@ -6522,38 +4667,6 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 <p>🎬 Video: How to use the SBS/ABLOY Turtle lock — <a href="https://www.youtube.com/watch?v=BP8EWnFVhB0" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=BP8EWnFVhB0</a></p>
 <p>Demonstration: how to use the SBS/ABLOY Turtle lock. Complements the instructions above.</p>
 
-<h1 id="s44">12E. Mega semi-trailer: loading, driving and handling</h1>
-<h2>What a mega semi-trailer is</h2>
-<p>A mega (low-deck curtainsider) is above all about volume. Internal height ~3.0 m versus ~2.7 m on a standard, volume ~100 m³ (about 40–50 % more). This is achieved with a low frame, small wheels and a low tractor fifth wheel (885 or 915 mm) to stay within 4.0 m. It is often fitted with the Varios adjustable roof (see section 12C). The key consequence: a mega “cubes out” (fills by volume) before it reaches max weight, and it has low ground clearance you must get used to.</p>
-<p><img loading="lazy" decoding="async" width="530" height="530" alt="puspriekabės gamintojas S.CS MEGA curtain-side mega-trailer (double-deck loading)." src="/vairuotoju-vadovas/a/12E-01.webp" /> Zoom in</p>
-<p>puspriekabės gamintojas S.CS MEGA curtain-side mega-trailer (double-deck loading).</p>
-<p><img loading="lazy" decoding="async" width="584" height="380" alt="Lifting roof (Hubdach) of the S.CS mega-trailer — for loading to full height." src="/vairuotoju-vadovas/a/12E-02.webp" /> Zoom in</p>
-<p>Lifting roof (Hubdach) of the S.CS mega-trailer — for loading to full height.</p>
-<p>✓ The key thing about a mega</p>
-<p>Volume matters more than weight: loading usually maxes out at ~100 m³, not at 24–25 t. But watch the axle loads and the overall height — check 4.0 m before every departure, especially if the cargo bulges above the side line.</p>
-<h2>Loading</h2>
-<ul>
-<li>Use the full height: raise the roof (Varios) and load light, voluminous cargo on two decks if there is a double floor.</li>
-<li>Distribute the weight: don’t exceed the axle and fifth-wheel loads; put heavy items nearer the centre and over the axles.</li>
-<li>Second deck / double floor — secure the beams and the load firmly so nothing shifts or falls.</li>
-<li>Remember “volume before weight”: light, bulky cargo fills the space before you reach max weight.</li>
-<li>After loading, measure the rig’s final height (≤ 4.0 m), especially if the cargo is higher than the sides.</li>
-</ul>
-<h2>Driving and manoeuvring</h2>
-<ul>
-<li>Low clearance: on ferry ramps, railway crossings, speed bumps and steep entrances, go slowly and at an angle — so you don’t ground the floor, the low front “gooseneck” or the rear overhang.</li>
-<li>Watch the air suspension: raise or lower it for loading/unloading, keep the running level on the road.</li>
-<li>The small trailer wheels are sensitive to pressure and overload — monitor pressure (TPMS), check weekly when cold.</li>
-<li>Large height = a “sail”: be careful in crosswinds, when overtaking trucks and under bridges; keep the target 80–85 km/h.</li>
-<li>Carry a tape measure/height gauge and check on stretches with low bridges and canopies, especially entering terminals.</li>
-<li>The fifth wheel is low: the tractor must be at the correct fifth-wheel height (885/915 mm); the shorter longitudinal travel means take bumps gently so the gooseneck doesn’t hit the road.</li>
-</ul>
-<p>⚠ Risk spots — where the floor most often grounds</p>
-<p>Ferry ramps, humped railway crossings, sloped entrances to stations/warehouses, roundabouts with high centres, speed bumps. If unsure of the clearance — stop, assess, cross at an angle or find a detour. Grounding the floor or gooseneck means frame and ramp damage and downtime; better to lose a minute than tear the underside.</p>
-<p>📹 Mega trailer vs. Standard trailer</p>
-<p>🎬 Video: Mega trailer vs. Standard trailer — <a href="https://www.youtube.com/watch?v=9t2qBVV6Bwk" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=9t2qBVV6Bwk</a></p>
-<p>A visual comparison of a mega vs a standard semi-trailer. Complements the section above.</p>
-
 <h1 id="s45">14. Filling in CMR</h1>
 <h2>What CMR is</h2>
 <p>CMR is an international waybill issued under the 1956 Geneva Convention. Without a properly filled CMR international transport is not possible — it is a legally binding document between the sender, carrier and consignee.</p>
@@ -6611,11 +4724,6 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 <td>4</td>
 <td>Place and date of loading</td>
 <td>When actually loaded</td>
-</tr>
-<tr>
-<td>5</td>
-<td>Enclosed documents</td>
-<td>Invoice, packing list, certificates — listed</td>
 </tr>
 <tr>
 <td>6–9</td>
@@ -6681,11 +4789,6 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 <td>21</td>
 <td>Date and place of issue</td>
 <td>When and where the CMR was made</td>
-</tr>
-<tr>
-<td>22</td>
-<td>Sender signature and stamp</td>
-<td>Confirmation of cargo release</td>
 </tr>
 <tr>
 <td>23</td>
@@ -6885,6 +4988,44 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 <p>✓ No “Scan document” option?</p>
 <p>Update WhatsApp. If that does not help, scan with the phone’s built-in scanner (iPhone: “Files” or “Notes” → “Scan Documents”; Android: Google Drive → “Scan”) and send the resulting PDF via “Document”.</p>
 
+<h1 id="s90">14C. LocTracker: iškrovimo statusai ir CMR įkėlimas</h1>
+<p>LocTracker planšetėje matote savo reiso užduotis. Per ją žymite iškrovimo statusus ir įkeliate CMR nuotraukas. Statusus vadybininkai mato iš karto, o įkeltas CMR patenka į įmonės sistemą. Pagal jį klientui išrašoma sąskaita, todėl be tvarkingo CMR sąskaitos išrašyti negalima, o apmokėjimas vėluoja.</p>
+<h2>1. Planšetės kalbos keitimas į anglų</h2>
+<p>Jei planšetė rodo jums nesuprantama kalba, perjunkite ją į anglų. Žiūrėkite vaizdo įrašą:</p>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ov3D8t3UolQ" title="LocTracker: kalbos keitimas į anglų" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<h2>2. Iškrovimo statusai</h2>
+<p>Iškrovimo metu statusai žymimi iš eilės: atvykimas, iškrovimo pradžia, iškrovimo pabaiga ir užduoties užbaigimas.</p>
+<ul>
+<li>Statusą žymėkite tik tada, kai tai realiai įvyko: atvykote prie vartų, pradėjo krauti, baigė krauti.</li>
+<li>Nežymėkite statusų iš anksto ir nežymėkite visų iš karto. Pagal juos vadybininkai planuoja kitą krovinį ir sprendžia prastovų klausimus su klientu.</li>
+<li>Užduotį užbaikite tik tada, kai jau įkėlėte CMR (žr. 3 punktą).</li>
+</ul>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/RQZ_y0HG-sk" title="LocTracker: iškrovimo statusai" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<h2>3. CMR nuskenavimas ir pridėjimas prie užduoties</h2>
+<p>Po iškrovimo CMR nufotografuokite planšete ir pridėkite prie tos užduoties, kurią ką tik atlikote. Kaip tai padaryti, rodo vaizdo įrašas:</p>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/fP77DVvncAw" title="LocTracker: CMR nuskenavimas ir pridėjimas prie užduoties" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p>⚠ PRIVALOMA: CMR turi būti įkeltas TEISINGAI UŽPILDYTAS ir TEISINGAI NUFOTOGRAFUOTAS</p>
+<p>Netinkamą CMR tenka prašyti iš naujo, o sąskaita klientui vėluoja. Prieš įkeldami patikrinkite kiekvieną punktą.</p>
+<h3>CMR turi būti teisingai užpildytas</h3>
+<ul>
+<li>Visi laukai užpildyti pagal 14 skyrių „CMR pildymas“.</li>
+<li>Yra gavėjo parašas, antspaudas ir iškrovimo data.</li>
+<li>Jei krovinys buvo pažeistas arba trūko vienetų, tai turi būti įrašyta CMR pastabose ir patvirtinta gavėjo parašu.</li>
+<li>Jei kas nors neaišku arba gavėjas atsisako pasirašyti, skambinkite vadybininkui, kol dar esate iškrovimo vietoje.</li>
+</ul>
+<h3>Nuotrauka turi būti tinkama</h3>
+<ul>
+<li>Nuotrauka ryški, NESUSILIEJUSI. Telefono ar planšetės nejudinkite, kol nuotrauka nepadaryta.</li>
+<li>Visas CMR tekstas aiškiai įskaitomas: laukeliai, parašai, antspaudai ir datos.</li>
+<li>Kadre TIK CMR lapas, be jokios aplinkos: be vairo, kelių, stalo, rankų ar kitų popierių.</li>
+<li>Matosi visas lapas, visi keturi kampai. Nė vienas kraštas nenukirptas.</li>
+<li>Lapą padėkite ant lygaus paviršiaus ir fotografuokite iš viršaus, ne kampu.</li>
+<li>Užtikrinkite gerą apšvietimą: be šešėlių ant teksto ir be blykstės atspindžio.</li>
+<li>Kiekvieną lapą fotografuokite atskirai.</li>
+<li>Prieš išsiųsdami peržiūrėkite nuotrauką. Jei susiliejusi ar ko nors nesimato, fotografuokite iš naujo.</li>
+</ul>
+<p>✓ Paprasta taisyklė</p>
+<p>Jei patys iš nuotraukos negalėtumėte perskaityti kiekvieno žodžio ir skaičiaus, vadybininkas ir buhalterija irgi negalės. Fotografuokite iš naujo.</p>
 <h1 id="s48">16. OBU boxes and EU road tolls</h1>
 <h2>Our toll device — E-BOX by E100</h2>
 <p>transporto įmonė tractors are fitted with a universal OBU E-BOX from E100. It covers tolls in most EU countries — from Germany (Toll Collect) to Italy (kelių mokesčių įrenginio tiekėjas) and Spain (Via-T).</p>
@@ -7110,107 +5251,6 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 <li>A breach = tens of euros in fines + time wasted.</li>
 </ul>
 
-<h1 id="s49">16-AT. Austria: toll box error</h1>
-<p>In Austria the motorway toll for trucks over 3.5 t is deducted via an on-board box — the GO-Box or a compatible EETS box (E-BOX/E100, kelių mokesčių įrenginio tiekėjas — see sections 16A and 16C). A working box gives one short beep as you pass under a gantry. Any error signal means the toll is NOT being deducted and you are driving unpaid: at an ASFINAG check this means a substitute toll (Ersatzmaut) and a fine. Act at once.</p>
-<h2>Box signals — what they mean</h2>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Signal</th>
-<th>Meaning</th>
-<th>Action</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1 short beep</td>
-<td>Toll deducted (per axle count and emission class)</td>
-<td>All fine, drive on.</td>
-</tr>
-<tr>
-<td>2 beeps</td>
-<td>Warning: the box is about to expire (≈ 2 months ahead)</td>
-<td>Toll still works, but go to a GO point of sale to replace the box.</td>
-</tr>
-<tr>
-<td>4 beeps in a row</td>
-<td>Box blocked, toll NOT deducted</td>
-<td>Stop procedure: settle at a GO point of sale within 5 h / 100 km.</td>
-</tr>
-<tr>
-<td>No beep / red light</td>
-<td>Box not working, toll not deducted</td>
-<td>Same stop procedure; the box is most likely faulty.</td>
-</tr>
-</tbody>
-</table></div>
-<p><img loading="lazy" decoding="async" width="760" height="320" alt="Box signals: 1 beep — toll paid; 2 — replace soon; 4 — not paid; no beep / red — faulty." src="/vairuotoju-vadovas/a/16-AT-01-Box-signals-1-beep-toll-paid-2-replace-soon-4-not-p.svg" /></p>
-<p>Box signals: 1 beep — toll paid; 2 — replace soon; 4 — not paid; no beep / red — faulty.</p>
-<p>⚠ Red / 4 beeps = you are driving unpaid</p>
-<p>A red light, four beeps in a row, or silence under a gantry mean the road is NOT being paid. The longer you drive ignoring the box signals, the bigger the fine for the unpaid road later: instead of paying €15 you can get a €270 fine.</p>
-<h2>What to do on a box error</h2>
-<ul>
-<li>Stop safely at the nearest lay-by or petrol station — not in the running lane.</li>
-<li>Check the box settings: axle count and emission class set correctly (a wrong axle count is a common cause of underpayment; see sections 16A and 16E).</li>
-<li>Check the box power and mounting; if it flashes red or stays silent, the box is faulty.</li>
-<li>Inform the transporto įmonė dispatcher and technical support.</li>
-<li>Settle the unpaid toll at the nearest GO point of sale — within 5 hours and 100 km from the moment the toll stopped going through. Take the box with you.</li>
-<li>If the box is faulty — pay the road in advance at a GO point of sale; do not keep driving on the motorway with a broken box without paying.</li>
-</ul>
-<p>✓ What to have ready for settlement</p>
-<p>Vehicle registration number, box number, axle count and emission class of the combination.</p>
-<p>⚠ Missed the 5 h / 100 km window → Ersatzmaut</p>
-<p>If you don’t pay the road within 5 hours / 100 km, ASFINAG will issue a fine (Ersatzmaut).</p>
-<h2>Where to settle or buy a box (GO points of sale)</h2>
-<p>GO points of sale are at major petrol stations and rest areas near the borders and along the motorways. The exact list and a map are on go-maut.at and in the app (GO-Maut / ASFINAG). As a guide — major border entry points to Austria that usually have GO points nearby:</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>Motorway</th>
-<th>Border / direction</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>A1</td>
-<td>Walserberg (Salzburg) — German border</td>
-</tr>
-<tr>
-<td>A8</td>
-<td>Suben — German border</td>
-</tr>
-<tr>
-<td>A12</td>
-<td>Kufstein — German border</td>
-</tr>
-<tr>
-<td>A13</td>
-<td>Brenner — Italian border</td>
-</tr>
-<tr>
-<td>A9</td>
-<td>Spielfeld — Slovenian border</td>
-</tr>
-<tr>
-<td>A11</td>
-<td>Karawanken tunnel — Slovenian border</td>
-</tr>
-<tr>
-<td>A4</td>
-<td>Nickelsdorf — Hungarian border</td>
-</tr>
-</tbody>
-</table></div>
-<p>✓ ASFINAG contacts</p>
-<p>ASFINAG Service Center: 0800 400 12 400 (free from Austria and Germany), +43 1 955 1266 (from abroad), info@asfinag.at, help at help.asfinag.at. When in any doubt — call the transporto įmonė dispatcher first.</p>
-<p>GO-Maut — GO points of sale (map &amp; addresses)</p>
-<p>Official finder for 175+ GO points: exact addresses, opening hours, map.</p>
-<p>www.go-maut.at <a href="https://www.go-maut.at/en/our-go-toll-system/go-points-of-sale" target="_blank" rel="noopener noreferrer">Atidaryti →</a>ASFINAG — toll, service and controls</p>
-<p>Official ASFINAG page: toll controls and service.</p>
-<p>www.asfinag.at <a href="https://www.asfinag.at/en/toll/service-and-controls/" target="_blank" rel="noopener noreferrer">Atidaryti →</a>GO-Maut — settling an outstanding GO toll</p>
-<p>How to settle an unpaid toll (5 h / 100 km, 96 h).</p>
-<p>www.go-maut.at <a href="https://www.go-maut.at/pl/uiszczanie-oplaty-drogowej-go/uregulowanie-zaleglej-oplaty-drogowej-go/" target="_blank" rel="noopener noreferrer">Atidaryti →</a></p>
-
 <h1 id="s50">16A. Fuel cards, toll bridges and tunnels</h1>
 <h2>Fuel cards</h2>
 <p>Refuelling on the road is planned by dispatchers, not by the driver. The dispatcher gives the station in advance — usually cheaper chains where the company has bulk contracts. Off-plan refuelling needs approval.</p>
@@ -7371,11 +5411,6 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 </thead>
 <tbody>
 <tr>
-<td>A</td>
-<td>Status LED (green/red)</td>
-<td>Device state</td>
-</tr>
-<tr>
 <td>B</td>
 <td>Function / confirmation button</td>
 <td>Open menu; confirm; long-press 30 s — exit setup</td>
@@ -7384,11 +5419,6 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 <td>C</td>
 <td>+ / − buttons</td>
 <td>Navigate menu, change value, adjust volume</td>
-</tr>
-<tr>
-<td>D</td>
-<td>Communication LED (blue/yellow/green/red)</td>
-<td>Pairing with the app, value confirmation, voice message</td>
 </tr>
 <tr>
 <td>E</td>
@@ -7637,20 +5667,12 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 </thead>
 <tbody>
 <tr>
-<td>A</td>
-<td>Status indicator (strip on top of the housing)</td>
-</tr>
-<tr>
 <td>B</td>
 <td>3.5" color screen, 480 × 320</td>
 </tr>
 <tr>
 <td>C</td>
 <td>Navigation wheel and buttons</td>
-</tr>
-<tr>
-<td>D</td>
-<td>Battery compartment (rear)</td>
 </tr>
 </tbody>
 </table></div>
@@ -7983,32 +6005,6 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 <p>For questions about the box's operation, notify the dispatcher. The factory manual lists the Toll4Europe contacts: www.toll4europe.eu, contact@toll4europe.eu, +49 89 588 08925. The same website also provides a detailed manual and additional safety instructions.</p>
 <p>Source: Quick Start Guide OBU VTP-1425, Toll4Europe, Mat.-Nr. C138-04-1N.</p>
 
-<h1 id="s53">16D. Explanation of the German licence</h1>
-<h2>Explanation of the German licence, stamps and Connect Carrier GmbH documents</h2>
-<p><img loading="lazy" decoding="async" width="1010" height="439" alt="HAYWAY GROUP company structure: how W Transport Sp. z o.o., Connect Carrier GmbH, and transporto įmonė z o.o. are related. Click to enlarge." src="/vairuotoju-vadovas/a/16D-01.webp" /> Zoom in</p>
-<p>HAYWAY GROUP company structure: how W Transport Sp. z o.o., Connect Carrier GmbH, and transporto įmonė z o.o. are related. Click to enlarge.</p>
-<p>As part of our work within the HAYWAY GROUP group of companies, some transport operations are carried out on behalf of the German company Connect Carrier GmbH.</p>
-<p>That is why drivers may carry:</p>
-<ul>
-<li>the EU licence of Connect Carrier GmbH;</li>
-<li>vehicle usage documents;</li>
-<li>Connect Carrier GmbH stamps;</li>
-<li>documents of transporto įmonė z o.o. and W Transport Sp. z o.o.</li>
-</ul>
-<p>This is a standard and fully legal way of operating that allows transport across Germany, EU countries and cabotage operations in accordance with European law.</p>
-<p>The infographic shows:</p>
-<ul>
-<li>how the group companies are connected;</li>
-<li>why German documents are used;</li>
-<li>where to place stamps on the CMR and which company to use in each situation;</li>
-<li>the address of the Connect Carrier GmbH base in Germany for the 45-hour weekly rest.</li>
-</ul>
-<p>During an inspection, present only the documents the officer requests. If you have any questions, contact your dispatcher.</p>
-<p>⚠ Show the documents of one company only</p>
-<p>During an inspection, present only the documents of the company whose stamps you put on the CMR. If you constantly work under Connect Carrier GmbH — show only Connect documents. Never show the documents of several companies at once.</p>
-<p><img loading="lazy" decoding="async" width="1024" height="1536" alt="How the German licence and Connect Carrier GmbH stamps work. Click to enlarge." src="/vairuotoju-vadovas/a/16D-02.webp" /> Zoom in</p>
-<p>How the German licence and Connect Carrier GmbH stamps work. Click to enlarge.</p>
-
 <h1 id="s54">16E. Changing the axle count on the toll box</h1>
 <p>Road charges are calculated from the number of axles in the rig. If the box is set to fewer axles than you actually have (e.g. 3 instead of 5), the toll is charged incorrectly — and on a roadside check that means a fine. Before each trip and whenever you swap trailers, check the axle count and change it if needed. Below are two short clips: for the E-BOX (E100) and for the kelių mokesčių įrenginio tiekėjas K1.</p>
 <p>⚠ Poland, tractor without a trailer: do NOT touch the weight</p>
@@ -8182,12 +6178,6 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 </thead>
 <tbody>
 <tr>
-<td>A</td>
-<td>Austria</td>
-<td>IS</td>
-<td>Iceland</td>
-</tr>
-<tr>
 <td>AL</td>
 <td>Albania</td>
 <td>KZ</td>
@@ -8252,12 +6242,6 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 <td>Czechia</td>
 <td>P</td>
 <td>Portugal</td>
-</tr>
-<tr>
-<td>D</td>
-<td>Germany</td>
-<td>PL</td>
-<td>Poland</td>
 </tr>
 <tr>
 <td>DK</td>
@@ -9611,10 +7595,6 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>A</td>
-<td>Automatic position</td>
-</tr>
 <tr>
 <td>0</td>
 <td>Engine brake off</td>
@@ -11302,126 +9282,118 @@ On the back: «Art. 12 / 561/2006. 08.05.2026, 03:10. Parking Aire de Hauconcour
 <p>✓ Good to know</p>
 <p>Don't touch the flat faces of the new battery with your fingers — skin grease worsens the contact. If the key doesn't work after the swap, check the polarity (plus/minus) and that the housing is fully closed. It's handy to carry a spare CR2032 with you.</p>
 
-<h1 id="s85">37. C+E driver documents in Poland: Code 95, driver card, medical examination</h1>
-<p>Which documents a C+E driver needs to work legally for a Polish transport company and to go on an international trip: right to work, C+E licence, Code 95, driver card, medical examination and psychological tests, świadectwo kierowcy and A1. Below — the application procedure, validity periods and document diagrams.</p>
-<p><img loading="lazy" decoding="async" width="880" height="720" alt="Fig. 37-1. C+E driver documents in Poland: the process from the right to work to the first trip." src="/vairuotoju-vadovas/a/37-01.svg" /></p>
-<p>Fig. 37-1. C+E driver documents in Poland: the process from the right to work to the first trip.</p>
-<h2>All documents in one table</h2>
+<h1 id="s85">37. C+E vairuotojo dokumentai Lietuvoje: kodas 95, vairuotojo kortelė, sveikatos patikra</h1>
+<p>Šiame skyriuje rasite, kokių dokumentų reikia C+E vairuotojui, kad galėtų teisėtai dirbti Lietuvos transporto įmonėje ir vykti į tarptautinį reisą: teisė dirbti, sveikatos pažyma, C+E vairuotojo pažymėjimas, kodas 95, tachografo vairuotojo kortelė, vairuotojo atestatas, A1 pažyma. Taip pat – kur jų kreiptis ir kiek jie galioja.</p>
+<h2>Visi dokumentai vienoje lentelėje</h2>
 <div class="tbl"><table>
 <thead>
 <tr>
-<th>Document</th>
-<th>Purpose</th>
-<th>Issued by</th>
-<th>Validity</th>
+<th>Dokumentas</th>
+<th>Paskirtis</th>
+<th>Kas išduoda</th>
+<th>Galiojimas</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Right to work and stay: D visa, karta pobytu, UKR status</td>
-<td>To live and work legally in Poland</td>
-<td>Consulate, voivode, employer — depends on citizenship</td>
-<td>As stated on the document</td>
+<td>Teisė gyventi ir dirbti (ne ES piliečiams): leidimas laikinai gyventi, nacionalinė viza (D)</td>
+<td>Teisėtai gyventi ir dirbti Lietuvoje</td>
+<td>Migracijos departamentas (per MIGRIS), dokumentus padeda tvarkyti įmonė</td>
+<td>Kaip nurodyta dokumente</td>
 </tr>
 <tr>
-<td>PESEL, bank account</td>
-<td>Contract, taxes, salary</td>
-<td>Gmina office, bank</td>
-<td>Indefinite</td>
+<td>Sveikatos pažyma (2 grupės vairuotojams)</td>
+<td>Leidimas vairuoti C, CE kategorijų transporto priemones</td>
+<td>Sveikatos priežiūros įstaiga; elektroninė pažyma automatiškai patenka į Regitrą</td>
+<td>Iki 55 metų – 5 metai; nuo 55 metų – 2 metai</td>
 </tr>
 <tr>
-<td>Orzeczenie lekarskie and orzeczenie psychologiczne</td>
-<td>Clearance to work as a professional driver</td>
-<td>Authorised doctor and psychologist</td>
-<td>Up to age 60 — 5 years; after 60 — 30 months</td>
+<td>C+E kategorijos vairuotojo pažymėjimas</td>
+<td>Vilkiko su puspriekabe vairavimas</td>
+<td>Regitra (taip pat keičiant užsienyje išduotą pažymėjimą)</td>
+<td>Iki 10 metų, bet C/CE teisė galioja tik kol galioja sveikatos pažyma</td>
 </tr>
 <tr>
-<td>Category C+E licence</td>
-<td>Driving a tractor unit with a semi-trailer</td>
-<td>Starostwo (exchange of a foreign licence)</td>
-<td>Polish C / C+E — 5 years</td>
+<td>Kodas 95 / vairuotojo kvalifikacijos kortelė (DQC)</td>
+<td>Profesinė vairuotojo kvalifikacija</td>
+<td>Mokymą veda mokymo centras, kortelę išduoda Regitra</td>
+<td>5 metai; atnaujinama po 35 val. periodinio mokymo</td>
 </tr>
 <tr>
-<td>Code 95 / karta kwalifikacji kierowcy</td>
-<td>Driver professional qualification (CPC)</td>
-<td>Starostwo, after the course and exam</td>
-<td>5 years; renewal — 35 h course</td>
+<td>Tachografo vairuotojo kortelė</td>
+<td>Darbas su skaitmeniniu tachografu</td>
+<td>LTSA (Lietuvos transporto saugos administracija)</td>
+<td>5 metai</td>
 </tr>
 <tr>
-<td>Driver card (karta kierowcy)</td>
-<td>Working with the tachograph</td>
-<td>PWPW</td>
-<td>5 years</td>
+<td>Vairuotojo atestatas</td>
+<td>Tarptautiniai vežimai, kai vairuotojas nėra ES pilietis</td>
+<td>LTSA, darbdavio prašymu</td>
+<td>Ne ilgiau nei galioja teisė dirbti</td>
 </tr>
 <tr>
-<td>Świadectwo kierowcy</td>
-<td>International transport for a non-EU driver</td>
-<td>GITD, on the employer's application</td>
-<td>Up to 5 years, but not longer than the right to work</td>
+<td>A1 pažyma</td>
+<td>Patvirtina, kad dirbdami kitose ES šalyse esate apdraustas Lietuvoje</td>
+<td>Sodra, darbdavio prašymu</td>
+<td>Darbo laikotarpiui</td>
 </tr>
 <tr>
-<td>Zaświadczenie A1</td>
-<td>Polish social security cover when working in other EU countries</td>
-<td>ZUS, on the employer's application</td>
-<td>For the period of employment</td>
+<td>Komandiravimo deklaracija (IMI)</td>
+<td>Mobilumo paketo reikalavimas vežant kitose ES šalyse</td>
+<td>Darbdavys pateikia per ES IMI sistemą</td>
+<td>Konkrečiam laikotarpiui</td>
 </tr>
 </tbody>
 </table></div>
-<h2>Step 1. Right to work and reside</h2>
-<p>EU citizens do not need a work permit — registering their stay is enough. Citizens of Ukraine, Belarus, Armenia, Georgia, Uzbekistan and other countries need a legal basis for work: a notification, an oświadczenie, a work permit or a residence card (karta pobytu). Which route suits your country is described in detail on a separate page.</p>
-<h2>Step 2. Medical examination and psychological tests</h2>
-<p>A professional driver in Poland must undergo a medical examination (badanie lekarskie) and a psychological examination (badanie psychologiczne, the "psychotests"). Two certificates are issued as a result — orzeczenie lekarskie and orzeczenie psychologiczne.</p>
+<h2>1 žingsnis. Teisė gyventi ir dirbti</h2>
+<p>ES ir EEE piliečiams darbo leidimo nereikia, pakanka deklaruoti gyvenamąją vietą. Kitų šalių piliečiams reikia teisinio pagrindo dirbti Lietuvoje, dažniausiai tai leidimas laikinai gyventi pagal darbą. Prašymai teikiami Migracijos departamentui per MIGRIS sistemą, dokumentus padeda sutvarkyti įmonė.</p>
+<h2>2 žingsnis. Sveikatos patikrinimas</h2>
+<p>C ir CE kategorijų vairuotojai priklauso 2 vairuotojų grupei ir privalo periodiškai tikrintis sveikatą. Patikrinimas atliekamas sveikatos priežiūros įstaigoje. Elektroninė sveikatos pažyma automatiškai perduodama Regitrai, todėl jos atskirai nešti nereikia.</p>
 <ul>
-<li>Medical examination: vision, hearing, blood pressure, general health.</li>
-<li>Psychotests: reaction speed, attention, coordination, judgement of distance and speed — on special apparatus and in tests.</li>
-<li>Bring with you: passport, driving licence, residence document.</li>
-<li>Repeat: until age 60 — every 5 years, after 60 — every 30 months.</li>
+<li>Iki 55 metų sveikata tikrinama kartą per 5 metus.</li>
+<li>Nuo 55 metų – kartą per 2 metus.</li>
+<li>Gydytojas gali nustatyti ir trumpesnį terminą, tada galioja jo nurodytas.</li>
+<li>Pasibaigus sveikatos pažymos galiojimui, vairuoti C/CE kategorijos transporto priemonių negalima, net jei pats vairuotojo pažymėjimas dar galioja.</li>
 </ul>
-<h2>Step 3. C+E licence</h2>
-<p>A licence issued in the EU is valid in Poland without exchange. A licence from a non-EU country is, as a rule, valid for 6 months from the start of residence in Poland, after which it is exchanged for a Polish one at the starostwo. Polish licences of categories C and C+E are issued for 5 years.</p>
-<h2>Step 4. Code 95 — driver qualification</h2>
-<p>Code 95 confirms that the driver has completed the qualification for professional goods transport. A qualification obtained in the EU is recognised in Poland. A qualification from non-EU countries is, as a rule, not recognised — you need to complete the Polish accelerated initial qualification (kwalifikacja wstępna przyspieszona): a course and an exam.</p>
-<p><img loading="lazy" decoding="async" width="880" height="600" alt="Fig. 37-2. Where code 95 is on the licence: field 12 on the back, the rows for categories C and C+E. The number after &quot;95&quot; is the date until which the qualification is valid. Diagram, data is fictitious." src="/vairuotoju-vadovas/a/37-02.svg" /></p>
-<p>Fig. 37-2. Where code 95 is on the licence: field 12 on the back, the rows for categories C and C+E. The number after "95" is the date until which the qualification is valid. Diagram, data is fictitious.</p>
+<h2>3 žingsnis. C+E vairuotojo pažymėjimas</h2>
+<p>ES šalyje išduotas vairuotojo pažymėjimas Lietuvoje galioja jo nekeičiant. Ne ES šalyje išduotu pažymėjimu galima naudotis 185 dienas nuo tapimo nuolatiniu Lietuvos gyventoju. Po to jį reikia pasikeisti Regitroje į lietuvišką, jei toks keitimas galimas, arba laikyti egzaminus. Kitaip pažymėjimas laikomas negaliojančiu.</p>
+<h2>4 žingsnis. Kodas 95 – vairuotojo kvalifikacija</h2>
+<p>Kodas 95 patvirtina, kad vairuotojas turi profesinę kvalifikaciją kroviniams vežti. Kitoje ES šalyje įgyta kvalifikacija Lietuvoje pripažįstama. Ne ES šalyje įgyta kvalifikacija paprastai nepripažįstama, todėl tenka baigti pradinės kvalifikacijos mokymą Lietuvoje ir išlaikyti egzaminą.</p>
 <ul>
-<li>Polish licence — code 95 is entered in field 12 opposite categories C and C+E.</li>
-<li>Licence from a non-EU country — a separate driver qualification card (karta kwalifikacji kierowcy) with code 95 is issued.</li>
-<li>Every 5 years — periodic training of 35 hours (szkolenie okresowe). Complete it in advance: you cannot work as a driver with an expired code 95.</li>
+<li>Lietuviškame vairuotojo pažymėjime kodas 95 įrašomas prie C ir CE kategorijų. Skaičius po „95“ rodo, iki kada galioja kvalifikacija.</li>
+<li>Jei vairuotojo pažymėjimas ne lietuviškas, Regitra išduoda atskirą vairuotojo kvalifikacijos kortelę (DQC) su kodu 95. Duomenis apie baigtą mokymą Regitra gauna automatiškai.</li>
+<li>Kas 5 metus privaloma baigti 35 val. periodinį mokymą. Pasirūpinkite tuo iš anksto: su pasibaigusiu kodu 95 dirbti vairuotoju negalima.</li>
 </ul>
-<h2>Step 5. Driver card (karta kierowcy)</h2>
-<p>The driver card is needed to work with a digital tachograph. The Polish card is issued by PWPW to a driver who permanently resides in Poland. The application is submitted together with a photo, a signature and the details of the driving licence.</p>
-<p><img loading="lazy" decoding="async" width="880" height="560" alt="Fig. 37-3. Driver card: what fields 1–8 mean. Diagram, data is fictitious." src="/vairuotoju-vadovas/a/37-03.svg" /></p>
-<p>Fig. 37-3. Driver card: what fields 1–8 mean. Diagram, data is fictitious.</p>
+<h2>5 žingsnis. Tachografo vairuotojo kortelė</h2>
+<p>Vairuotojo kortelės reikia darbui su skaitmeniniu tachografu. Lietuvoje ją išduoda LTSA.</p>
 <ul>
-<li>One valid card per driver. If you have a card from another country, say so when submitting the application.</li>
-<li>Validity — 5 years. The application for a new card must be submitted no later than 15 working days before expiry.</li>
-<li>Loss, theft or malfunction — report within 7 days; until you receive a new card — no more than 15 days of working with printouts. Details — section 2.</li>
+<li>Vienas vairuotojas gali turėti tik vieną galiojančią kortelę. Jei turite kitoje šalyje išduotą kortelę, nurodykite tai teikdami prašymą.</li>
+<li>Kai kurių trečiųjų šalių piliečiams šiuo metu reikia pateikti savo šalies pažymą, kad ten neturite galiojančios vairuotojo kortelės (su Apostille ir vertimu į lietuvių kalbą). Įmonė pasakys, ar tai taikoma jums.</li>
+<li>Keičiant užsienyje išduotą kortelę į lietuvišką, senoji kortelė paimama. Prieš ją atiduodami atsisiųskite iš jos duomenis arba atsispausdinkite paskutinių 56 dienų įrašus. Patikrinimo metu jų gali paprašyti.</li>
+<li>Kortelė galioja 5 metus. Prašymą dėl naujos kortelės pateikite ne vėliau kaip likus 15 darbo dienų iki galiojimo pabaigos.</li>
+<li>Pametus kortelę, ją pavogus ar jai sugedus, apie tai praneškite per 7 dienas. Kol gausite naują, be kortelės galima dirbti ne ilgiau kaip 15 dienų, darant tachografo išrašus. Daugiau informacijos rasite 2 skyriuje.</li>
 </ul>
-<h2>Step 6. What the employer arranges</h2>
+<h2>6 žingsnis. Ką sutvarko darbdavys</h2>
 <ul>
-<li>Świadectwo kierowcy (driver attestation) — for drivers from non-EU countries in international transport. The employer obtains it from the GITD. The original is carried in the vehicle.</li>
-<li>Zaświadczenie A1 — confirms that the driver is insured in Poland when working in other EU countries. Issued by ZUS.</li>
-<li>Posting declaration (IMI) — a requirement of the mobility package for trips within other EU countries. The driver must have it with them on paper or on their phone.</li>
+<li>Vairuotojo atestatas – reikalingas ne ES šalių vairuotojams, vykdantiems tarptautinius vežimus. Jį iš LTSA gauna įmonė. Originalas vežamas transporto priemonėje.</li>
+<li>A1 pažyma – patvirtina, kad dirbdami kitose ES šalyse esate apdraustas Lietuvoje. Ją išduoda Sodra.</li>
+<li>Komandiravimo deklaracija (IMI) – mobilumo paketo reikalavimas vežant kitose ES šalyse. Turėkite ją su savimi popierinę arba telefone.</li>
 </ul>
-<h2>What must always be in the cab</h2>
+<h2>Kas visada turi būti kabinoje</h2>
 <ul>
-<li>Passport and residence document (visa, residence card / karta pobytu).</li>
-<li>C+E driving licence and proof of Code 95.</li>
-<li>Driver card.</li>
-<li>Driver attestation (Świadectwo kierowcy) — for non-EU drivers.</li>
-<li>A1 and IMI declarations — paper or electronic.</li>
-<li>Tachograph printouts with records for the last 56 days, if any.</li>
+<li>Pasas ir leidimas gyventi (ne ES piliečiams).</li>
+<li>C+E vairuotojo pažymėjimas ir kodo 95 įrodymas (įrašas pažymėjime arba DQC kortelė).</li>
+<li>Tachografo vairuotojo kortelė.</li>
+<li>Vairuotojo atestatas (ne ES vairuotojams).</li>
+<li>A1 pažyma ir IMI deklaracija – popierinės arba elektroninės.</li>
+<li>Paskutinių 56 dienų tachografo išrašai, jei tokių yra.</li>
 </ul>
-<h2>Validity periods — when to renew</h2>
-<p><img loading="lazy" decoding="async" width="880" height="520" alt="Fig. 37-4. How long driver documents are valid in Poland. Set a reminder 2–3 months before the expiry date." src="/vairuotoju-vadovas/a/37-04.svg" /></p>
-<p>Fig. 37-4. How long driver documents are valid in Poland. Set a reminder 2–3 months before the expiry date.</p>
-<p>⚠ Expired document — no trips allowed</p>
-<p>Code 95, driver card, medical and psychological tests, and right of residence each have their own expiry date. With any expired document a driver cannot work, and the company will be fined. Check the dates yourself; do not wait for a reminder.</p>
-<p>✓ Looking for a job with these documents?</p>
-<p>If you already have a C+E licence, Code 95 and a driver card, onboarding at transporto įmonė goes faster. If any documents are missing, the transporto įmonė legalisation department will tell you what to obtain and in what order.</p>
-<p>✓ Up to date</p>
-<p>Rules as of November 2026. Deadlines and procedures change — the legalisation department will confirm the exact conditions for your situation.</p>
-
+<h2>Galiojimo terminai – kada atnaujinti</h2>
+<p>Kiekvienam dokumentui nusistatykite priminimą likus 2–3 mėnesiams iki galiojimo pabaigos: kodui 95 (35 val. mokymui reikia laiko), tachografo kortelei, sveikatos pažymai ir leidimui gyventi.</p>
+<p>⚠ Pasibaigęs dokumentas – reisų nėra</p>
+<p>Kodas 95, vairuotojo kortelė, sveikatos pažyma ir leidimas gyventi turi savo galiojimo terminus. Jei bent vienas dokumentas nebegalioja, vairuotojas dirbti negali, o įmonei skiriama bauda. Datas tikrinkite patys, nelaukite priminimo.</p>
+<p>✓ Aktualumas</p>
+<p>Informacija aktuali 2026 m. gruodžio mėnesį. Terminai ir tvarka gali keistis, todėl tikslias sąlygas jūsų situacijai patvirtins įmonė.</p>
 </main>
 </div>
 <a class="btn top" id="top" href="#">↑ Į viršų</a>
